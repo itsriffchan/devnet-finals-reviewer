@@ -980,7 +980,7 @@ const QUESTIONS = [
     "distractors": [
       "list"
     ],
-    "explanation": "GET /restconf/data/tailf-ncs:devices/device (or /tailf-ncs:devices/device=<name> for one device)",
+    "explanation": "GET /restconf/data/tailf-ncs:devices/device (or /tailf-ncs:devices/device=<name> for one device). \n\nNote: NetAcad has the correct answer as 'device' for component 4. ITexams incorrectly identified 'list' as correct",
     "module": "Course Final"
   },
   {
@@ -3383,33 +3383,35 @@ const QUESTIONS = [
     "explanation": "OSI Layers: 1-Physical, 2-Data Link, 3-Network, 4-Transport, 5-Session, 6-Presentation, 7-Application.",
     "pairs": [
       {
-        "left": "physical layer",
-        "right": "1"
+        "left": "1",
+        "right": "physical layer"
       },
       {
-        "left": "data link layer",
-        "right": "2"
+        "left": "2",
+        "right": "data link layer"
       },
       {
-        "left": "network layer",
-        "right": "3"
+        "left": "3",
+        "right": "network layer"
       },
       {
-        "left": "session layer",
-        "right": "5"
+        "left": "4",
+        "right": "transport layer"
       },
       {
-        "left": "presentation layer",
-        "right": "6"
+        "left": "5",
+        "right": "session layer"
       },
       {
-        "left": "application layer",
-        "right": "7"
+        "left": "6",
+        "right": "presentation layer"
+      },
+      {
+        "left": "7",
+        "right": "application layer"
       }
     ],
-    "extra_right": [
-      "4"
-    ],
+    
     "module": "Module 5"
   },
   {
