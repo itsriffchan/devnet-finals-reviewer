@@ -5851,8 +5851,13 @@ document.addEventListener("keydown", e => {
   }
   else if (e.key.toLowerCase() === "f") toggleFlag(q.id);
   else if (/^[1-6]$/.test(e.key) && q.options) {
-    const idx = parseInt(e.key, 10) - 1;
-    if (idx < q.options.length) selectOption(q.id, idx, q.type === "multi");
+    const dispPos = parseInt(e.key, 10) - 1;
+    const optOrder = typeof getChoiceOrder === "function" ? getChoiceOrder(q) : null;
+    if (optOrder && dispPos < optOrder.length) {
+      selectOption(q.id, optOrder[dispPos], q.type === "multi");
+    } else if (dispPos < q.options.length) {
+      selectOption(q.id, dispPos, q.type === "multi");
+    }
   }
 });
 
