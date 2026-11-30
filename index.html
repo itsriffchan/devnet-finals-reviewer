@@ -962,7 +962,7 @@ const QUESTIONS = [
       },
       {
         "left": "Component 3",
-        "right": "list"
+        "right": "device"
       },
       {
         "left": "Component 4",
@@ -978,9 +978,9 @@ const QUESTIONS = [
       }
     ],
     "distractors": [
-      "device"
+      "list"
     ],
-    "explanation": "NSO RESTCONF retrieves devices via GET to .../tailf-ncs:devices/list with basic auth=(username, password).",
+    "explanation": "GET /restconf/data/tailf-ncs:devices/device (or /tailf-ncs:devices/device=<name> for one device)",
     "module": "Course Final"
   },
   {
@@ -2202,7 +2202,7 @@ const QUESTIONS = [
       }
     ],
     "distractors": [
-      "DHCPNAK (A message that is used to acknowledge that the lease is unsuccessful)"
+      "A message that is used to acknowledge that the lease is unsuccessful"
     ],
     "explanation": "DORA sequence: Discover (locate server) -> Offer (suggest lease) -> Request (accept offer) -> Acknowledge (finalize lease).",
     "module": "Course Final"
