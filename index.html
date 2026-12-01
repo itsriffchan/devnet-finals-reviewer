@@ -209,6 +209,9 @@
     .controls-bar { padding: 0.65rem 1rem; }
     .filter-group button, .action-group button { flex: 1 1 auto; }
     .placeholder-card { margin: 1.5rem 1rem; padding: 1.35rem; }
+    .nav-footer { grid-template-columns: 1fr 1fr; }
+    .nav-footer .nav-middle { grid-column: 1 / -1; grid-row: 2; }
+    .nav-footer > div:last-child { grid-column: 2; grid-row: 1; }
   }
   .sidebar {
     background: var(--surface);
@@ -373,15 +376,18 @@
     cursor: zoom-in;
   }
   .nav-footer {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     align-items: center;
     margin-top: 1.5rem;
     padding-top: 1rem;
     border-top: 1px solid var(--border);
-    flex-wrap: wrap;
     gap: 0.75rem;
   }
+  .nav-footer > div:first-child { justify-self: start; }
+  .nav-footer > div:last-child { justify-self: end; }
+  .nav-footer .nav-middle { justify-self: center; }
+  .nav-middle-placeholder { width: 1px; height: 1px; }
   .kbd-hint {
     text-align: center;
     font-size: 0.78rem;
@@ -417,10 +423,14 @@
     box-shadow: 0 20px 50px rgba(0,0,0,0.6);
   }
   .completion-dialog {
+    position: fixed;
+    inset: 50% auto auto 50%;
+    transform: translate(-50%, -50%);
     width: min(560px, calc(100vw - 2rem));
     max-width: none;
     max-height: 86vh;
     overflow-y: auto;
+    margin: 0;
     padding: 1.5rem;
     color: var(--text);
     background: var(--surface);
@@ -8233,6 +8243,12 @@ function closeCompletionDialog() {
   if (dialog.open) dialog.close();
 }
 
+function viewSetResults() {
+  const questions = getCompletionScopeQuestions();
+  if (questions.length === 0 || !questions.every(q => state.checked[q.id] !== undefined)) return;
+  showCompletionDialog(questions, getCompletionScopeKey(questions));
+}
+
 function retryCompletionScope() {
   const includeFlagged = document.getElementById("include-flagged").checked;
   const retryIds = completionModalQuestionIds.filter(id =>
@@ -8568,6 +8584,9 @@ function escapeHtml(str) {
 function render() {
   updateStats();
   const filtered = getFilteredIndices();
+  const completionQuestions = getCompletionScopeQuestions();
+  const completionReady = completionQuestions.length > 0
+    && completionQuestions.every(q => state.checked[q.id] !== undefined);
   renderSidebar(filtered);
   const card = document.getElementById("question-card");
 
@@ -8674,11 +8693,14 @@ function render() {
       ` : ''}
     </div>
     <div class="nav-footer">
-      <div style="display:flex;gap:0.5rem;">
+      <div class="nav-prev-next" style="display:flex;gap:0.5rem;">
         <button onclick="prevQ()" ${currentPos === 0 ? "disabled" : ""}>← Previous</button>
         <button onclick="nextQ()" ${currentPos >= filtered.length - 1 ? "disabled" : ""}>Next →</button>
       </div>
-      <div style="display:flex;gap:0.5rem;">
+      ${completionReady
+        ? `<button type="button" class="nav-middle" onclick="viewSetResults()">View Results</button>`
+        : `<span class="nav-middle-placeholder" aria-hidden="true"></span>`}
+      <div class="nav-answer" style="display:flex;gap:0.5rem;">
         ${!studyMode ? `<button class="primary" onclick="checkAnswer(${q.id})" ${!hasSelection(q) ? "disabled style='opacity:0.45;cursor:not-allowed;'" : ""}>Check Answer</button>` : ""}
       </div>
     </div>
