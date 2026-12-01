@@ -1,0 +1,5149 @@
+{
+  "schemaVersion": 1,
+  "banks": [
+    {
+      "module": "Summative Assessment 2",
+      "label": "Summative Assessment 2",
+      "questionIds": [
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459
+      ],
+      "references": [
+        {
+          "questionId": 342,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "Which SDLC development methodology employs many quick iterations known as sprints?"
+        },
+        {
+          "questionId": 231,
+          "collection": "reviewer",
+          "module": "Practice Final",
+          "question": "In which phase of the SDLC process does the product development team gather feedback from the potential customer on the desired features for the new software?"
+        },
+        {
+          "questionId": 70,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "What is a characteristic of the continuous integration component of the CI/CD philosophy for software development?"
+        },
+        {
+          "questionId": 31,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which command is used to create a new Git repository?"
+        },
+        {
+          "questionId": 345,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "Which SDLC phase concludes with functional code that satisfies customer requirements and is ready to be tested?"
+        },
+        {
+          "questionId": 116,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "Which Python command creates a conditional control structure?"
+        },
+        {
+          "questionId": 232,
+          "collection": "reviewer",
+          "module": "Practice Final",
+          "question": "Which Git command is used to get an initial copy on an existing Git repository for the first time?"
+        },
+        {
+          "questionId": 361,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "What is an application requirement in order to receive a notification from a webhook provider?"
+        },
+        {
+          "questionId": 65,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which HTTP status code category is used in the response to indicate that a REST API request contains an error on the client side?"
+        },
+        {
+          "questionId": 355,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which type of encoding is used in basic authentication for REST APIs?"
+        },
+        {
+          "questionId": 362,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which RESTful operation corresponds to the HTTP GET method?"
+        }
+      ],
+      "needsReview": 0
+    },
+    {
+      "module": "Summative Assessment 3",
+      "label": "Summative Assessment 3",
+      "questionIds": [
+        462,
+        463,
+        464,
+        465,
+        466,
+        469,
+        470,
+        472,
+        473,
+        474,
+        479,
+        480,
+        481,
+        483,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515
+      ],
+      "references": [
+        {
+          "questionId": 362,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which RESTful operation corresponds to the HTTP GET method?"
+        },
+        {
+          "questionId": 265,
+          "collection": "reviewer",
+          "module": "Practice Final",
+          "question": "A network operator is testing a network management application that uses REST API to communicate with network devices. The operator received an HTTP response code 403 in a test step. What does this response code indicate?"
+        },
+        {
+          "questionId": 181,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which security device is used to make responses to client requests look like they all come from the same server?"
+        },
+        {
+          "questionId": 10,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which piece of software is responsible for creating and managing virtual machines, including allocating system resources to each virtual machine as needed?"
+        },
+        {
+          "questionId": 70,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "What is a characteristic of the continuous integration component of the CI/CD philosophy for software development?"
+        },
+        {
+          "questionId": 188,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "In software development, what is the purpose of a jump box?"
+        }
+      ],
+      "needsReview": 0
+    },
+    {
+      "module": "Summative Assessment 4",
+      "label": "Summative Assessment 4",
+      "questionIds": [
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578
+      ],
+      "references": [
+        {
+          "questionId": 196,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "In the use of container technologies, what is a function of platform abstraction when considering the deployment of a product in a cloud environment?"
+        },
+        {
+          "questionId": 205,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "While working in the Ansible code structure, which type of file contains a sequence of tasks, executed in top-down order?"
+        },
+        {
+          "questionId": 419,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "Refer to the exhibit. A user is working on Ansible on the local NMS to manage remote network devices. The user issues the ansible webservers -m ping command to test the communication. However, an error message returns. What are two possible causes for the error? (Choose two.)"
+        },
+        {
+          "questionId": 201,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "Which type of automation includes scripting that may be dangerous if the starting state is not completely known and controlled?"
+        },
+        {
+          "questionId": 206,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "What is a standard command to create a Python virtual environment?"
+        },
+        {
+          "questionId": 197,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "A student is setting up the DEVASC-LAB VM and CSR1000v VM in VirtualBox that is installed on the local computer. Both VMs are imported to the VirtualBox successfully. The student starts both VMs and tries to verify communications to the CSR1000v VM by opening a web browser on the local computer and enters the URL https://192.168.56.101. After a few seconds, an error message displays that \"The connection has timed out\". How can the student verify the IP address assigned by DHCP to the CSR1000v virtual router?"
+        },
+        {
+          "questionId": 199,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "How is an error budget calculated in the DevOps/SRE culture?"
+        },
+        {
+          "questionId": 204,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "An engineer has just created a backup file of a Cisco VIRL network simulation. Which command should be used to compare the most recent .virl file with the previous backup file?"
+        },
+        {
+          "questionId": 202,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "What is an imperative procedure?"
+        },
+        {
+          "questionId": 28,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "What is the most common cause of IT outages?"
+        },
+        {
+          "questionId": 200,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "In reviewing a formalized agreement between an organization and a customer, what is the purpose of an SLI?"
+        },
+        {
+          "questionId": 203,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "Which statement describes the declarative static model?"
+        },
+        {
+          "questionId": 195,
+          "collection": "reviewer",
+          "module": "Module 7",
+          "question": "What is an unopinionated component in a software ecosystem?"
+        },
+        {
+          "questionId": 26,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "What is the default shell commonly used on macOS and Linux?"
+        },
+        {
+          "questionId": 23,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which component in the pyATS ecology handles bundling and running jobs?"
+        },
+        {
+          "questionId": 96,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which Cisco management system is designed as the solution for Software-Defined Networking and runs on Nexus 9000 hardware?"
+        },
+        {
+          "questionId": 488,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "What does YANG stand for?"
+        },
+        {
+          "questionId": 12,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which Cisco SDK works with ACI?"
+        }
+      ],
+      "needsReview": 0
+    },
+    {
+      "module": "Midterm Assessment",
+      "label": "Midterm Assessment",
+      "questionIds": [
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        550,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557
+      ],
+      "references": [
+        {
+          "questionId": 438,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which Python structure is immutable?"
+        },
+        {
+          "questionId": 116,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "Which Python command creates a conditional control structure?"
+        },
+        {
+          "questionId": 321,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)",
+          "question": "What Linux command is used to display the contents of the current directory?"
+        },
+        {
+          "questionId": 121,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A student is learning Python and is reviewing a Python script as follows: Under which condition will the elif statement be evaluated?"
+        },
+        {
+          "questionId": 112,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A Linux administrator is attempting to use a terminal to configure the network interface card on a computer. The administrator receives a message that the administrator does not have necessary permissions to perform the configuration. What should be done prior to the configuration command?"
+        },
+        {
+          "questionId": 113,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A network engineer needs to review the status of all network interfaces of a server running a Linux operating system. The engineer enters the command ifconfig -a . What is the result of this command?"
+        },
+        {
+          "questionId": 326,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.3.4 Quiz - Python Review (Answers)",
+          "question": "A student is learning Python using the interactive interpreter mode. The student issues the commands: What is the result?"
+        },
+        {
+          "questionId": 118,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A student new to Python is working in the interactive interpreter mode. The student issues the commands: Which data type is used to represent the variable ipAddress?"
+        },
+        {
+          "questionId": 328,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.3.4 Quiz - Python Review (Answers)",
+          "question": "A developer needs to check the version of the running Python package. Which command should the developer use?"
+        },
+        {
+          "questionId": 325,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)",
+          "question": "A user issues the apt-get upgrade command to update system files in a Ubuntu Linux system and receives an error message of \"permission denied.\" What should the user do to complete the task?"
+        },
+        {
+          "questionId": 111,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "What is displayed after the following code is entered into a Python interpreter?"
+        },
+        {
+          "questionId": 122,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A user issues a Linux command and the result is shown: Which Linux command is used to display the contents of the current directory as shown?"
+        },
+        {
+          "questionId": 411,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A student new to Python is working in the interactive interpreter mode. The student issues the commands: What is the result?"
+        },
+        {
+          "questionId": 134,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "What resources are available in the Cisco DevNet Code Exchange?"
+        },
+        {
+          "questionId": 131,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "Which Cisco DevNet online resource provides use cases for network automation, including listing data and activating policies across domains?"
+        },
+        {
+          "questionId": 332,
+          "collection": "reviewer",
+          "module": "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)",
+          "question": "What is contained within a DevNet Sandbox?"
+        },
+        {
+          "questionId": 133,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "What are three major areas that comprise DevNet? (Choose three.)"
+        },
+        {
+          "questionId": 338,
+          "collection": "reviewer",
+          "module": "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)",
+          "question": "What is a requirement when creating a Cisco DevNet account for accessing educational resources, such as Learning Labs and the DevNet Sandbox?"
+        },
+        {
+          "questionId": 126,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "What is the contracted response time after a developer opens a case-based ticket with the DevNet support service?"
+        },
+        {
+          "questionId": 331,
+          "collection": "reviewer",
+          "module": "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)",
+          "question": "What type of learner should take the DevNet Associate course?"
+        },
+        {
+          "questionId": 132,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "What are two requirements when participating in the DevNet Learning Labs? (Choose two.)"
+        },
+        {
+          "questionId": 336,
+          "collection": "reviewer",
+          "module": "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)",
+          "question": "What is required in order to ensure that clients are able to talk to applications that are outside a local system?"
+        },
+        {
+          "questionId": 130,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "Which link is used from the Cisco DevNet Learning Labs to access the largest collections of labs?"
+        },
+        {
+          "questionId": 425,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which is the main advantage of YAML?"
+        },
+        {
+          "questionId": 422,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which Agile principle emphasizes customer involvement?"
+        },
+        {
+          "questionId": 439,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which design pattern notifies objects when state changes?"
+        },
+        {
+          "questionId": 70,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "What is a characteristic of the continuous integration component of the CI/CD philosophy for software development?"
+        },
+        {
+          "questionId": 31,
+          "collection": "reviewer",
+          "module": "Course Final",
+          "question": "Which command is used to create a new Git repository?"
+        },
+        {
+          "questionId": 432,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "DevOps encourages collaboration between:"
+        },
+        {
+          "questionId": 435,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which Git command stages changes for commit?"
+        },
+        {
+          "questionId": 345,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "Which SDLC phase concludes with functional code that satisfies customer requirements and is ready to be tested?"
+        },
+        {
+          "questionId": 348,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "How does an application use a module in Python?"
+        },
+        {
+          "questionId": 346,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "What are the three states of a Git file? (Choose three.)"
+        },
+        {
+          "questionId": 143,
+          "collection": "reviewer",
+          "module": "Module 3",
+          "question": "Which statement describes the Waterfall methodology of software development?"
+        },
+        {
+          "questionId": 349,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "What is the role of the controller component in the Model-View-Controller (MVC) flow?"
+        },
+        {
+          "questionId": 145,
+          "collection": "reviewer",
+          "module": "Module 3",
+          "question": "What is the role of the view component in the Model-View-Controller (MVC) flow?"
+        },
+        {
+          "questionId": 350,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "Which code review method involves the developer going through the code line-by-line with the reviewer, allowing the developer to make changes on the spot?"
+        },
+        {
+          "questionId": 412,
+          "collection": "reviewer",
+          "module": "Module 3",
+          "question": "Match the Git command with its function."
+        },
+        {
+          "questionId": 343,
+          "collection": "reviewer",
+          "module": "3.7.2 Module 3_ Software Development and Design Quiz (Answers)",
+          "question": "Which two programming components are defined as blocks of code that perform tasks when executed? (Choose two.)"
+        },
+        {
+          "questionId": 136,
+          "collection": "reviewer",
+          "module": "Module 3",
+          "question": "What are two characteristics of the Git version control system? (Choose two.)"
+        },
+        {
+          "questionId": 147,
+          "collection": "reviewer",
+          "module": "Module 3",
+          "question": "A student is learning Python using the interactive interpreter mode. The student issues these commands: Which command should the student use to create an object with one attribute being a valid URL?"
+        },
+        {
+          "questionId": 457,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which API design style allows execution to continue while waiting for a response?"
+        },
+        {
+          "questionId": 355,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which type of encoding is used in basic authentication for REST APIs?"
+        },
+        {
+          "questionId": 458,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which rate limit algorithm uses tokens consumed per request?"
+        },
+        {
+          "questionId": 361,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "What is an application requirement in order to receive a notification from a webhook provider?"
+        },
+        {
+          "questionId": 362,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which RESTful operation corresponds to the HTTP GET method?"
+        },
+        {
+          "questionId": 494,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which HTTP method deletes a RESTCONF resource?"
+        },
+        {
+          "questionId": 444,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which part of a URI provides filtering or additional request details?"
+        },
+        {
+          "questionId": 440,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which rate limit algorithm checks requests within a moving time frame?"
+        },
+        {
+          "questionId": 450,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which part of a URI represents the host and port?"
+        },
+        {
+          "questionId": 153,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "Which characteristic of the SOAP architecture specifies communication between all similar and dissimilar application types?"
+        },
+        {
+          "questionId": 157,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "What are two purposes for using rate limits on public and unrestricted APIs? (Choose two.)"
+        },
+        {
+          "questionId": 360,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "A web service uses a rate limit algorithm that puts all incoming REST API requests into a queue in the order in which they arrive. The algorithm allows incoming requests to arrive at any rate, but the server processes the requests from the queue at a fixed rate. Which rate limit algorithm is used by the web service?"
+        },
+        {
+          "questionId": 357,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "What is a reason that a network engineer would use APIs?"
+        },
+        {
+          "questionId": 148,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "Match the RESTful API method to CRUD function."
+        },
+        {
+          "questionId": 150,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "A client is sending a REST API request to a web server. The request includes the need for data compression. Which three values are acceptable for the Accept-Encoding request header? (Choose three.)"
+        },
+        {
+          "questionId": 354,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Refer to the exhibit. A network administrator is using a Python script to test a REST API request. The traceback message indicates there is an error in the URI. What is the error?"
+        },
+        {
+          "questionId": 353,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "How many elements does a SOAP message contain?"
+        },
+        {
+          "questionId": 324,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)",
+          "question": "A system administrator of a Linux server is searching the passwd file for the username taylor that appears at the beginning of the line. Which grep command should the administrator use?"
+        },
+        {
+          "questionId": 410,
+          "collection": "reviewer",
+          "module": "Module 1",
+          "question": "A student new to Python is working in the interactive interpreter mode. The student issues the command: Which Python expression can be used to retrieve the IP address of R2?"
+        },
+        {
+          "questionId": 322,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)",
+          "question": "What command is used to rename a file in a Linux system?"
+        },
+        {
+          "questionId": 327,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.3.4 Quiz - Python Review (Answers)",
+          "question": "A student is learning Python in the interactive interpreter mode. The student issues the commands: What is the result?"
+        },
+        {
+          "questionId": 323,
+          "collection": "reviewer",
+          "module": "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)",
+          "question": "A user issues a Linux command and the result is shown. Which Linux command is used to display the contents of the current directory as shown?"
+        },
+        {
+          "questionId": 128,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "Which technology trend enables an industry shift towards automation, applications, and integrations?"
+        },
+        {
+          "questionId": 124,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "What is the purpose of Cisco DevNet?"
+        },
+        {
+          "questionId": 123,
+          "collection": "reviewer",
+          "module": "Module 2",
+          "question": "What is network programmability?"
+        },
+        {
+          "questionId": 335,
+          "collection": "reviewer",
+          "module": "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)",
+          "question": "What is Cisco DevNet?"
+        },
+        {
+          "questionId": 337,
+          "collection": "reviewer",
+          "module": "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)",
+          "question": "What is the purpose of the Cisco DevNet Learning Labs?"
+        },
+        {
+          "questionId": 442,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "What does API stand for?"
+        },
+        {
+          "questionId": 451,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which HTTP status code means 'OK'?"
+        },
+        {
+          "questionId": 493,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which HTTP method modifies an existing RESTCONF resource?"
+        },
+        {
+          "questionId": 448,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Authentication proves:"
+        },
+        {
+          "questionId": 446,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which of the following is NOT one of the six REST principles?"
+        },
+        {
+          "questionId": 356,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "What is an architectural constraint to which a true RESTful API web service must adhere?"
+        },
+        {
+          "questionId": 160,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "A network engineer is learning about Rest APIs. When executing a particular API, the server responds with curl. How is this information useful?"
+        },
+        {
+          "questionId": 352,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which HTTP response status code indicates that the request to update the database is completed?"
+        },
+        {
+          "questionId": 151,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "What is the meaning of the term flow as it relates to the OAuth 2.0 authorization framework?"
+        },
+        {
+          "questionId": 415,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "What is an architectural constraint to which a true RESTful API web service must adhere?"
+        },
+        {
+          "questionId": 152,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "What is a characteristic of a RESTful API?"
+        }
+      ],
+      "needsReview": 0
+    },
+    {
+      "module": "Formative Assessment 5",
+      "label": "Formative Assessment 5",
+      "questionIds": [
+        460,
+        461,
+        467,
+        468,
+        471,
+        475,
+        476,
+        477,
+        478,
+        482,
+        484,
+        485
+      ],
+      "references": [
+        {
+          "questionId": 462,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "In YANG, namespaces are declared using?"
+        },
+        {
+          "questionId": 463,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which NETCONF operation validates configuration data without applying it?"
+        },
+        {
+          "questionId": 464,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which YANG type is used for true/false values?"
+        },
+        {
+          "questionId": 465,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which YANG keyword defines a new module?"
+        },
+        {
+          "questionId": 466,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which NETCONF operation is used to change configuration data?"
+        },
+        {
+          "questionId": 362,
+          "collection": "reviewer",
+          "module": "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)",
+          "question": "Which RESTful operation corresponds to the HTTP GET method?"
+        },
+        {
+          "questionId": 265,
+          "collection": "reviewer",
+          "module": "Practice Final",
+          "question": "A network operator is testing a network management application that uses REST API to communicate with network devices. The operator received an HTTP response code 403 in a test step. What does this response code indicate?"
+        },
+        {
+          "questionId": 469,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which YANG statement defines a list of items?"
+        },
+        {
+          "questionId": 470,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "In NETCONF, which datastore is used for staging configuration changes?"
+        },
+        {
+          "questionId": 472,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which YANG node holds a single data element?"
+        },
+        {
+          "questionId": 208,
+          "collection": "reviewer",
+          "module": "Module 8",
+          "question": "Which language is used by the NETCONF protocol to encode both the configuration data and protocol messages?"
+        },
+        {
+          "questionId": 245,
+          "collection": "reviewer",
+          "module": "Practice Final",
+          "question": "Which modeling language is most commonly used for data modeling?"
+        },
+        {
+          "questionId": 473,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which YANG type represents an integer?"
+        },
+        {
+          "questionId": 474,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which Python module parses XML to dictionary format?"
+        },
+        {
+          "questionId": 158,
+          "collection": "reviewer",
+          "module": "Module 4",
+          "question": "Which HTTP response status code indicates that the user is not authenticated to access the site?"
+        },
+        {
+          "questionId": 447,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which HTTP status code means 'No Content'?"
+        },
+        {
+          "questionId": 479,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "In RESTCONF, what does ‘/restconf/operations/’ access?"
+        },
+        {
+          "questionId": 480,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which NETCONF operation confirms applying changes after testing?"
+        },
+        {
+          "questionId": 481,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "In NETCONF, which datastore represents the running configuration?"
+        },
+        {
+          "questionId": 483,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "In RESTCONF, what does the URI ‘/restconf/data/’ access?"
+        },
+        {
+          "questionId": 486,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which datastore persists across device reloads?"
+        },
+        {
+          "questionId": 487,
+          "collection": "assessments",
+          "module": "Summative Assessment 3",
+          "question": "Which of the following operations is NOT a NETCONF base operation?"
+        },
+        {
+          "questionId": 459,
+          "collection": "assessments",
+          "module": "Summative Assessment 2",
+          "question": "Which HTTP status code means 'Not Found'?"
+        }
+      ],
+      "needsReview": 1
+    },
+    {
+      "module": "Formative Assessment 6",
+      "label": "Formative Assessment 6",
+      "questionIds": [],
+      "references": [
+        {
+          "questionId": 385,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "What are three characteristics of a virtual machine? (Choose three.)"
+        },
+        {
+          "questionId": 188,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "In software development, what is the purpose of a jump box?"
+        },
+        {
+          "questionId": 375,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "In serverless computing, which term refers to the ability for resources surrounding an app to change and adjust capacity as needed?"
+        },
+        {
+          "questionId": 192,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which technology is used to containerize applications and allows them to run in a variety of environments?"
+        },
+        {
+          "questionId": 189,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which characters are used to separate batched SQL statements?"
+        },
+        {
+          "questionId": 185,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which mitigation method is effective against cross-site scripting?"
+        },
+        {
+          "questionId": 381,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "A company has remote employees who need to connect to the company network in order to participate in meetings and to share the data and progress of application development. Which data transportation security technique can be implemented to allow remote employees to securely connect to the company private network?"
+        },
+        {
+          "questionId": 193,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Match the OWASP resource with a description."
+        },
+        {
+          "questionId": 186,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Match the environments in the four-tier development environment structure to the description."
+        },
+        {
+          "questionId": 184,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Match the cloud model to its description. (Not all options are used.)"
+        },
+        {
+          "questionId": 386,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "What is a characteristic of the development environment in the four-tier deployment environment structure?"
+        },
+        {
+          "questionId": 187,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which attack involves the insertion of malicious code into SQL statements?"
+        },
+        {
+          "questionId": 378,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "Which load balancing technique will check the load status of multiple hosting servers and send the next incoming request to the server with the lowest load?"
+        },
+        {
+          "questionId": 284,
+          "collection": "reviewer",
+          "module": "Practice Final",
+          "question": "What is Bash?"
+        },
+        {
+          "questionId": 387,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "What is CI/CD?"
+        },
+        {
+          "questionId": 181,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which security device is used to make responses to client requests look like they all come from the same server?"
+        },
+        {
+          "questionId": 190,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "What is a philosophy for software deployment used in the field of DevOps?"
+        },
+        {
+          "questionId": 191,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which statement is a characteristic of the broken access control threat to web applications?"
+        },
+        {
+          "questionId": 382,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "Which two attacks target web servers through exploiting possible vulnerabilities of input functions used by an application? (Choose two.)"
+        },
+        {
+          "questionId": 384,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "A threat actor has used malicious commands to trick the database into returning unauthorized records and other data. Which web front-end vulnerability is the threat actor exploiting?"
+        },
+        {
+          "questionId": 180,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "Which technique is used to help mitigate SQL injection attacks?"
+        },
+        {
+          "questionId": 379,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "Which web application attack involves an attacker accessing, and potentially changing, serialized versions of data and objects?"
+        },
+        {
+          "questionId": 194,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "What is used to isolate the different parts of a running container?"
+        },
+        {
+          "questionId": 183,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "What is a characteristic of the blue-green upgrade deployment strategy?"
+        },
+        {
+          "questionId": 376,
+          "collection": "reviewer",
+          "module": "6.6.2 Module 6_ Application Deployment and Security Quiz",
+          "question": "Which Linux-based platform is used to create, run, and manage containers in a virtual environment?"
+        },
+        {
+          "questionId": 182,
+          "collection": "reviewer",
+          "module": "Module 6",
+          "question": "What is a characteristic of a virtual machine running on a PC?"
+        }
+      ],
+      "needsReview": 0
+    }
+  ],
+  "questions": [
+    {
+      "id": 422,
+      "q": "Which Agile principle emphasizes customer involvement?",
+      "options": [
+        "Customer collaboration",
+        "Ignoring change",
+        "Documentation",
+        "Following a strict plan"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 1,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 52,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 423,
+      "q": "Which testing checks small pieces of code in isolation?",
+      "options": [
+        "Integration Testing",
+        "System Testing",
+        "Load Testing",
+        "Unit Testing"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 2,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 424,
+      "q": "Which testing ensures modules work together correctly?",
+      "options": [
+        "Stress Testing",
+        "Unit Testing",
+        "Regression Testing",
+        "Integration Testing"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 3,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 425,
+      "q": "Which is the main advantage of YAML?",
+      "options": [
+        "Human readability",
+        "Machine efficiency",
+        "Complexity",
+        "Binary storage"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 4,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 51,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 426,
+      "q": "Which loop runs while a condition is true?",
+      "options": [
+        "for",
+        "until",
+        "while",
+        "repeat"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 5,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 427,
+      "q": "Which practice improves readability?",
+      "options": [
+        "Meaningful variable names",
+        "Inline logic everywhere",
+        "Long functions",
+        "Random variable names"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 6,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 428,
+      "q": "Which Git command uploads commits to a remote?",
+      "options": [
+        "git push",
+        "git init",
+        "git add",
+        "git commit"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 8,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 429,
+      "q": "Which Git command saves changes permanently to history?",
+      "options": [
+        "git commit",
+        "git add",
+        "git branch",
+        "git log"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 9,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 430,
+      "q": "Which format uses tags to store data?",
+      "options": [
+        "YAML",
+        "XML",
+        "JSON",
+        "CSV"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 11,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 431,
+      "q": "Which Python structure stores key-value pairs?",
+      "options": [
+        "Tuple",
+        "Dictionary",
+        "List",
+        "Array"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 12,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 432,
+      "q": "DevOps encourages collaboration between:",
+      "options": [
+        "Developers and operations",
+        "Developers and clients",
+        "Customers and testers",
+        "Designers and analysts"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 13,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 58,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 433,
+      "q": "Which testing validates the full system functionality?",
+      "options": [
+        "System Testing",
+        "Smoke Testing",
+        "Integration Testing",
+        "Unit Testing"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 14,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 434,
+      "q": "JSON arrays are represented with:",
+      "options": [
+        "-",
+        "{}",
+        "[]",
+        "<>"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 16,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 435,
+      "q": "Which Git command stages changes for commit?",
+      "options": [
+        "git add",
+        "git commit",
+        "git branch",
+        "git push"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 17,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 61,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 436,
+      "q": "Which SDLC phase involves fixing bugs and improving software post-release?",
+      "options": [
+        "Design",
+        "Requirements",
+        "Maintenance",
+        "Testing"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 19,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 437,
+      "q": "Which Agile framework is based on sprints and stand-ups?",
+      "options": [
+        "Scrum",
+        "Lean",
+        "XP",
+        "Kanban"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 23,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 438,
+      "q": "Which Python structure is immutable?",
+      "options": [
+        "Set",
+        "Tuple",
+        "List",
+        "Dictionary"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 24,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 4,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4006,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 439,
+      "q": "Which design pattern notifies objects when state changes?",
+      "options": [
+        "Observer",
+        "Factory",
+        "Singleton",
+        "Adapter"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 25,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 53,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 440,
+      "q": "Which rate limit algorithm checks requests within a moving time frame?",
+      "options": [
+        "Token Bucket",
+        "Sliding Window Counter",
+        "Leaky Bucket",
+        "Fixed Window Counter"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 26,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 88,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4038,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 441,
+      "q": "Which category of HTTP status codes indicates server error?",
+      "options": [
+        "2xx",
+        "1xx",
+        "3xx",
+        "5xx"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 27,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 39,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 442,
+      "q": "What does API stand for?",
+      "options": [
+        "Automated Protocol Interface",
+        "Application Programming Interface",
+        "Advanced Program Interaction"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 29,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4031,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 443,
+      "q": "Which version of OAuth is not backward compatible?",
+      "options": [
+        "OAuth 1.0",
+        "OAuth 2.0",
+        "None",
+        "OAuth 3.0"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 30,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 444,
+      "q": "Which part of a URI provides filtering or additional request details?",
+      "options": [
+        "Authority",
+        "Query",
+        "Scheme",
+        "Path"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 31,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 87,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 445,
+      "q": "SOAP uses which format for messaging?",
+      "options": [
+        "CSV",
+        "YAML",
+        "JSON",
+        "XML"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 32,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 446,
+      "q": "Which of the following is NOT one of the six REST principles?",
+      "options": [
+        "Stateless",
+        "Multi-threading",
+        "Client-Server",
+        "Cache"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 33,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4040,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 447,
+      "q": "Which HTTP status code means 'No Content'?",
+      "options": [
+        "201",
+        "204",
+        "200",
+        "404"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 35,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-24",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 448,
+      "q": "Authentication proves:",
+      "options": [
+        "Server availability",
+        "Data encryption",
+        "Permissions of the user",
+        "Identity of the user"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 36,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4034,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 449,
+      "q": "In an HTTP header, information is formatted as:",
+      "options": [
+        "Data|Type",
+        "Value-Name",
+        "Name:Value",
+        "Key=Value"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 37,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 450,
+      "q": "Which part of a URI represents the host and port?",
+      "options": [
+        "Path",
+        "Scheme",
+        "Authority",
+        "Query"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 38,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 89,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 451,
+      "q": "Which HTTP status code means 'OK'?",
+      "options": [
+        "201",
+        "200",
+        "404",
+        "400"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 40,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4032,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 452,
+      "q": "Authorization defines:",
+      "options": [
+        "Encryption standards",
+        "Token format",
+        "Permissions of the user",
+        "Identity of the user"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 41,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 453,
+      "q": "Which of these is NOT a characteristic of SOAP?",
+      "options": [
+        "Independent",
+        "Extensible",
+        "Stateless",
+        "Neutral"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 42,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 454,
+      "q": "Which part of a URI specifies the protocol (http/https)?",
+      "options": [
+        "Query",
+        "Scheme",
+        "Authority",
+        "Path"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 43,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 455,
+      "q": "A Webhook is also known as:",
+      "options": [
+        "Forward API",
+        "Reverse API",
+        "RESTful API",
+        "Proxy API"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 44,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 456,
+      "q": "REST was authored by:",
+      "options": [
+        "Tim Berners-Lee",
+        "Linus Torvalds",
+        "Roy Thomas Fielding",
+        "Dennis Ritchie"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 45,
+          "assessment": "Summative Assessment 2"
+        }
+      ]
+    },
+    {
+      "id": 457,
+      "q": "Which API design style allows execution to continue while waiting for a response?",
+      "options": [
+        "Asynchronous",
+        "REST",
+        "SOAP",
+        "Synchronous"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 46,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 76,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 458,
+      "q": "Which rate limit algorithm uses tokens consumed per request?",
+      "options": [
+        "Token Bucket",
+        "Leaky Bucket",
+        "Sliding Window Counter",
+        "Fixed Window Counter"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 48,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 79,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 459,
+      "q": "Which HTTP status code means 'Not Found'?",
+      "options": [
+        "404",
+        "400",
+        "201",
+        "200"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 2",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Summative_2.html",
+          "number": 49,
+          "assessment": "Summative Assessment 2"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-37",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 460,
+      "q": "RESTCONF uses which transport protocol?",
+      "type": "single",
+      "options": [
+        "HTTP/HTTPS",
+        "SSH",
+        "Telnet",
+        "FTP"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-1",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 461,
+      "q": "Which YANG type is used for floating-point numbers?",
+      "type": "single",
+      "options": [
+        "int32",
+        "decimal64",
+        "boolean",
+        "string"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-2",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 462,
+      "q": "In YANG, namespaces are declared using?",
+      "type": "single",
+      "options": [
+        "namespace",
+        "rpc",
+        "schema",
+        "prefix"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-3",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-22",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 463,
+      "q": "Which NETCONF operation validates configuration data without applying it?",
+      "type": "single",
+      "options": [
+        "validate",
+        "commit",
+        "get-config",
+        "edit-config"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-4",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-9",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 464,
+      "q": "Which YANG type is used for true/false values?",
+      "type": "single",
+      "options": [
+        "decimal64",
+        "int",
+        "string",
+        "boolean"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-5",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-6",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 465,
+      "q": "Which YANG keyword defines a new module?",
+      "type": "single",
+      "options": [
+        "module",
+        "prefix",
+        "import",
+        "namespace"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-6",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-10",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 466,
+      "q": "Which NETCONF operation is used to change configuration data?",
+      "type": "single",
+      "options": [
+        "get-config",
+        "get",
+        "unlock",
+        "edit-config"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-7",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-8",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 467,
+      "q": "Which YANG statement defines a key for list uniqueness?",
+      "type": "single",
+      "options": [
+        "key",
+        "leaf",
+        "must",
+        "type"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-8",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 468,
+      "q": "RESTCONF is defined in which RFC?",
+      "type": "single",
+      "options": [
+        "RFC 6241",
+        "RFC 8040",
+        "RFC 6242",
+        "RFC 4741"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-12",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 469,
+      "q": "Which YANG statement defines a list of items?",
+      "type": "single",
+      "options": [
+        "list",
+        "leaf",
+        "container",
+        "key"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-13",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-2",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 470,
+      "q": "In NETCONF, which datastore is used for staging configuration changes?",
+      "type": "single",
+      "options": [
+        "lock",
+        "candidate",
+        "running",
+        "startup"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-14",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-20",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 471,
+      "q": "Which Python library is used to interact with REST APIs?",
+      "type": "single",
+      "options": [
+        "requests",
+        "ncclient",
+        "sshlib",
+        "yangson"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-15",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 472,
+      "q": "Which YANG node holds a single data element?",
+      "type": "single",
+      "options": [
+        "container",
+        "list",
+        "key",
+        "leaf"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-16",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-18",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 473,
+      "q": "Which YANG type represents an integer?",
+      "type": "single",
+      "options": [
+        "boolean",
+        "decimal64",
+        "string",
+        "int32"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-19",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-11",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 474,
+      "q": "Which Python module parses XML to dictionary format?",
+      "type": "single",
+      "options": [
+        "ncclient",
+        "requests",
+        "yangson",
+        "xmltodict"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-20",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-5",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 475,
+      "q": "Which YANG type represents a string of text?",
+      "type": "single",
+      "options": [
+        "int",
+        "decimal64",
+        "bool",
+        "string"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-23",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 476,
+      "q": "RESTCONF resources are identified by?",
+      "type": "single",
+      "options": [
+        "URI",
+        "Schema ID",
+        "IP Address",
+        "Port Number"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-25",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 477,
+      "q": "Which HTTP response code indicates successful creation in RESTCONF?",
+      "type": "single",
+      "options": [
+        "201",
+        "200",
+        "400",
+        "404"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-26",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 478,
+      "q": "Which RESTCONF data encoding format is human-friendly?",
+      "type": "single",
+      "options": [
+        "CSV",
+        "Binary",
+        "JSON",
+        "XML"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-27",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 479,
+      "q": "In RESTCONF, what does ‘/restconf/operations/’ access?",
+      "type": "single",
+      "options": [
+        "Notifications",
+        "RPC operations",
+        "Schemas",
+        "Data resources"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-28",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-3",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 480,
+      "q": "Which NETCONF operation confirms applying changes after testing?",
+      "type": "single",
+      "options": [
+        "delete-config",
+        "validate",
+        "confirmed-commit",
+        "lock"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-29",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-14",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 481,
+      "q": "In NETCONF, which datastore represents the running configuration?",
+      "type": "single",
+      "options": [
+        "candidate",
+        "startup",
+        "running",
+        "edit"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-30",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-16",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 482,
+      "q": "Which NETCONF operation retrieves configuration and state data?",
+      "type": "single",
+      "options": [
+        "get",
+        "edit-config",
+        "lock",
+        "copy-config"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-31",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 483,
+      "q": "In RESTCONF, what does the URI ‘/restconf/data/’ access?",
+      "type": "single",
+      "options": [
+        "Notifications",
+        "RPC operations",
+        "Schema resources",
+        "Data resources"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-32",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-19",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 484,
+      "q": "Which NETCONF operation can lock a configuration database?",
+      "type": "single",
+      "options": [
+        "get",
+        "edit-config",
+        "lock",
+        "delete-config"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-21",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-33",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 485,
+      "q": "Which HTTP response code means ‘Bad Request’?",
+      "type": "single",
+      "options": [
+        "403",
+        "401",
+        "500",
+        "400"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Formative Assessment 5",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-34",
+          "assessment": "Formative Assessment 5"
+        }
+      ]
+    },
+    {
+      "id": 486,
+      "q": "Which datastore persists across device reloads?",
+      "type": "single",
+      "options": [
+        "candidate",
+        "running",
+        "startup",
+        "edit"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-35",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-12",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 487,
+      "q": "Which of the following operations is NOT a NETCONF base operation?",
+      "type": "single",
+      "options": [
+        "get",
+        "run-script",
+        "delete-config",
+        "edit-config"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "F5-36",
+          "assessment": "Formative Assessment 5"
+        },
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-25",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 488,
+      "q": "What does YANG stand for?",
+      "type": "single",
+      "options": [
+        "Yet Another Network Group",
+        "YAML And Network Grammar",
+        "Yet Another Next Generation",
+        "Your API Network Guide"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-1",
+          "assessment": "Summative Assessment 3"
+        },
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 37,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 37,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 489,
+      "q": "In YANG, a ‘container’ is used to?",
+      "type": "single",
+      "options": [
+        "Define user authentication",
+        "Group related nodes",
+        "Store executable code",
+        "Transport data"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-7",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 490,
+      "q": "A YANG ‘leaf-list’ represents?",
+      "type": "single",
+      "options": [
+        "Array of simple data elements",
+        "NETCONF lock state",
+        "Device schema",
+        "Group of containers"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-13",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 491,
+      "q": "What does NETCONF stand for?",
+      "type": "single",
+      "options": [
+        "Network Connectivity Format",
+        "Network Configuration Protocol",
+        "Network Control Framework",
+        "Network Central Function"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-17",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 492,
+      "q": "Which protocol provides a REST-like interface to YANG-based data?",
+      "type": "single",
+      "options": [
+        "RESTCONF",
+        "gRPC",
+        "NETCONF",
+        "SOAP"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-21",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 493,
+      "q": "Which HTTP method modifies an existing RESTCONF resource?",
+      "type": "single",
+      "options": [
+        "GET",
+        "HEAD",
+        "POST",
+        "PUT"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-23",
+          "assessment": "Summative Assessment 3"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4033,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 494,
+      "q": "Which HTTP method deletes a RESTCONF resource?",
+      "type": "single",
+      "options": [
+        "PUT",
+        "POST",
+        "GET",
+        "DELETE"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-24",
+          "assessment": "Summative Assessment 3"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 86,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 495,
+      "q": "What is the main function of a firewall?",
+      "type": "single",
+      "options": [
+        "Encrypting user passwords",
+        "Allowing or blocking network packets based on rules",
+        "Storing Docker images",
+        "Balancing server traffic"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-26",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 496,
+      "q": "What does the EXPOSE command in a Dockerfile do?",
+      "type": "single",
+      "options": [
+        "Informs which port should be published",
+        "Logs into container",
+        "Runs the container",
+        "Uploads image to registry"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-28",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 497,
+      "q": "What does encrypting data at rest ensure?",
+      "type": "single",
+      "options": [
+        "Unauthorized access won’t reveal readable data",
+        "It is deleted automatically",
+        "No one can transmit it",
+        "It cannot be stored in the cloud"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-29",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 498,
+      "q": "What is a Docker image?",
+      "type": "single",
+      "options": [
+        "A read-only template containing app code and dependencies",
+        "An IDE for developers",
+        "A VM hypervisor",
+        "A running container instance"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-30",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 499,
+      "q": "What is a parameterized query used for?",
+      "type": "single",
+      "options": [
+        "Preventing SQL injection attacks",
+        "Generating Dockerfiles",
+        "Managing Jenkins jobs",
+        "Encrypting cloud storage"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-32",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 500,
+      "q": "Which deployment strategy gradually rolls out new code to avoid disruption?",
+      "type": "single",
+      "options": [
+        "Rolling upgrade",
+        "Manual testing",
+        "Blue-Green deployment",
+        "Canary pipeline"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-33",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 501,
+      "q": "Which parameter maps internal container ports to host ports automatically?",
+      "type": "single",
+      "options": [
+        "–name",
+        "-it",
+        "-P",
+        "-v"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-34",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 502,
+      "q": "Which password storage method cannot be reversed?",
+      "type": "single",
+      "options": [
+        "Plaintext",
+        "Hashed password",
+        "Encrypted text",
+        "Docker commit"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-35",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 503,
+      "q": "Which device spreads requests across multiple servers?",
+      "type": "single",
+      "options": [
+        "Reverse proxy",
+        "DNS server",
+        "Firewall",
+        "Load balancer"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-36",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 504,
+      "q": "What does the FROM command in a Dockerfile specify?",
+      "type": "single",
+      "options": [
+        "Base image to install",
+        "Registry URL",
+        "Port number",
+        "Container name"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-37",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 505,
+      "q": "What does XSS stand for?",
+      "type": "single",
+      "options": [
+        "Cross-Site Scripting",
+        "Cross-Site Security",
+        "Cross-System Security",
+        "XML Secure Service"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-39",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 506,
+      "q": "Which cloud model is managed completely by an organization itself?",
+      "type": "single",
+      "options": [
+        "Hybrid Cloud",
+        "Edge Cloud",
+        "Private Cloud",
+        "Public Cloud"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-40",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 507,
+      "q": "Which deployment model gives direct access to specialized hardware?",
+      "type": "single",
+      "options": [
+        "Bare Metal",
+        "Containers",
+        "Serverless Computing",
+        "Virtual Machines"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-41",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 508,
+      "q": "What is the default public registry for Docker images?",
+      "type": "single",
+      "options": [
+        "GitHub",
+        "AWS",
+        "Jenkins Hub",
+        "Docker Hub"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-42",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 509,
+      "q": "In Jenkins, what is a “job”?",
+      "type": "single",
+      "options": [
+        "A VM image",
+        "A Docker container",
+        "A project that automates tasks like building code",
+        "A password hash"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-44",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 510,
+      "q": "What is Continuous Deployment?",
+      "type": "single",
+      "options": [
+        "Automatically deploying every version marked production-ready",
+        "Always writing new features",
+        "Using only staging environments",
+        "Building Docker images locally"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-45",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 511,
+      "q": "Which option in Jenkins triggers a second job after the first completes?",
+      "type": "single",
+      "options": [
+        "Canary deployment",
+        "Dockerfile chaining",
+        "Docker commit",
+        "Build Trigger"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-46",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 512,
+      "q": "Which cloud model combines private and public clouds?",
+      "type": "single",
+      "options": [
+        "On-Premises",
+        "Edge Cloud",
+        "Hybrid Cloud",
+        "Bare Metal"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-47",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 513,
+      "q": "In serverless computing, when are costs typically incurred?",
+      "type": "single",
+      "options": [
+        "Only during deployment",
+        "When building the application",
+        "Only when functions are executed",
+        "Always running"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-48",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 514,
+      "q": "Which command builds a Docker image from a Dockerfile?",
+      "type": "single",
+      "options": [
+        "docker pull",
+        "docker build",
+        "docker exec",
+        "docker run"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Answer inferred in the supplied reviewer; not independently verified.",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-49",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 515,
+      "q": "Which command starts a Docker container in detached mode?",
+      "type": "single",
+      "options": [
+        "docker commit",
+        "docker exec -it",
+        "docker run -d",
+        "docker pull"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Summative Assessment 3",
+      "sources": [
+        {
+          "source": "SA3-Networking-Reviewer.html",
+          "number": "S3-50",
+          "assessment": "Summative Assessment 3"
+        }
+      ]
+    },
+    {
+      "id": 516,
+      "q": "Which lab includes system administration tasks?",
+      "type": "single",
+      "options": [
+        "API Lab",
+        "Python Lab",
+        "Linux Review Lab",
+        "Network Lab"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 1,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 517,
+      "q": "Which Python method is used for reading and writing files?",
+      "type": "single",
+      "options": [
+        "writefile()",
+        "get()",
+        "open()",
+        "readfile()"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 2,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 518,
+      "q": "Which Python loop is often used to iterate over a list?",
+      "type": "single",
+      "options": [
+        "def",
+        "for",
+        "while",
+        "if"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 3,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 519,
+      "q": "A VM is also known as a:",
+      "type": "single",
+      "options": [
+        "Guest",
+        "Server",
+        "Sandbox",
+        "Container"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 5,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 520,
+      "q": "The DEVASC course prepares learners for:",
+      "type": "single",
+      "options": [
+        "Network automation and programmability",
+        "Mobile app development",
+        "Cloud gaming",
+        "Basic PC repair"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 6,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 521,
+      "q": "Python is described as:",
+      "type": "single",
+      "options": [
+        "Free, open, and multiplatform",
+        "A proprietary language",
+        "Only used for gaming",
+        "Only used for mobile apps"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 7,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 522,
+      "q": "What symbol is used to define a dictionary in Python?",
+      "type": "single",
+      "options": [
+        "{}",
+        "()",
+        "[]",
+        "<>"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 8,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 523,
+      "q": "Which module objective is emphasized in Module 1?",
+      "type": "single",
+      "options": [
+        "Use Python and Linux skills",
+        "Learn APIs",
+        "Manage cloud networks",
+        "Configure routers"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 9,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 524,
+      "q": "What does VM stand for?",
+      "type": "single",
+      "options": [
+        "Virtual Model",
+        "Virtual Management",
+        "Virtual Machine",
+        "Virtual Module"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 11,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 525,
+      "q": "Which lab covers reviewing data types and variables?",
+      "type": "single",
+      "options": [
+        "Python Programming Review Lab",
+        "Linux Review Lab",
+        "API Lab",
+        "Networking Lab"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 12,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 526,
+      "q": "Which lab task involves preparing your computer for virtualization?",
+      "type": "single",
+      "options": [
+        "Linux Review",
+        "Networking Basics",
+        "Install the Virtual Lab Environment",
+        "Python Programming Review"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 14,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 527,
+      "q": "Linux is most commonly used in:",
+      "type": "single",
+      "options": [
+        "Gaming consoles only",
+        "Only Windows-based systems",
+        "Social media apps",
+        "Servers, IoT devices, smartphones"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 15,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 528,
+      "q": "DevNet forums are located at:",
+      "type": "single",
+      "options": [
+        "devnetsupport.cisco.com",
+        "facebook.com/cisco",
+        "dockerhub.com/cisco",
+        "github.com/devnet"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 26,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 529,
+      "q": "Which online resource provides API documentation for developers?",
+      "type": "single",
+      "options": [
+        "Webex Teams",
+        "DevNet TV",
+        "Cisco Press",
+        "DevNet Home page at developer.cisco.com"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 28,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 530,
+      "q": "Which resource mimics the overall DevNet site for training?",
+      "type": "single",
+      "options": [
+        "DevNet Learning Labs",
+        "Cisco Packet Tracer",
+        "Automation Exchange",
+        "Ecosystem Exchange"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 29,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 531,
+      "q": "Which DevNet Exchange has over 1,500 solutions?",
+      "type": "single",
+      "options": [
+        "Sandbox",
+        "Ecosystem Exchange",
+        "Automation Exchange",
+        "Code Exchange"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 30,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 532,
+      "q": "What is the purpose of DevNet Sandboxes?",
+      "type": "single",
+      "options": [
+        "Sell Cisco devices",
+        "Virtualize video games",
+        "Build physical networking labs",
+        "Provide hands-on exploration of software and APIs"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 32,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 533,
+      "q": "Which DevNet Exchange is directly tied to sharing automation scripts?",
+      "type": "single",
+      "options": [
+        "Ecosystem Exchange",
+        "Code Exchange",
+        "DevNet TV",
+        "Automation Exchange"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 33,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4015,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 534,
+      "q": "Which DevNet Exchange lists solutions across industries and geographies?",
+      "type": "single",
+      "options": [
+        "Ecosystem Exchange",
+        "Router Exchange",
+        "Code Exchange",
+        "Automation Exchange"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 35,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 40,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4020,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 535,
+      "q": "DevNet developer program integrates which of the following?",
+      "type": "single",
+      "options": [
+        "Website, tools, sandboxes, forums, documentation",
+        "Virtual gaming environments",
+        "Cisco router sales",
+        "Linux-only training"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 37,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 536,
+      "q": "Which DevNet Exchange provides categorized source code using GitHub APIs?",
+      "type": "single",
+      "options": [
+        "Automation Exchange",
+        "Sandbox Exchange",
+        "Ecosystem Exchange",
+        "Code Exchange"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 38,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 39,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 537,
+      "q": "Which testing ensures old features still work after changes?",
+      "type": "single",
+      "options": [
+        "Regression Testing",
+        "System Testing",
+        "Load Testing",
+        "Smoke Testing"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 54,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 538,
+      "q": "Which keyword defines a function in Python?",
+      "type": "single",
+      "options": [
+        "return",
+        "function",
+        "def",
+        "func"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 55,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 539,
+      "q": "Which principle says \"Keep It Simple, Stupid\"?",
+      "type": "single",
+      "options": [
+        "SOLID",
+        "DRY",
+        "Agile",
+        "KISS"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 59,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 540,
+      "q": "Which Git command combines branch changes?",
+      "type": "single",
+      "options": [
+        "git checkout",
+        "git init",
+        "git merge",
+        "git clone"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 60,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 541,
+      "q": "What is the primary advantage of Agile?",
+      "type": "single",
+      "options": [
+        "Heavy documentation",
+        "Long release cycles",
+        "Flexibility and adaptability",
+        "Predictability"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 62,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 542,
+      "q": "Which principle encourages short, focused functions?",
+      "type": "single",
+      "options": [
+        "YAGNI",
+        "KISS",
+        "DRY",
+        "Single Responsibility Principle"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 64,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 543,
+      "q": "Which status code means 'Service Unavailable'?",
+      "type": "single",
+      "options": [
+        "502",
+        "200",
+        "503",
+        "400"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 75,
+          "assessment": "Midterm Assessment"
+        },
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4039,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 544,
+      "q": "RPC stands for:",
+      "type": "single",
+      "options": [
+        "Random Protocol Communication",
+        "Resource Protocol Control",
+        "Remote Procedure Call"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 77,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 545,
+      "q": "Which category of HTTP status codes indicates success?",
+      "type": "single",
+      "options": [
+        "1xx",
+        "4xx",
+        "2xx",
+        "3xx"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 80,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 546,
+      "q": "Which authentication method uses unique alphanumeric keys assigned to users?",
+      "type": "single",
+      "options": [
+        "Basic Authentication",
+        "Bearer Token",
+        "API Key",
+        "Certificate"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 81,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 547,
+      "q": "What is the primary purpose of an API?",
+      "type": "single",
+      "options": [
+        "To allow software to communicate with hardware",
+        "To allow one piece of software to communicate with another",
+        "To replace operating systems",
+        "To configure network devices"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 82,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 548,
+      "q": "Which protocol is widely used for combining authentication and authorization?",
+      "type": "single",
+      "options": [
+        "Bearer Token",
+        "OAuth",
+        "API Key",
+        "Basic Authentication"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "Netcomms_Devnet_Midterms_Reviewer.html",
+          "number": 84,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 549,
+      "q": "Which command is used to create an empty file in Linux?",
+      "options": [
+        "ls",
+        "mkdir",
+        "touch",
+        "cat"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "The source marks \"touch\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4001,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 550,
+      "q": "Webex Teams installation is part of which lab?",
+      "options": [
+        "Linux Unhatched",
+        "Virtual Lab Environment",
+        "GitHub Setup",
+        "Python Essentials"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "The source marks \"Virtual Lab Environment\" as the best-estimate answer. Course-specific item; best estimate is Virtual Lab Environment.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4002,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 551,
+      "q": "Which free online course is suggested if you struggle with Python?",
+      "options": [
+        "Linux Essentials",
+        "Python Essentials",
+        "DevNet Sandbox",
+        "Webex Essentials"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "The source marks \"Python Essentials\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4003,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 552,
+      "q": "Which of the following is a Python data type?",
+      "options": [
+        "ICMP",
+        "Integer",
+        "GET",
+        "HTML"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "The source marks \"Integer\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4004,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 553,
+      "q": "The physical computer that hosts a VM is often referred to as:",
+      "options": [
+        "Server",
+        "Client",
+        "Guest",
+        "Host"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "The source marks \"Host\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4007,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 554,
+      "q": "DevNet Developer Support provides help for:",
+      "options": [
+        "Windows-only issues",
+        "Gaming configurations",
+        "API integrations, connections, and developer use cases",
+        "Consumer hardware troubleshooting"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "The source marks \"API integrations, connections, and developer use cases\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4016,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 555,
+      "q": "DevNet Knowledge Base consists of:",
+      "options": [
+        "Cisco IOS manuals",
+        "Webinars only",
+        "Python-only guides",
+        "Troubleshooting articles for reference"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "The source marks \"Troubleshooting articles for reference\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4017,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 556,
+      "q": "Which HTTP method is typically used to create a new resource?",
+      "options": [
+        "DELETE",
+        "PUT",
+        "GET",
+        "POST"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "The source marks \"POST\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4035,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 557,
+      "q": "Which status code means 'Internal Server Error'?",
+      "options": [
+        "403",
+        "500",
+        "200",
+        "404"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "The source marks \"500\" as the best-estimate answer.",
+      "module": "Midterm Assessment",
+      "sources": [
+        {
+          "source": "CS0016-Networking-and-Communications-2A-Midterm-Assessment-Question-Bank.json",
+          "number": 4037,
+          "assessment": "Midterm Assessment"
+        }
+      ]
+    },
+    {
+      "id": 558,
+      "q": "Which tool allows UCS automation using PowerShell cmdlets?",
+      "options": [
+        "Cobra SDK",
+        "UCS PowerTool",
+        "UCS Ansible",
+        "UCS Director"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 16,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 16,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 559,
+      "q": "Cisco NSO’s Device Manager creates:",
+      "options": [
+        "UCS profiles",
+        "Service templates only",
+        "API Inspector logs",
+        "Transactional change sequences"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 17,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 17,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 560,
+      "q": "Cisco Firepower Management Center integrates with:",
+      "options": [
+        "ISE",
+        "DNA Center",
+        "Meraki",
+        "UCS"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "Firepower Management Center integrates with Cisco ISE through pxGrid.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 18,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 18,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 561,
+      "q": "Cisco Webex Teams provides:",
+      "options": [
+        "Router provisioning",
+        "Malware scanning",
+        "Messaging and meetings",
+        "Compute virtualization"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "Webex Teams is for collaboration, including messaging and meetings.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 19,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 19,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 562,
+      "q": "Which API in DNA Center allows automation of services and functions?",
+      "options": [
+        "Intent API",
+        "UDS",
+        "Cobra SDK",
+        "xAPI"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "DNA Center exposes its platform capabilities through the Intent API.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 20,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 26,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 20,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 26,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 563,
+      "q": "Which API is used to customize Cisco Webex devices?",
+      "options": [
+        "AXL",
+        "DNA Intent API",
+        "xAPI",
+        "UDS"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "Webex device customization and control use the xAPI.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 21,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 21,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 564,
+      "q": "Which Cisco platform provides WAN transport independence and embedded security?",
+      "options": [
+        "UCS",
+        "ACI",
+        "SD-WAN",
+        "Meraki"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 22,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 22,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 565,
+      "q": "Cisco Intersight provides integrations with:",
+      "options": [
+        "UCS PowerTool",
+        "Ansible modules",
+        "Terraform only",
+        "DNA SDK"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 23,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 23,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 566,
+      "q": "Webex Board, Room, and Desk devices belong to which family?",
+      "options": [
+        "UCS",
+        "Webex Devices",
+        "Meraki",
+        "ACI"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 24,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 24,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 567,
+      "q": "Which command enables NETCONF on IOS XE devices?",
+      "options": [
+        "enable-netconf",
+        "netconf-yang",
+        "config netconf",
+        "restconf enable"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "The IOS XE global configuration command is netconf-yang.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 25,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 25,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 568,
+      "q": "Which Cisco solution provides cloud-managed networking with wireless, switching, and security?",
+      "options": [
+        "ACI",
+        "NSO",
+        "Meraki",
+        "UCS"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "Meraki is Cisco’s cloud-managed networking platform.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 27,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 27,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 569,
+      "q": "Which Cisco security tool provides sandboxing for suspicious files?",
+      "options": [
+        "Meraki",
+        "ISE",
+        "AMP",
+        "Umbrella"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 28,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 28,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 570,
+      "q": "Cisco Meraki Dashboard API uses:",
+      "options": [
+        "NX-API",
+        "REST over HTTPS with JSON",
+        "SOAP/XML",
+        "gRPC"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 29,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 29,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 571,
+      "q": "The Meraki Location Scanning API is often used in:",
+      "options": [
+        "SD-WAN controllers",
+        "Routing protocols",
+        "Retail and conference deployments",
+        "UCS servers"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 30,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 30,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 572,
+      "q": "Which Umbrella API provides threat intelligence lookups?",
+      "options": [
+        "Enforcement API",
+        "Reporting API",
+        "Devices API",
+        "Investigate API"
+      ],
+      "answer": [
+        3
+      ],
+      "type": "single",
+      "explanation": "Umbrella Investigate provides threat intelligence lookups.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 31,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 31,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 573,
+      "q": "Which feature allows adding buttons or widgets to Webex Touch 10?",
+      "options": [
+        "UI Extensions",
+        "xAPI only",
+        "Cobra SDK",
+        "UCS Profiles"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "UI Extensions add custom controls to Webex device interfaces.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 33,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 33,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 574,
+      "q": "Cisco UCS Director provides which feature for users?",
+      "options": [
+        "Intersight Ansible",
+        "API Inspector",
+        "Self-service catalog",
+        "UI Extensions"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "UCS Director includes a self-service catalog.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 34,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 34,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 575,
+      "q": "Cisco NSO uses which modeling language?",
+      "options": [
+        "YANG",
+        "XML",
+        "JSON Schema",
+        "OpenAPI"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 35,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 35,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 576,
+      "q": "Which of the following is NOT a Cisco DevNet technology center?",
+      "options": [
+        "Gaming",
+        "Collaboration",
+        "Security",
+        "Cloud"
+      ],
+      "answer": [
+        0
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 36,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 36,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 577,
+      "q": "AXL in Unified CM is based on:",
+      "options": [
+        "GraphQL",
+        "REST",
+        "SOAP/XML",
+        "NETCONF"
+      ],
+      "answer": [
+        2
+      ],
+      "type": "single",
+      "explanation": "",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 38,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 38,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    },
+    {
+      "id": 578,
+      "q": "Which of the following is NOT a YANG node type?",
+      "options": [
+        "Leaf",
+        "Root",
+        "List",
+        "Container"
+      ],
+      "answer": [
+        1
+      ],
+      "type": "single",
+      "explanation": "Root is not a YANG node type; leaf, list, and container are.",
+      "module": "Summative Assessment 4",
+      "sources": [
+        {
+          "source": "SA4-NETCOMMS.html",
+          "number": 39,
+          "assessment": "Summative Assessment 4"
+        },
+        {
+          "source": "1TSY2627CS0016TN36-7-S4-SUMMATIVE_Summative_Assessment_4_Module_7_and_M.html",
+          "number": 39,
+          "assessment": "Summative Assessment 4"
+        }
+      ]
+    }
+  ]
+}

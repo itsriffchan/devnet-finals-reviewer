@@ -32,7 +32,7 @@ Every question must include:
 
 | Field | Type | Requirements |
 | --- | --- | --- |
-| `id` | integer | Positive and stable for the question. IDs must not collide with other banks when loaded into the same app. The current DevNet bank uses IDs 1–421; use IDs starting at 422 for an additional bank unless the app is changed to namespace IDs. |
+| `id` | integer | Positive and stable for the question. IDs must not collide with other banks. DevNet uses IDs 1–421, and the assessment bank uses 422–578. Use IDs starting at 579 for future questions. |
 | `type` | string | One of `single`, `multi`, or `match`. |
 | `q` | string | The question text. Do not include HTML. The app numbers questions when displaying them. |
 | `module` | string | A non-empty bank/category label, such as `Summative 1` or `Assessment 2`. |
@@ -105,3 +105,28 @@ EMBEDDED_IMAGES["422"] = {
 
 Use only the keys needed; `answer` is optional. Adding image fields directly to
 a JSON question requires updating the app to read those fields.
+
+## Assessment grouping and duplicate references
+
+`question-banks/assessments.json` follows this schema and adds a `banks` array.
+Each bank has a `module`, `label`, `questionIds` for its unique questions,
+`references` for questions already owned by another assessment or DevNet, and
+a `needsReview` count. A reference contains `questionId`, `collection`
+(`reviewer` or `assessments`), `module`, and `question` for traceability.
+References are internal metadata and are not displayed in the UI or included as
+additional quiz entries. Banks without playable questions are hidden in the UI.
+
+Each imported question also has a `sources` array containing `source` (filename),
+`number` (original question number or ID), and `assessment`. Preserve these
+appearances when merging duplicates. Give each new question exactly one `module`;
+record other appearances as sources and bank references.
+
+`question-banks/import-report.json` preserves the import decisions, excluded
+incomplete question, and source answer disagreements. Compare stems, choices,
+answers, code/exhibits, and matching pairs before merging; similar topics alone
+do not establish a duplicate. Keep existing IDs stable.
+
+Run `node scripts/build-assessments.cjs` after editing the maintained bank.
+The generated JSON script in `index.html` keeps both file opening and static
+hosting functional without fetching a local JSON file. Use
+`node --test tests/assessments.test.cjs` to verify integrity and the embedded copy.
