@@ -26,3 +26,6 @@ Contains all 421 question occurrences from the 19 source PDFs:
 - 7.8.2 Module 7: Introduction to Automating, Developing, and Deploying Applications with Cisco Quiz (Answers)   
 - 8.8.4 Module 8: Cisco Platforms and Development Quiz (Answers)
 
+For the JSON structure to use when adding another question bank, see
+[FORMAT.md](FORMAT.md).
+
