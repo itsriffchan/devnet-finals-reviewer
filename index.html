@@ -441,7 +441,7 @@ const QUESTIONS = [
     "answer": [
       3
     ],
-    "explanation": "Private clouds \u2013 Cloud-based applications and services offered in a private cloud are intended for a specific organization or entity, such as the government. A private cloud can be set up using the organization's private network, though this can be expensive to build and maintain. A private cloud can also be managed by an outside organization with strict access security.",
+    "explanation": "Private clouds – Cloud-based applications and services offered in a private cloud are intended for a specific organization or entity, such as the government. A private cloud can be set up using the organization's private network, though this can be expensive to build and maintain. A private cloud can also be managed by an outside organization with strict access security.",
     "module": "Course Final"
   },
   {
@@ -1324,7 +1324,7 @@ const QUESTIONS = [
     "id": 51,
     "type": "single",
     "q": "51. Refer to the exhibit. A network engineer has created a Jenkins pipeline. Which menu option would the engineer use to run the pipeline?",
-    "exhibit": "Jenkins \u00bb JobWtihTypo \u00bb Ask\n- Back to Dashboard\n- Status\n- Changes\n- Workspace\n- Build Now\n- Configure\n- Ask for renaming\n- Ask for deletion",
+    "exhibit": "Jenkins » JobWtihTypo » Ask\n- Back to Dashboard\n- Status\n- Changes\n- Workspace\n- Build Now\n- Configure\n- Ask for renaming\n- Ask for deletion",
     "options": [
       "Configure",
       "Changes",
@@ -2392,8 +2392,7 @@ const QUESTIONS = [
   {
     "id": 108,
     "type": "single",
-    "q": "108. A system administrator issues the apt-get upgrade command on a Linux operating system. What is the purpose of this command?",
-    "explanation": "When the apt-get upgrade command is issued in a Linux terminal, all installed applications will attempt to upgrade to the latest version available.",
+    "q": "1. A system administrator issues the apt-get upgrade command on a Linux operating system. What is the purpose of this command?",
     "options": [
       "Every application installed will update itself to the latest version.",
       "Operating system updates are downloaded and will be installed.",
@@ -2403,13 +2402,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "When the apt-get upgrade command is isued in a Linux terminal, all installed applications will attempt to upgrade to the latest version available.",
     "module": "Module 1"
   },
   {
     "id": 109,
     "type": "single",
-    "q": "109. A Linux system administrator is searching the passwd file for any username that starts with a digit. Which grep command should the administrator use?",
-    "explanation": "The caret (^) regex modifier indicates the start of a string, and [0-9] matches a single digit character, so grep '^[0-9]' /etc/passwd finds lines starting with a digit.",
+    "q": "2. A Linux system administrator is searching the passwd file for any username that starts with a digit. Which grep command should the administrator use?",
     "options": [
       "grep '(0-9}' /etc/passwd",
       "grep '[0-9]' /etc/passwd",
@@ -2419,13 +2418,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The grep Linux command can be used to process text line by line and to print any lines which match a specified pattern. The matching patterns are based on regular expression (regex) query modifiers used to select the appropriate content. Some regex query modifiers are as follows: _ (underscore): matches a space ^ (caret): indicates the start of a string $ (dollar sign): indicates the end of a string . (period): matches a single character, including a space * (asterisk): matches zero or more occurrences of the preceding character [ ] (square bracket): matches a character { } (curly bracket): repeats preceding character",
     "module": "Module 1"
   },
   {
     "id": 110,
     "type": "single",
-    "q": "110. What is the output when the following code is entered into a Python program interpreter?",
-    "explanation": "The Python interpreter performs concatenation of two lists without reordering the list elements.",
+    "q": "3. What is the output when the following code is entered into a Python program interpreter?",
     "exhibit": "[1,2,4,5] + [3,6]",
     "options": [
       "[1,2,3,4,5,6]",
@@ -2436,16 +2435,16 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The Python interpreter performs concatenation of two lists without reordering the list elements",
     "module": "Module 1"
   },
   {
     "id": 111,
     "type": "single",
-    "q": "111. What is displayed after the following code is entered into a Python interpreter?",
-    "explanation": "The Python interpreter will perform the operation and display the result, 32.",
+    "q": "4. What is displayed after the following code is entered into a Python interpreter?",
     "exhibit": "addition = 22 +10\nprint(addition)",
     "options": [
-      "nothing (because the print command is wrong)",
+      "nothing ( because the print command is wrong)",
       "[22]+[10]",
       "(syntaxerror)-...as there should not be a space between the numerical values",
       "32"
@@ -2453,13 +2452,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The Python interpreter will perform the operation and display the result, 32.",
     "module": "Module 1"
   },
   {
     "id": 112,
     "type": "single",
-    "q": "112. A Linux administrator is attempting to use a terminal to configure the network interface card on a computer. The administrator receives a message that the administrator does not have necessary permissions to perform the configuration. What should be done prior to the configuration command?",
-    "explanation": "Multiple terminal commands require the use of the sudo command ('super user do') as a preface to run with elevated administrator privileges.",
+    "q": "5. A Linux administrator is attempting to use a terminal to configure the network interface card on a computer. The administrator receives a message that the administrator does not have necessary permissions to perform the configuration. What should be done prior to the configuration command?",
     "options": [
       "identify a different network interface",
       "use a different user account",
@@ -2469,29 +2468,29 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Multiple terminal commands require the use of the sudo command as a preface. The command sudo means \"super user do\". Sudo will require an administrator password be entered to complete a configuration. Malicious software usually cannot do damage on its own without knowing the password first.",
     "module": "Module 1"
   },
   {
     "id": 113,
     "type": "single",
-    "q": "113. A network engineer needs to review the status of all network interfaces of a server running a Linux operating system. The engineer enters the command ifconfig -a. What is the result of this command?",
-    "explanation": "The ifconfig command with the -a modifier provides information for all network interfaces, even if they are down.",
+    "q": "18. A network engineer needs to review the status of all network interfaces of a server running a Linux operating system. The engineer enters the command ifconfig -a . What is the result of this command?",
     "options": [
+      "The host routing table will be displayed.",
       "All active interfaces will display information.",
-      "The ARP table of the computer will be displayed.",
       "Both active and inactive interfaces will display information.",
-      "The host routing table will be displayed."
+      "The ARP table of the computer will be displayed."
     ],
     "answer": [
       2
     ],
+    "explanation": "The ifconfig command with the -a modifier will provide information for all network interfaces, even if they are down.",
     "module": "Module 1"
   },
   {
     "id": 114,
     "type": "single",
-    "q": "114. A system administrator attempts to determine what is causing a computer to perform slower than normal. The administrator issues the ps command. What is displayed by this command?",
-    "explanation": "The ps command displays running/active processes using CPU time on the system.",
+    "q": "7. A system administrator attempts to determine what is causing a computer to perform slower than normal. The administrator issues the ps command. What is displayed by this command?",
     "options": [
       "current RAM usage",
       "current NIC status",
@@ -2501,13 +2500,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "The ps command can be combined with multiple modifiers to display all processes running on a computer, view a specific process, or end processes that are using CPU time.",
     "module": "Module 1"
   },
   {
     "id": 115,
     "type": "multi",
-    "q": "115. A user issues the Linux command ls -l myfile.sh to check the permission of the file myfile.sh. Which two statements describe the permissions assigned to the file? (Choose two.)",
-    "explanation": "The owner is 'self' with permissions rwx (read, write/modify, execute). The group is 'test' with permissions r-x (read and execute). Others have r-- (read only).",
+    "q": "8. A user issues the Linux command ls -l myfile.sh to check the permission of the file myfile.sh. Which two statements describe the permissions assigned to the file? (Choose two.)",
     "exhibit": "devasc@labvm:~/Documents$ ls -l myfile.sh\n-rwxr-xr-- 1 self test 15 Mar 30 21:24 myfile.sh",
     "options": [
       "Any user in the self group can read, modify, and execute the file.",
@@ -2520,13 +2519,13 @@ const QUESTIONS = [
       1,
       4
     ],
+    "explanation": "The ls -l command provides a \"long list\" format with more information that includes the following: File type: The hyphen (-) represents a regular file, the d represents a directory. File permissions: The first three letters represent the permissions of the file owner over the file, the next three letters represent the permissions of the group over the file, and the last three letters represent the permissions of others over the fie. The permission letters are as follows: r- read or copy the file w- write to the file x- execute the file hyphen (-) - no value assigned Number of hard links to the file: 1 in this case File owner, self in this case File group: test in this case File size. 15 bytes in this case",
     "module": "Module 1"
   },
   {
     "id": 116,
     "type": "single",
-    "q": "116. Which Python command creates a conditional control structure?",
-    "explanation": "The commands if and else are used for conditional logic. The commands for and while are used for repetition logic, and from is for module importing.",
+    "q": "9. Which Python command creates a conditional control structure?",
     "options": [
       "def",
       "delay",
@@ -2536,13 +2535,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The commands if and else are used for conditional logic. The commands for and while are used for repetition logic, and from is for module importing.",
     "module": "Module 1"
   },
   {
     "id": 117,
     "type": "single",
-    "q": "117. A user enters the commands as shown. What is the result after the mv command is entered?",
-    "explanation": "The mv command moves the source file to the destination directory and renames it to myfile2.sh.",
+    "q": "10. A user enters the commands as shown. What is the result after the mv command is entered?",
     "exhibit": "devasc@labvm:~/Documents$ pwd\n/home/devasc/Documents\ndevasc@labvm:~/Documents$ mv myfile.sh ../Desktop/myfile2.sh",
     "options": [
       "The file myfile.sh is copied to the /home/devasc/Desktop directory and renamed as myfile2.sh.",
@@ -2553,14 +2552,14 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The mv Linux command can be used either to move a file to a different directory or to rename a file. The syntax of the command is mv source destination . In this case, the destination filename is different and the file is renamed after it is moved.",
     "module": "Module 1"
   },
   {
     "id": 118,
     "type": "single",
-    "q": "118. A student new to Python is working in the interactive interpreter mode. The student issues the commands: Which data type is used to represent the variable ipAddress?",
-    "explanation": "In Python, a dictionary is created using curly braces {} containing key:value pairs separated by commas.",
-    "exhibit": ">>> ipAddress = {\"R1\":\"10.1.1.1\",\"R2\":\"10.2.2.1\",\"R3\":\"10.3.3.1\"}",
+    "q": "11. A student new to Python is working in the interactive interpreter mode. The student issues the commands: Which data type is used to represent the variable ipAddress?",
+    "exhibit": ">>> ipAddress = {\"R1\":\"10.1.1.1\", \"R2\":\"10.2.2.1\", \"R3\":\"10.3.3.1\"}",
     "options": [
       "list",
       "array",
@@ -2570,13 +2569,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "In Python, a variable using the dictionary type can be created by placing a sequence of elements within curly braces {}, separated by a comma. Each element in a dictionary holds a pair of values, one being the key and the other corresponding pair element being its assigned value, in the format of key:value.",
     "module": "Module 1"
   },
   {
     "id": 119,
     "type": "single",
-    "q": "119. A user issues a series of Linux commands as shown. Which directory is the current directory after the cd command is entered?",
-    "explanation": "Each '..' moves up one directory level. Moving up two levels from /home/devasc/labs/ansible/backups lands in /home/devasc/labs.",
+    "q": "13. A user issues a series of Linux commands as shown. Which directory is the current directory after the cd command is entered?",
     "exhibit": "(omitted)$ pwd\n/home/devasc/labs/ansible/backups\n(omitted)$ cd ../..",
     "options": [
       "/",
@@ -2588,16 +2587,16 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The Linux cd command is used to change from the current directory to another directory in the file system. The cd command with the .. or ../ option will move up a single directory. This option can be used in the format of multiple ../.. to move back multiple directories in the directory structure.",
     "module": "Module 1"
   },
   {
     "id": 120,
     "type": "single",
-    "q": "120. A student is learning Python in the interactive interpreter mode. The student issues the commands: What is the result?",
-    "explanation": "Multiplying a string by an integer y=2 repeats the string twice: 'TestTest'.",
+    "q": "15. A student is learning Python in the interactive interpreter mode. The student issues the commands: What is the result?",
     "exhibit": ">>> y=2\n>>> y*3\n6\n>>> 'Test'*y",
     "options": [
-      "'Test2'",
+      "'Test2",
       "'Test6'",
       "TypeError: A string type cannot be multiplied by an integer.",
       "'TestTest'",
@@ -2606,14 +2605,14 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "Python can be used to multiply numbers as well as strings. A string multiplied by an integer will produce multiple copies of the string. Because the y variable is 2, the word Test is listed twice.",
     "module": "Module 1"
   },
   {
     "id": 121,
     "type": "single",
-    "q": "121. A student is learning Python and is reviewing a Python script as follows: Under which condition will the elif statement be evaluated?",
-    "explanation": "In an if-elif-else block, the elif condition is evaluated only when the preceding if statement evaluates to false.",
-    "exhibit": "aclNum = int(input(\"What is the IPv4 ACL number? \"))\nif aclNum >= 1 and aclNum <= 99:\n     print(\"This is a standard IPv4 ACL.\")\nelif aclNum >=100 and aclNum <= 199:\n     print(\"This is an extended IPv4 ACL.\")\nelse:\n     print(\"This is not a standard or extended IPv4 ACL.\")",
+    "q": "16. A student is learning Python and is reviewing a Python script as follows: Under which condition will the elif statement be evaluated?",
+    "exhibit": "aclNum = int(input(\"What is the IPv4 ACL number? \"))\nif aclNum >= 1 and aclNum <= 99:\n    print(\"This is a standard IPv4 ACL.\")\nelif aclNum >= 100 and aclNum <= 199:\n    print(\"This is an extended IPv4 ACL.\")\nelse:\n    print(\"This is not a standard or extended IPv4 ACL.\")",
     "options": [
       "when the input is a float number",
       "when the first print statement fails",
@@ -2623,13 +2622,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "In this script, the elif statement is evaluated if the if statement is false and it is before the else statement.",
     "module": "Module 1"
   },
   {
     "id": 122,
     "type": "single",
-    "q": "122. A user issues a Linux command and the result is shown: Which Linux command is used to display the contents of the current directory as shown?",
-    "explanation": "The ls -l command displays directory contents in a long listing format showing permissions, links, owner, group, size, and timestamp.",
+    "q": "17. A user issues a Linux command and the result is shown: Which Linux command is used to display the contents of the current directory as shown?",
     "exhibit": "total 40\ndrwxr-xr-x 2 devasc devasc 4096 Mar 30 21:25 Desktop\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Documents\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Downloads\ndrwxr-xr-x 5 devasc devasc 4096 Mar 30 21:21 labs\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Music\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Pictures\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Public\ndrwxr-xr-x 5 devasc devasc 4096 Mar 30 21:24 snap\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Templates\ndrwxr-xr-x 2 devasc devasc 4096 Apr 15 19:09 Videos\ndevasc@labvm:~$",
     "options": [
       "ls -a",
@@ -2640,29 +2639,29 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "The Linux ls command with the -l option is used to display contents in the current directory with a long list', which provides more information about each file or subdirectory, such as permissions, owner, size, and creation date.",
     "module": "Module 1"
   },
   {
     "id": 123,
     "type": "single",
-    "q": "123. What is network programmability?",
-    "explanation": "Network programmability is defined as the ability to configure, monitor, and react to events in the network in real time through the use of APIs.",
+    "q": "1. What is network programmability?",
     "options": [
       "the ability to easily monitor network devices using traditional network protocols",
-      "the ability to program network devices using repetitive manual configuration via a terminal and command sets",
+      "the ability to program network devices using repettive manual configuration via a terminal and command sets",
       "the ability to configure, monitor, and react to events in the network in real time",
       "the ability to configure virtualized networks and deploy virtualized services in real time"
     ],
     "answer": [
       2
     ],
+    "explanation": "Network programmability is defined as the abity to configure, monitor, and react to events in the network in real tme through the use of APIs.",
     "module": "Module 2"
   },
   {
     "id": 124,
     "type": "single",
-    "q": "124. What is the purpose of Cisco DevNet?",
-    "explanation": "Cisco DevNet exists to teach everyone about the different Cisco API offerings and how to use them, alongside generic coding courses.",
+    "q": "2. What is the purpose of Cisco DevNet?",
     "options": [
       "to be the central resource for everything about networking at Cisco",
       "to teach everyone about the different Cisco API offerings and how to use them",
@@ -2672,13 +2671,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Cisco DevNet exists to teach everyone about the different Cisco API offerings and how to use them. In addition, DevNet also teaches generic coding courses.",
     "module": "Module 2"
   },
   {
     "id": 125,
     "type": "multi",
-    "q": "125. What are two benefits of using APIs and integrations between applications? (Choose two.)",
-    "explanation": "Integrations build a network between multiple applications, allowing them to share data, request actions to be performed, or notify each other when a specific event happens.",
+    "q": "3. What are two benefits of using APIs and integrations between applications? (Choose two.)",
     "options": [
       "Integrations are used to verify compatibility between different applications.",
       "Integrations enable the applications to run a Docker instance using Hyper-V.",
@@ -2690,13 +2689,13 @@ const QUESTIONS = [
       3,
       4
     ],
+    "explanation": "Integrations build a network between multiple applications. This allows the applications to share data, request actions to be performed, or even notify each other when a specific event happens.",
     "module": "Module 2"
   },
   {
     "id": 126,
     "type": "single",
-    "q": "126. What is the contracted response time after a developer opens a case-based ticket with the DevNet support service?",
-    "explanation": "The contracted response time on DevNet developer support case-based tickets is within one business day.",
+    "q": "4. What is the contracted response time after a developer opens a case-based ticket with the DevNet support service?",
     "options": [
       "one week",
       "five business days",
@@ -2706,13 +2705,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The response time on developer support case-based tickets is within one business day.",
     "module": "Module 2"
   },
   {
     "id": 127,
     "type": "single",
-    "q": "127. Which Cisco DevNet developer support option provides 1-on-1 support to the members of the Solution Partner program?",
-    "explanation": "The case-based ticket DevNet developer support option provides 1-on-1 support for certain Cisco APIs.",
+    "q": "5. Which Cisco DevNet developer support option provides 1-on-1 support to the members of the Solution Partner program?",
     "options": [
       "case-based ticket",
       "community forum",
@@ -2722,45 +2721,45 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The case-based ticket DevNet developer support option provides 1-on-1 support for certain Cisco APIs at a cost.",
     "module": "Module 2"
   },
   {
     "id": 128,
     "type": "single",
-    "q": "128. Which technology trend enables an industry shift towards automation, applications, and integrations?",
-    "explanation": "Advanced API capabilities are driving the IT industry shift toward automation, applications, and integrations.",
+    "q": "6. Which technology trend enables an industry shift towards automation, applications, and integrations?",
     "options": [
-      "smaller and faster CPUs",
+      "smaler and faster CPUs",
       "advanced API capabilities",
       "increased storage and RAM",
-      "increased internet connection bandwidth"
+      "increased intenet connection bandwidth"
     ],
     "answer": [
       1
     ],
+    "explanation": "APIs, known as application programming interfaces, are causing a shift in the IT industry through the replacement of repetitive manual tasks with automation.",
     "module": "Module 2"
   },
   {
     "id": 129,
     "type": "single",
-    "q": "129. What resources are available in the Cisco DevNet sandboxes?",
-    "explanation": "Cisco DevNet sandboxes provide users with free production-like development and code testing environments for Cisco technologies.",
+    "q": "7. What resources are available in the Cisco DevNet sandboxes?",
     "options": [
       "self-paced tutorials that cover a wide range of automation and integration topics",
       "support for developer-related issues through the use of forums and live chats",
-      "a repository of sample code written by developers",
+      "a repository of sample code writen by developers",
       "production-like development and code testing environments"
     ],
     "answer": [
       3
     ],
+    "explanation": "The Cisco DevNet sandboxes provide users with a production-like development and testing environments for a lot of the Cisco technologies.",
     "module": "Module 2"
   },
   {
     "id": 130,
     "type": "single",
-    "q": "130. Which link is used from the Cisco DevNet Learning Labs to access the largest collections of labs?",
-    "explanation": "DevNet Learning Labs are organized hierarchically: Tracks contain Modules, and Modules contain Labs. Thus Tracks represent the largest collections.",
+    "q": "8. Which link is used from the Cisco DevNet Learning Labs to access the largest collections of labs?",
     "options": [
       "Sections",
       "Modules",
@@ -2770,13 +2769,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The DevNet Learning Labs consist of tracks that contain modules and modules contain labs. So, the largest collection of Learning Labs is tracks.",
     "module": "Module 2"
   },
   {
     "id": 131,
     "type": "single",
-    "q": "131. Which Cisco DevNet online resource provides use cases for network automation, including listing data and activating policies across domains?",
-    "explanation": "The Cisco DevNet Automation Exchange provides curated network automation use cases, including listing data, adding configurations, and activating policies across domains, users, and devices.",
+    "q": "9. Which Cisco DevNet online resource provides use cases for network automation, including listing data and activating policies across domains?",
     "options": [
       "Automation Exchange",
       "DevNet Learning Labs",
@@ -2786,13 +2785,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The Automation Exchange provides various use cases for network automation. Listing data Adding configurations Activating policies across domains Activating policies across users Activating policies across devices",
     "module": "Module 2"
   },
   {
     "id": 132,
     "type": "multi",
-    "q": "132. What are two requirements when participating in the DevNet Learning Labs? (Choose two.)",
-    "explanation": "Participating in DevNet Learning Labs requires only an active internet connection and logging in with a free DevNet account.",
+    "q": "10. What are two requirements when participating in the DevNet Learning Labs? (Choose two.)",
     "options": [
       "The user must successfully log in with a DevNet account.",
       "The user must have successfully passed the 200-901 DEVASC exam.",
@@ -2804,13 +2803,13 @@ const QUESTIONS = [
       0,
       2
     ],
+    "explanation": "When starting the DevNet Learning Labs for the first time there are only two requirements: You must have an internet connection. You must have a DevNet account.",
     "module": "Module 2"
   },
   {
     "id": 133,
     "type": "multi",
-    "q": "133. What are three major areas that comprise DevNet? (Choose three.)",
-    "explanation": "DevNet comprises a website, an interactive and collaborative developer community, coordinated developer tools, integrated community forums, and sandboxes.",
+    "q": "11. What are three major areas that comprise DevNet? (Choose three.)",
     "options": [
       "on-line training site for various technology vendors",
       "interactive and collaborative developer community",
@@ -2824,13 +2823,13 @@ const QUESTIONS = [
       2,
       5
     ],
+    "explanation": "DevNet is a fully-integrated developer program consisting of a website, an interactive developer community, coordinated developer tools, integrated community forums, and sandboxes.",
     "module": "Module 2"
   },
   {
     "id": 134,
     "type": "single",
-    "q": "134. What resources are available in the Cisco DevNet Code Exchange?",
-    "explanation": "The Cisco DevNet Code Exchange provides a repository of sample code written and shared by other developers.",
+    "q": "12. What resources are available in the Cisco DevNet Code Exchange?",
     "options": [
       "a repository of sample code written by other developers",
       "production-like development and code testing environments",
@@ -2840,13 +2839,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The Cisco DevNet Code Exchange provides a repository of sample code to be shared with other developers.",
     "module": "Module 2"
   },
   {
     "id": 135,
     "type": "single",
-    "q": "135. A developer issues the Linux command pip3 freeze in an activated Python 3 virtual environment. What is the function that is provided by the command?",
-    "explanation": "The pip3 freeze command outputs a list of Python 3 packages and their versions installed in the active environment.",
+    "q": "1. A developer issues the Linux command pip3 freeze in an activated Python 3 virtual environment. What is the function that is provided by the command?",
     "options": [
       "to output a list of installed Python packages",
       "to lock the current virtual environment",
@@ -2856,13 +2855,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The pip3 freeze Linux command is used to output a list of Python 3 packages installed in the current working environment.",
     "module": "Module 3"
   },
   {
     "id": 136,
     "type": "multi",
-    "q": "136. What are two characteristics of the Git version control system? (Choose two.)",
-    "explanation": "Git is an open-source distributed version control system (DVCS) available across macOS, Windows, and Linux/Unix.",
+    "q": "2. What are two characteristics of the Git version control system? (Choose two.)",
     "options": [
       "It is a local vcs.",
       "It is a centralized VCS.",
@@ -2875,13 +2874,13 @@ const QUESTIONS = [
       2,
       5
     ],
+    "explanation": "Git is available for MacOS, Windows, and Linux/Unix. It is an open source implementation of a distributed version control system.",
     "module": "Module 3"
   },
   {
     "id": 137,
     "type": "match",
-    "q": "137. Match the Lean term with a description.",
-    "explanation": "Story = user need & reason; Scrum team = holds daily standups; Sprint = time-boxed development iteration; Backlog = prioritized list of features.",
+    "q": "3. Match the Lean term with a description.",
     "pairs": [
       {
         "left": "story",
@@ -2900,13 +2899,13 @@ const QUESTIONS = [
         "right": "a prioritized list of all the features for the software being developed"
       }
     ],
+    "explanation": "Story = a simple statement of what a user needs and why; Scrum team = uses standup meetings to review progress; Sprint = a time-boxed period where working software is developed; Backlog = a prioritized list of all the features for the software being developed.",
     "module": "Module 3"
   },
   {
     "id": 138,
     "type": "single",
-    "q": "138. What characteristic describes a formal code review?",
-    "explanation": "In a formal code review, developers hold a series of meetings to review the entire codebase line by line.",
+    "q": "4. What characteristic describes a formal code review?",
     "options": [
       "Code is automatically sent for review by source code management systems once it is checked in.",
       "The entire code base is reviewed in a series of meetings.",
@@ -2916,13 +2915,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "In a formal code review developers have a series of meetings to review the whole code base and go over the code line by line, discussing each one in detail. The formal code review process promotes discussion between all of the reviewers.",
     "module": "Module 3"
   },
   {
     "id": 139,
     "type": "single",
-    "q": "139. Which fundamental Lean principle forms the basis from which all other Lean principles flow?",
-    "explanation": "Eliminating waste is the foundational principle of Lean SDLC from which all other Lean principles flow.",
+    "q": "5. Which fundamental Lean principle forms the basis from which all other Lean principles flow?",
     "options": [
       "build integrity in",
       "eliminate waste",
@@ -2932,29 +2931,28 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "The Lean SDLC methodology is built on seven principles which are focused on minimizing waste and maximizing value to the customer. The principle of eliminating waste is the most fundamental and it is the one from which all the other principles flow.",
     "module": "Module 3"
   },
   {
     "id": 140,
     "type": "single",
-    "q": "140. When a unified diff file is being reviewed, which symbol is used to indicate that a line has been added?",
-    "explanation": "In unified diff format, '+' indicates an added line, '-' indicates a removed line, '/dev/null' shows file creation/deletion, and '@@' marks a hunk header.",
+    "q": "6. When a unified diff file is being reviewed, which symbol is used to indicate that a line has been added?",
     "options": [
-      "-",
       "/dev/null",
       "@@",
       "+"
     ],
     "answer": [
-      3
+      2
     ],
+    "explanation": "",
     "module": "Module 3"
   },
   {
     "id": 141,
     "type": "single",
-    "q": "141. What special characters are used to enclose JSON objects?",
-    "explanation": "JSON objects are enclosed in curly braces {} and consist of comma-separated key:value pairs.",
+    "q": "7. What special characters are used to enclose JSON objects?",
     "options": [
       "forward slash /",
       "square brackets []",
@@ -2964,13 +2962,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Individual objects in JSON comprise key/value pairs. These individual pairs may be surrounded by braces. JSON objects may also contain multiple key/value pairs that are separated by commas, in which case the entire object is enclosed in braces.",
     "module": "Module 3"
   },
   {
     "id": 142,
     "type": "multi",
-    "q": "142. What are two features of the formal code review? (Choose two.)",
-    "explanation": "Formal code reviews involve reviewing the entire codebase across a series of meetings and promote discussion among all reviewers.",
+    "q": "8. What are two features of the formal code review? (Choose two.)",
     "options": [
       "For a quicker turnaround, it involves only one reviewer",
       "It involves the developer going through code with the reviewer line-by-line.",
@@ -2982,13 +2980,13 @@ const QUESTIONS = [
       2,
       4
     ],
+    "explanation": "In a formal code review, developers have a series of meetings to review the whole codebase and go over the code line by line, discussing each one in detail. The formal code review process promotes discussion among all of the reviewers.",
     "module": "Module 3"
   },
   {
     "id": 143,
     "type": "single",
-    "q": "143. Which statement describes the Waterfall methodology of software development?",
-    "explanation": "Waterfall follows a strict linear sequential flow where each phase must be completed before the next phase begins.",
+    "q": "9. Which statement describes the Waterfall methodology of software development?",
     "options": [
       "Process tasks are broken up into time-boxed iterations called sprints.",
       "Each step in the process must be completed before the next step starts",
@@ -2998,13 +2996,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "The Waterfall model is the earliest SDLC approach. The phases follow a linear sequential flow, where each phase begins only when the previous phase is complete.",
     "module": "Module 3"
   },
   {
     "id": 144,
     "type": "single",
-    "q": "144. What is clean code?",
-    "explanation": "Clean code follows formatting, naming, documentation, and modularity standards that make it easy to read and understand.",
+    "q": "10. What is clean code?",
     "options": [
       "code that has no reviewer comments",
       "code that has passed functional testing",
@@ -3014,13 +3012,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Clean code is code that meets common principles that make it easy to read and understand. Some of these principles are as follows: Neat formatting to generally-accepted practices Code intuitive variables and objects Documented with appropriate comments Written so that it can be reused and easily unit-tested",
     "module": "Module 3"
   },
   {
     "id": 145,
     "type": "single",
-    "q": "145. What is the role of the view component in the Model-View-Controller (MVC) flow?",
-    "explanation": "In MVC, the View is responsible for presenting the visual representation of the model data to the user.",
+    "q": "12. What is the role of the view component in the Model-View-Controller (MVC) flow?",
     "options": [
       "It accepts selected data and displays the visual representation to the user.",
       "It accepts the input and applies the required rules to format the data.",
@@ -3030,13 +3028,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The Model-View-Controller (MVC) design pattern abstracts code and responsibility into three distinct components: model, view, and controller. The controller accepts the input, manipulates the data, and sends the manipulated data to the model. The view is the visual representation of the data. There can be multiple representations of the same data.",
     "module": "Module 3"
   },
   {
     "id": 146,
     "type": "single",
-    "q": "146. A developer is constructing some functions in Python. When is a function referred to as a module in Python?",
-    "explanation": "In Python, a module is a single .py file containing packaged functions, classes, and variables that can be imported and reused.",
+    "q": "13. A developer is constructing some functions in Python. When is a function referred to as a module in Python?",
     "options": [
       "when the function is declared during the execution of a Python program",
       "when the function is initiated during the execution of a Python program",
@@ -3046,14 +3044,14 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Modules are a way to build independent and self-contained blocks of code that can be reused. A module consists of a set of functions and typically contains an interface that allows for integration with other modules. A module, in Python, is a Python file with packaged functions.",
     "module": "Module 3"
   },
   {
     "id": 147,
     "type": "single",
-    "q": "147. A student is learning Python using the interactive interpreter mode. The student issues these commands: Which command should the student use to create an object with one attribute being a valid URL?",
-    "explanation": "The __init__ constructor expects (self, host, prot), so passing ('www.cisco.com', 'http') sets self.url = 'http://www.cisco.com'.",
-    "exhibit": ">>> class Url():\n...     def __init__(self, host, prot):\n...         self.host = host\n...         self.prot = prot\n...         self.url = self.prot + \"://\" + self.host",
+    "q": "14. A student is learning Python using the interactive interpreter mode. The student issues these commands: Which command should the student use to create an object with one attribute being a valid URL?",
+    "exhibit": ">>> class Uri():\n... def_init__(self, host, prot):\n... self.host = host\n... self.prot = prot\n... self.url = self.prot + \"://\" + self.host\n>>>",
     "options": [
       ">>> url2 = Url(URL, 'http://', 'www.cisco.com')",
       ">>> url2 = Url('http', '://', 'www.cisco.com')",
@@ -3063,38 +3061,39 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "In Python, classes are a means of bundling data storage and functionality in a single structure. Each class declaration defines a new object type. As with other Python data structures and variables, class objects are instantiated as they are first used, rather than being predeclared, by using an assignment statement.",
     "module": "Module 3"
   },
   {
     "id": 148,
     "type": "match",
-    "q": "148. Match the RESTful API method to CRUD function.",
-    "explanation": "CRUD mapping to HTTP REST methods: CREATE = POST, READ = GET, UPDATE = PUT/PATCH, DELETE = DELETE.",
+    "q": "2. Match the RESTful API method to CRUD function.",
     "pairs": [
       {
-        "left": "GET",
-        "right": "READ"
+        "left": "READ",
+        "right": "GET"
       },
       {
-        "left": "POST",
-        "right": "CREATE"
+        "left": "CREATE",
+        "right": "POST"
       },
       {
         "left": "DELETE",
         "right": "DELETE"
       },
       {
-        "left": "PUT/PATCH",
-        "right": "UPDATE"
+        "left": "UPDATE",
+        "right": "PUT/PATCH"
       }
     ],
+    "explanation": "RESTful HTTP method to CRUD mapping: READ = GET, CREATE = POST, DELETE = DELETE, UPDATE = PUT/PATCH.",
     "module": "Module 4"
   },
   {
     "id": 149,
     "type": "single",
-    "q": "149. Refer to the exhibit. A network administrator is using a Python script to send a REST API request. What is the purpose of the line of code resp = requests.get(url, verify = False)?",
-    "explanation": "Setting verify=False in requests.get() disables SSL/TLS certificate verification during the HTTPS handshake (commonly used with self-signed certificates in lab/dev environments).",
+    "q": "4. Refer to the exhibit. A network administrator is using a Python script to send a REST API request. What is the purpose of the line of code resp = requests.get(url, verify = False) ?",
+    "exhibit": "import requests\nurl = \"https://sandboxdnac123.cisco.com/dna/intent/api/v1/network-device\"\nresp = requests.get(url, verify = False)",
     "options": [
       "It bypasses the certificate validation check.",
       "It tests the function of the Python requests library",
@@ -3104,33 +3103,33 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "When the scheme of the URI is HTTPS, the connection performs an SSL handshake between the client and the server in order to authenticate each other. This handshake needs to be successful before the REST API request can be sent to the API server. In a development stage, APIs with HTTPS need testing and because a valid certificate is not yet obtained, the SSL handshake process can be turned off with the code line.",
     "module": "Module 4"
   },
   {
     "id": 150,
     "type": "multi",
-    "q": "150. A client is sending a REST API request to a web server. The request includes the need for data compression. Which three values are acceptable for the Accept-Encoding request header? (Choose three.)",
-    "explanation": "Standard acceptable values for the HTTP Accept-Encoding header include gzip, compress, deflate, br, identity, and *.",
+    "q": "5. A client is sending a REST API request to a web server. The request includes the need for data compression. Which three values are acceptable for the Accept-Encoding request header? (Choose three.)",
     "options": [
-      "xz",
       "*",
+      "xz",
       "br",
       "gzip",
       "tar",
       "zip"
     ],
     "answer": [
-      1,
+      0,
       2,
       3
     ],
+    "explanation": "A few of the acceptable values for the Accept-Encoding request header are gzip, compress, deflate, br, identity, and *.",
     "module": "Module 4"
   },
   {
     "id": 151,
     "type": "single",
-    "q": "151. What is the meaning of the term flow as it relates to the OAuth 2.0 authorization framework?",
-    "explanation": "In OAuth 2.0, a 'flow' (grant flow) is the process through which a user/application authenticates with the authorization server to obtain an access token.",
+    "q": "6. What is the meaning of the term flow as it relates to the OAuth 2.0 authorization framework?",
     "options": [
       "It is the number of requests contained in the token bucket.",
       "It is a process for an API request to send authentication credentials to a web service.",
@@ -3140,13 +3139,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Open Authorization, also known as OAuth, combines authentication with authorization. It is usually the recommended form of authentication/authorization for REST APIs. OAuth 2.0 enables preregistered applications to get authorization to perform REST API requests on behalf of a user without the user needing to share its credentials with the application itself. OAuth enables the user to provide credentials directly to the authorization server to obtain an access token that can be shared with the application. This process of obtaining the token is called a flow. The application then uses this token in the REST API as a Bearer Authentication. The web service for the REST API then checks the Authorization server to make sure the token is valid and that the requester is authorized to perform the request.",
     "module": "Module 4"
   },
   {
     "id": 152,
     "type": "single",
-    "q": "152. What is a characteristic of a RESTful API?",
-    "explanation": "RESTful APIs use standard HTTP methods (GET, POST, PUT, DELETE) to retrieve and manipulate data, typically acting as northbound APIs.",
+    "q": "7. What is a characteristic of a RESTful API?",
     "options": [
       "It uses HTTP methods to gather and manipulate data.",
       "It is a southbound API.",
@@ -3156,13 +3155,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "RESTful APIs use HTTP methods to gather and manipulate data. They are northbound APIs. Because there is a defined structure for how HTTP works, it offers a consistent way to interact with RESTful APIs from multiple vendors.",
     "module": "Module 4"
   },
   {
     "id": 153,
     "type": "single",
-    "q": "153. Which characteristic of the SOAP architecture specifies communication between all similar and dissimilar application types?",
-    "explanation": "SOAP independence allows applications built in different languages and running on different operating systems to communicate seamlessly.",
+    "q": "8. Which characteristic of the SOAP architecture specifies communication between all similar and dissimilar application types?",
     "options": [
       "independence",
       "interface uniformity",
@@ -3172,13 +3171,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "SOAP was designed so that all types of applications can communicate with each other, no matter how dissimilar they are. The applications can be built using different programming languages, can run on different operating systems, and can be as dissimilar as possible.",
     "module": "Module 4"
   },
   {
     "id": 154,
     "type": "single",
-    "q": "154. In the REST API request URI example http://example.com/update/person?id=42&email=person%40example.com, which term describes the component example.com?",
-    "explanation": "In URI syntax: 'http' is the scheme, 'example.com' is the authority, '/update/person' is the path, and 'id=42&email=...' is the query.",
+    "q": "9. In the REST API request URI example http://example.com/update/person? id=42&email=person%40example.com , which term describes the component example.com ?",
     "options": [
       "query",
       "path",
@@ -3188,13 +3187,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "REST API requests are essentially HTTP requests that follow the REST principles. REST API requests are made up of 4 major components, namely, Uniform Resource Identifier (URI), HTTP Method, Header, and Body. A URI is essentially the same format as a URL used in a browser to go to a web page. The syntax consists of the following components in syntax order: Scheme - specifies which HTTP protocol should be used. Authority – also called destination, consists of two parts, host and port. Path – also known as resource path, specifies the location of the resource on the website. Query – specifies query parameters with additional details for scope, for filtering, or to clarify a request.",
     "module": "Module 4"
   },
   {
     "id": 155,
     "type": "single",
-    "q": "155. Which SOAP message root element defines the XML document as a SOAP message?",
-    "explanation": "The <Envelope> element is the mandatory root element of every SOAP XML message.",
+    "q": "10. Which SOAP message root element defines the XML document as a SOAP message?",
     "options": [
       "Meta tag",
       "Body",
@@ -3204,13 +3203,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "",
     "module": "Module 4"
   },
   {
     "id": 156,
     "type": "single",
-    "q": "156. Which type of credential information is used for the bearer authentication in REST APIs?",
-    "explanation": "Bearer authentication uses a bearer token, which is a cryptographic string generated by an authentication server.",
+    "q": "11. Which type of credential information is used for the bearer authentication in REST APIs?",
     "options": [
       "a username and password set by the client",
       "a password encoded using Base64",
@@ -3220,13 +3219,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "Bearer Authentication uses a bearer token, which is a string generated by an authentication server such as an Identity Service (IdS).",
     "module": "Module 4"
   },
   {
     "id": 157,
     "type": "multi",
-    "q": "157. What are two purposes for using rate limits on public and unrestricted APIs? (Choose two.)",
-    "explanation": "Rate limits prevent server overload from excessive concurrent requests, improve service and response times for all users, and mitigate DoS attacks.",
+    "q": "12. What are two purposes for using rate limits on public and unrestricted APIs? (Choose two.)",
     "options": [
       "to avoid a server overloading from too many requests at the same time",
       "to limit the number of authorization requests per API call",
@@ -3238,13 +3237,13 @@ const QUESTIONS = [
       0,
       2
     ],
+    "explanation": "Using an API rate limit is a way for a web service to control the number of requests a user or application can make per defined unit of time and it is considered a best practice for public and unrestricted APIs. Some benefits of using rate limits include the following: Avoid a server overload from too many requests at once. Provide better service and response time to all users. Protect against a denial of service (DoS) attack.",
     "module": "Module 4"
   },
   {
     "id": 158,
     "type": "single",
-    "q": "158. Which HTTP response status code indicates that the user is not authenticated to access the site?",
-    "explanation": "401 Unauthorized indicates that the client is not authenticated to access the site or API endpoint (whereas 403 Forbidden means authenticated but lacking permission).",
+    "q": "13. Which HTTP response status code indicates that the user is not authenticated to access the site?",
     "options": [
       "201",
       "400",
@@ -3255,13 +3254,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Most common HTTP status codes include the following: • 200 – OK (using GET or POST to exchange data with an API successfully) • 201 – Created (creating resources by using a REST API call successfully) • 400 – Bad Request (The request from the client is failed due to client-side issue.) • 401 – Unauthorized (The client is not authenticated to access site or API call.) • 403 – Forbidden (The access request is not granted based on the supplied credentials.) • 404 – Not Found (The page requested at HTTP URL location does not exist or is hidden.)",
     "module": "Module 4"
   },
   {
     "id": 159,
     "type": "single",
-    "q": "159. Which API architectural style uses an XML-based messaging protocol to communicate between applications?",
-    "explanation": "SOAP (Simple Object Access Protocol) is an XML-based messaging protocol used for structured application communication.",
+    "q": "14. Which API architectural style uses an XML-based messaging protocol to communicate between applications?",
     "options": [
       "SOAP",
       "REST",
@@ -3271,13 +3270,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "Simple Object Access Protocol (SOAP) is a messaging protocol used when applications need to communicate. It is an XML-based protocol that was developed by Microsoft.",
     "module": "Module 4"
   },
   {
     "id": 160,
     "type": "single",
-    "q": "160. A network engineer is learning about Rest APIs. When executing a particular API, the server responds with curl. How is this information useful?",
-    "explanation": "API playgrounds/docs return the equivalent curl command showing how to reproduce the request and access the response body from a CLI.",
+    "q": "15. A network engineer is learning about Rest APIs. When executing a particular API, the server responds with curl. How is this information useful?",
     "options": [
       "Curl shows the retrieved information in JSON format.",
       "Curl shows how to access the content displayed in the response body using curl.",
@@ -3287,13 +3286,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Clients for URLs (curl or cURL) is a tool used on many platforms for getting or sending files using URL syntax. The information returned can be copied, then used from a command prompt with the curl command to either get information using the GET parameter or send data using the POST parameter.",
     "module": "Module 4"
   },
   {
     "id": 161,
     "type": "single",
-    "q": "161. In which situation would a synchronous API be used?",
-    "explanation": "Synchronous APIs respond immediately and directly to a request, such as when retrieving data directly from memory or a database.",
+    "q": "16. In which situation would a synchronous API be used?",
     "options": [
       "when a server is not part of the process",
       "when the original API request or data from the request is delayed",
@@ -3303,13 +3302,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Synchronous APIs respond to a request directly and immediately such as when data is being provided from memory or a database. In contrast, asynchronous APIs may send a notification that a data request has been made, send the data later, trigger a callback to provide the data, or process the request and then take an appropriate action. The action can be immediate, but it does not have to be.",
     "module": "Module 4"
   },
   {
     "id": 162,
     "type": "single",
-    "q": "162. What command can a technician use on a computer to see if DNS is functioning properly?",
-    "explanation": "The nslookup command queries DNS servers to verify name resolution functionality.",
+    "q": "1. What command can a technician use on a computer to see if DNS is functioning properly?",
     "options": [
       "ipconfig",
       "net share",
@@ -3319,13 +3318,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "The nslookup command can be used to test DNS functionality.",
     "module": "Module 5"
   },
   {
     "id": 163,
     "type": "multi",
-    "q": "163. Which two OSI model layers have the same functionality as two layers of the TCP/IP model? (Choose two.)",
-    "explanation": "The OSI Transport layer corresponds directly to the TCP/IP Transport layer, and the OSI Network layer corresponds directly to the TCP/IP Internet layer.",
+    "q": "2. Which two OSI model layers have the same functionality as two layers of the TCP/IP model? (Choose two.)",
     "options": [
       "physical",
       "data link",
@@ -3337,13 +3336,13 @@ const QUESTIONS = [
       2,
       3
     ],
+    "explanation": "The OSI transport layer is functionally equivalent to the TCP/IP transport layer, and the OSI network layer is equivalent to the TCP/IP Internet layer. The OSI data link and physical layers together are equivalent to the TCP/IP network access layer. The OSI session layer (with the presentation layer) is included within the TCP/IP application layer.",
     "module": "Module 5"
   },
   {
     "id": 164,
     "type": "single",
-    "q": "164. What is one advantage of using the cut-through switching method instead of the store-and-forward switching method?",
-    "explanation": "Cut-through switching forwards frames as soon as the destination MAC address is read, providing lower latency suitable for HPC applications.",
+    "q": "3. What is one advantage of using the cut-through switching method instead of the store-and-forward switching method?",
     "options": [
       "provides the flexibility to support any of Ethernet speeds",
       "has a lower latency appropriate for high-performance computing applications",
@@ -3353,13 +3352,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Cut-through switching provides lower latency switching for high-performance computing (HPC) applications. Cut-through switching allows more invalid frames to cross the network than store-and-forward switching. The cut-through switching method can make a forwarding decision as soon as it looks up the destination MAC address of the frame.",
     "module": "Module 5"
   },
   {
     "id": 165,
     "type": "single",
-    "q": "165. Which solution improves web response time by deploying multiple web servers and DNS servers?",
-    "explanation": "Load balancing distributes incoming client requests across multiple web servers and DNS servers to improve response time and availability.",
+    "q": "4. Which solution improves web response time by deploying multiple web servers and DNS servers?",
     "options": [
       "memcaching",
       "distributed databases",
@@ -3369,13 +3368,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "Maintaining availability is the primary concern for companies working with big data. Some solutions to improve the availability include the following: Load Balancing – deploying multiple web servers and DNS servers to respond to requests simultaneously Distributed Databases – improving database access speed and demands Memcaching – offloading demand on database servers by keeping frequently requested data available in memory for fast access Sharding – partitioning a large relational database across multiple servers to improve search speed",
     "module": "Module 5"
   },
   {
     "id": 166,
     "type": "single",
-    "q": "166. What will a host on an Ethernet network do if it receives a frame with a unicast destination MAC address that does not match its own MAC address?",
-    "explanation": "When a NIC receives a unicast Ethernet frame whose destination MAC address does not match its own, it discards the frame.",
+    "q": "5. What will a host on an Ethernet network do if it receives a frame with a unicast destination MAC address that does not match its own MAC address?",
     "options": [
       "It will remove the frame from the media.",
       "It will forward the frame to the next host.",
@@ -3385,13 +3384,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "In an Ethernet network, each NIC in the network checks every arriving frame to see if the destination MAC address in the frame matches its own MAC address. If there is no match, the device discards the frame. If there is a match, the NIC passes the frame up to the next OSI layer.",
     "module": "Module 5"
   },
   {
     "id": 167,
     "type": "single",
-    "q": "167. What is the common term given to SNMP log messages that are generated by network devices and sent to the SNMP server?",
-    "explanation": "Unsolicited SNMP alert/log messages sent from managed network devices to an SNMP manager are called traps.",
+    "q": "6. What is the common term given to SNMP log messages that are generated by network devices and sent to the SNMP server?",
     "options": [
       "auditing",
       "warnings",
@@ -3401,13 +3400,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "Network devices being monitored by the SNMP protocol can be configured to generate log messages that are sent to an SNMP server. The log messages, also called traps, contain all type of information from simple status reports to complex urgent conditions that require immediate attention.",
     "module": "Module 5"
   },
   {
     "id": 168,
     "type": "single",
-    "q": "168. What is the function of the Nslookup utility?",
-    "explanation": "Nslookup is a CLI utility used to manually query DNS name servers to resolve a given hostname to an IP address.",
+    "q": "7. What is the function of the Nslookup utility?",
     "options": [
       "to manually force a client to send a DHCP request",
       "to display all cached DNS entries on a host",
@@ -3417,13 +3416,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "Nslookup is a command-line utility that is used to send a query to DNS servers to resolve a specific host name to an IP address.",
     "module": "Module 5"
   },
   {
     "id": 169,
     "type": "single",
-    "q": "169. What type of address is 01-00-5E-0A-00-02?",
-    "explanation": "MAC addresses beginning with 01-00-5E are IPv4 multicast MAC addresses, which deliver frames to a specific group of subscribed hosts.",
+    "q": "8. What type of address is 01-00-5E-0A-00-02?",
     "options": [
       "an address that reaches every host in the network",
       "an address that reaches every host inside a local subnet",
@@ -3433,77 +3432,71 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "The multicast MAC address is a special value that begins with 01-00-5E in hexadecimal. It allows a source device to send a packet to a group of devices.",
     "module": "Module 5"
   },
   {
     "id": 170,
     "type": "match",
-    "q": "170. Refer to the exhibit. The PC is sending a packet to the Server on the remote network. Router R1 is performing NAT overload. From the perspective of the PC, match the NAT address type with the correct IP address. (Not all options are used.)",
-    "explanation": "From the PC's perspective: Inside local = 10.130.5.76 (PC's private IP); Inside global = 192.0.2.1 (R1's translated public IP); Outside global = 203.0.113.5 (Server's public IP).",
+    "q": "9. Refer to the exhibit. The PC is sending a packet to the Server on the remote network. Router R1 is performing NAT overload. From the perspective of the PC, match the NAT address type with the correct IP address. (Not all options are used.)",
+    "exhibit": "[PC 10.130.5.76/24] --- [SW] --- (10.130.5.1/24) [R1] (S0/0/0 192.0.2.1/30) --- (Cloud) --- (S0/0/1 192.0.2.2/30) [R2] (203.0.113.14/28) --- [SW] --- [Server 203.0.113.5/28]",
     "pairs": [
       {
-        "left": "Inside local",
-        "right": "10.130.5.76"
+        "left": "203.0.113.5",
+        "right": "Outside global"
       },
       {
-        "left": "Inside global",
-        "right": "192.0.2.1"
+        "left": "192.0.2.1",
+        "right": "Inside global"
       },
       {
-        "left": "Outside global",
-        "right": "203.0.113.5"
+        "left": "10.130.5.76",
+        "right": "Inside local"
       }
     ],
-    "extra_right": [
-      "203.0.113.14",
-      "192.0.2.2",
-      "10.130.5.1"
-    ],
+    "explanation": "The inside local address is the private IP address of the source or the PC in this instance (10.130.5.76). The inside global address is the translated address of the source as seen by the outside device (192.0.2.1). The outside global address is the address of the server (203.0.113.5).",
     "module": "Module 5"
   },
   {
     "id": 171,
     "type": "match",
-    "q": "171. Match the OSI layer to the layer number. (Not all options are used.)",
-    "explanation": "OSI Layers: 1-Physical, 2-Data Link, 3-Network, 4-Transport, 5-Session, 6-Presentation, 7-Application.",
+    "q": "10. Match the OSI layer to the layer number. (Not all options are used.)",
     "pairs": [
       {
-        "left": "1",
-        "right": "physical layer"
+        "left": "physical layer",
+        "right": "1"
       },
       {
-        "left": "2",
-        "right": "data link layer"
+        "left": "data link layer",
+        "right": "2"
       },
       {
-        "left": "3",
-        "right": "network layer"
+        "left": "network layer",
+        "right": "3"
       },
       {
-        "left": "4",
-        "right": "transport layer"
+        "left": "session layer",
+        "right": "5"
       },
       {
-        "left": "5",
-        "right": "session layer"
+        "left": "presentation layer",
+        "right": "6"
       },
       {
-        "left": "6",
-        "right": "presentation layer"
-      },
-      {
-        "left": "7",
-        "right": "application layer"
+        "left": "application layer",
+        "right": "7"
       }
     ],
-    
+    "distractors": [
+      "4"
+    ],
+    "explanation": "OSI Layers: 1 = Physical, 2 = Data Link, 3 = Network, 4 = Transport, 5 = Session, 6 = Presentation, 7 = Application.",
     "module": "Module 5"
   },
   {
     "id": 172,
     "type": "single",
-    "q": "172. A high school in New York (school A) is using videoconferencing technology to establish student interactions with another high school (school B) in Russia. The videoconferencing is conducted between two end devices through the Internet. The network administrator of school A configures the end device with the IP address 209.165.201.10. The administrator sends a request for the IP address for the end device in school B and the response is 192.168.25.10. Neither school is using a VPN. The administrator knows immediately that this IP will not work. Why?",
-    "explanation": "192.168.25.10 falls in the RFC 1918 private IPv4 address space (192.168.0.0/16) and is not routable over the public Internet.",
+    "q": "11. A high school in New York (school A) is using videoconferencing technology to establish student interactions with another high school (school B) in Russia. The videoconferencing is conducted between two end devices through the Internet. The network administrator of school A configures the end device with the IP address 209.165.201.10. The administrator sends a request for the IP address for the end device in school B and the response is 192.168.25.10. Neither school is using a VPN. The administrator knows immediately that this IP will not work. Why?",
     "options": [
       "This is a link-local address.",
       "This is a private IP address.",
@@ -3513,31 +3506,31 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "The IP address 192.168.25.10 is an IPv4 private address. This address will not be routed over the Internet, so school A will not be able to reach school B. Because the address is a private one, it can be used freely on an internal network. As long as no two devices on the internal network are assigned the same private IP, there is no IP conflict issue. Devices that are assigned a private IP will need to use NAT in order to communicate over the Internet.",
     "module": "Module 5"
   },
   {
     "id": 173,
     "type": "single",
-    "q": "173. Refer to the exhibit. An organization is using static NAT to translate the private IP address of Host A to a single public IP address leased from the ISP. Which address is the inside global address of Host A?",
-    "explanation": "Inside local = 192.168.1.10; Inside global = 209.165.202.128 (the translated public IP leased from the ISP); Outside local = 10.0.0.253; Outside global = 203.0.113.2.",
+    "q": "12. Refer to the exhibit. An organization is using static NAT to translate the private IP address of Host A to a single public IP address leased from the ISP. Which address is the inside global address of Host A?",
+    "exhibit": "[Host A 192.168.1.10] --- [SW] --- (G0/0 192.168.1.1) [R2] (.253 192.168.2.0 .254) [NAT] (.129 209.165.202.128) --- (ISP) --- (203.0.113.0 .2) [HQ] --- [Server 10.0.0.253]",
     "options": [
-      "209.165.202.128",
       "209.165.202.129",
       "203.0.113.2",
       "192.168.2.253",
       "192.168.1.1",
-      "192.168.1.10"
+      "192.168.1. 10"
     ],
     "answer": [
       0
     ],
+    "explanation": "There are four NAT address types. Listed below are the four types from the perspective of Host A behind the NAT device: Inside local: 192.168.1.10 Inside global: 209.165.202.128 Outside local: 10.0.0.253 Outside global: 203.0.113.2",
     "module": "Module 5"
   },
   {
     "id": 174,
     "type": "single",
-    "q": "174. Consider the following routing table entry for R1: What is the significance of the Serial0/0/0?",
-    "explanation": "Serial0/0/0 at the end of the routing table entry specifies the outgoing/exit interface on R1 used to forward packets toward 10.1.1.0/24.",
+    "q": "13. Consider the following routing table entry for R1: What is the significance of the Serial0/0/0?",
     "exhibit": "D 10.1.1.0/24 [90/2170112] via 209.165.200.226, 00:00:05, Serial0/0/0",
     "options": [
       "It is the interface on the final destination router that is directly connected to the 10.1.1.0/24 network.",
@@ -3548,13 +3541,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "The Serial0/0/0 indicates the outgoing interface on R1 that is used to send packets for the 10.1.1.0/24 destination network.",
     "module": "Module 5"
   },
   {
     "id": 175,
     "type": "single",
-    "q": "175. A device has an IPv6 address listed as 2001:0DB8:75a3:0214:0607:1234:aa10:ba01. What is the interface ID of the device?",
-    "explanation": "An IPv6 unicast address has 128 bits (8 hextets). The last 64 bits (last 4 hextets: 0607:1234:aa10:ba01) form the Interface ID.",
+    "q": "14. A device has an IPV6 address listed as 2001:0DB8:75a3:0214:0607:1234:aa10:ba01. What is the interface ID of the device?",
     "options": [
       "2001:0DB8:75a3",
       "ba01",
@@ -3564,13 +3557,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "An IPv6 address comprises 128 bits represented as eight blocks of four hexadecimal digits. The last four blocks of the address represent the interface ID and is controlled by the administrator.",
     "module": "Module 5"
   },
   {
     "id": 176,
     "type": "multi",
-    "q": "176. In what two situations would UDP be the preferred transport protocol over TCP? (Choose two.)",
-    "explanation": "UDP is connectionless and low-overhead, making it ideal when faster best-effort delivery is needed and guaranteed delivery is unnecessary (e.g., voice/video streaming).",
+    "q": "15. In what two situations would UDP be the preferred transport protocol over TCP? (Choose two.)",
     "options": [
       "when applications need to guarantee that a packet arrives intact, in sequence, and unduplicated",
       "when a faster delivery mechanism is needed",
@@ -3582,13 +3575,14 @@ const QUESTIONS = [
       1,
       3
     ],
+    "explanation": "UDP is a stateless protocol, which means that neither device on either end of the conversation must keep track of the conversation. As a stateless protocol, UDP is used as the Layer 4 protocol for applications that need speedy (best-effort) delivery. An example of such traffic is the transport of digitized voice or video.",
     "module": "Module 5"
   },
   {
     "id": 177,
     "type": "single",
-    "q": "177. Refer to the exhibit. A computer that is configured with the IPv4 address as shown in the exhibit is unable to access the internet. What is the problem?",
-    "explanation": "With subnet mask 255.255.255.224 (/27), 192.168.44.150 belongs to subnet 192.168.44.128/27 (usable range .129\u2013.158). The default gateway 192.168.44.161 is in a different subnet (.160/27).",
+    "q": "16. Refer to the exhibit. A computer that is configured with the IPv4 address as shown in the exhibit is unable to access the internet. What is the problem?",
+    "exhibit": "Internet Protocol Version 4 (TCP/IPv4) Properties\nIP address: 192.168.44.150\nSubnet mask: 255.255.255.224\nDefault gateway: 192.168.44.161\nPreferred DNS server: 64.102.255.44\nAlternate DNS server: 128.107.241.185",
     "options": [
       "The gateway address is in the wrong subnet.",
       "The IP address is a network address.",
@@ -3598,50 +3592,50 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The subnet mask of 255.255.255.224 identifies the network of 192.168.44.128. The usable range for the network is 192.168.44.129 through 192.168.44.158. The default gateway address of 192.168.44.161 exists on a separate network from the PC it is configured on.",
     "module": "Module 5"
   },
   {
     "id": 178,
     "type": "match",
-    "q": "178. Match the Layer 2 frame field names to the correctly ordered locations for an Ethernet frame. Fields should be ordered from the beginning of the Ethernet frame to the end.",
-    "explanation": "An Ethernet frame's 7 fields in order: 1. Preamble, 2. SFD, 3. Destination Address, 4. Source Address, 5. Type/Length, 6. Data, 7. FCS.",
+    "q": "17. Match the Layer 2 frame field names to the correctly ordered locations for an Ethernet frame. Fields should be ordered from the beginning of the Ethernet frame to the end.",
     "pairs": [
       {
-        "left": "first field",
-        "right": "Preamble"
+        "left": "Preamble",
+        "right": "first field"
       },
       {
-        "left": "second field",
-        "right": "SFD"
+        "left": "SFD",
+        "right": "second field"
       },
       {
-        "left": "third field",
-        "right": "Destination Address"
+        "left": "Destination Address",
+        "right": "third field"
       },
       {
-        "left": "fourth field",
-        "right": "Source Address"
+        "left": "Source Address",
+        "right": "fourth field"
       },
       {
-        "left": "fifth field",
-        "right": "Type"
+        "left": "Type",
+        "right": "fifth field"
       },
       {
-        "left": "sixth field",
-        "right": "Data"
+        "left": "Data",
+        "right": "sixth field"
       },
       {
-        "left": "seventh field",
-        "right": "FCS"
+        "left": "FCS",
+        "right": "seventh field"
       }
     ],
+    "explanation": "The Ethernet frame contains seven fields. In order these fields are: preamble, SFD, destination address, source address, type, data, and FCS.",
     "module": "Module 5"
   },
   {
     "id": 179,
     "type": "single",
-    "q": "179. What IPv4-related DNS record type is used by a DNS server in response to a host requesting for a web server address via the URL?",
-    "explanation": "An A record maps a domain name to an IPv4 address (AAAA is for IPv6, MX is for mail exchange, NS is for authoritative name server).",
+    "q": "18. What IPv4-related DNS record type is used by a DNS server in response to a host requesting for a web server address via the URL?",
     "options": [
       "AAAA record",
       "NS record",
@@ -3651,13 +3645,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "A DNS server uses an A record type for an IPv4 end device address. The AAAA record is for an IPv6 end device address. The MX record is used to map the domain name to mail exchange servers. The NS record indicates the authoritative name server.",
     "module": "Module 5"
   },
   {
     "id": 180,
     "type": "single",
-    "q": "180. Which technique is used to help mitigate SQL injection attacks?",
-    "explanation": "Applying least privilege\u2014such as limiting read access to specific fields/joins and avoiding admin/db_owner accounts\u2014helps mitigate SQL injection damage.",
+    "q": "1. Which technique is used to help mitigate SQL injection attacks?",
     "options": [
       "using the same owner or admin account in the web applications to connect to the database",
       "limiting the read access to specific fields of a table or joins of tables",
@@ -3667,13 +3661,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Recommended practices for defending against SQL injection include the following: Not assigning DBA or admin type access rights to application accounts Avoid using the same owner/admin account in the web applications to connect to the database Limiting the read access to specific fields of a table or joins of tables Not assigning db_owner rights to stored procedures",
     "module": "Module 6"
   },
   {
     "id": 181,
     "type": "single",
-    "q": "181. Which security device is used to make responses to client requests look like they all come from the same server?",
-    "explanation": "A reverse proxy sits in front of backend servers and makes responses to client requests appear as if they all originate from a single server.",
+    "q": "2. Which security device is used to make responses to client requests look like they all come from the same server?",
     "options": [
       "stateful firewall",
       "forward proxy",
@@ -3683,13 +3677,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "The job of a reverse proxy is to make sure responses look like they all come from the same server. This is the opposite of a forward proxy, which makes requests from multiple computers look like they all come from the same client.",
     "module": "Module 6"
   },
   {
     "id": 182,
     "type": "single",
-    "q": "182. What is a characteristic of a virtual machine running on a PC?",
-    "explanation": "Each virtual machine runs its own complete guest operating system on virtualized hardware provided by the hypervisor.",
+    "q": "3. What is a characteristic of a virtual machine running on a PC?",
     "options": [
       "A virtual machine needs a physical network adapter to connect to the Internet.",
       "A virtual machine runs its own operating system.",
@@ -3699,13 +3693,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Each virtual machine runs its own operating system. The number of virtual machines that can be made available depends on the hardware resources of the host machine. Virtual machines are susceptible to threats and malicious attacks, like physical computers. To connect to the Internet, a virtual machine uses a virtual network adapter, that acts like a physical adapter in a physical computer, connecting through the physical adapter on the host to establish a connection to the Internet.",
     "module": "Module 6"
   },
   {
     "id": 183,
     "type": "single",
-    "q": "183. What is a characteristic of the blue-green upgrade deployment strategy?",
-    "explanation": "Blue-green deployment stands up a parallel new environment (blue) while keeping the old production environment (green) on standby for instant rollback.",
+    "q": "4. What is a characteristic of the blue-green upgrade deployment strategy?",
     "options": [
       "A new environment is created with the new code in it, while the old environment is held in reserve in case users experience problems.",
       "The code changes are periodically rolled out in such a way that they do not impact current users.",
@@ -3715,37 +3709,37 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "With a blue-green deployment, an entirely new environment (blue) is created with the new code in it. The old environment (green) is held in reserve so if users in the new environment experience problems, traffic can be diverted back to the original environment. If there are no problems, the new environment becomes the production environment.",
     "module": "Module 6"
   },
   {
     "id": 184,
     "type": "match",
-    "q": "184. Match the cloud model to its description. (Not all options are used.)",
-    "explanation": "Edge = computing close to user; Hybrid = two or more distinct clouds connected under one architecture; Private = dedicated to a specific organization.",
+    "q": "5. Match the cloud model to its description. (Not all options are used.)",
     "pairs": [
       {
-        "left": "edge",
-        "right": "These are clouds that locate computing as close as possible to the user."
+        "left": "These are clouds that locate computing as close as possible to the user.",
+        "right": "edge"
       },
       {
-        "left": "hybrid",
-        "right": "These clouds are made up of two or more clouds. However, each part remains a distinctive and separate object. Both of these are connected using a single architecture."
+        "left": "These clouds are made up of two or more clouds. However, each part remains a distinctive and separate object. Both of these are connected using a single architecture.",
+        "right": "hybrid"
       },
       {
-        "left": "private",
-        "right": "These are clouds that are intended for a specific organization or entity, such as the government. They can be set up using the private network of an organization."
+        "left": "These are clouds that are intended for a specific organization or entity, such as the government. They can be set up using the private network of an organization.",
+        "right": "private"
       }
     ],
-    "extra_left": [
+    "distractors": [
       "public"
     ],
+    "explanation": "Edge clouds locate computing as close as possible to the user; hybrid clouds connect two or more distinct clouds under a single architecture; private clouds are dedicated to a specific organization.",
     "module": "Module 6"
   },
   {
     "id": 185,
     "type": "single",
-    "q": "185. Which mitigation method is effective against cross-site scripting?",
-    "explanation": "Sanitizing and escaping untrusted user input prevents malicious scripts from being injected and executed in web pages (XSS).",
+    "q": "6. Which mitigation method is effective against cross-site scripting?",
     "options": [
       "requiring multifactor authentication",
       "consistent hardening of systems and applications",
@@ -3755,38 +3749,38 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Cross-site scripting occurs when an attacker uses the dynamic functions of a site to inject malicious content into a page. Mitigating the attacks requires careful consideration of where untrusted content is included on a page, as well as sanitizing any untrusted content.",
     "module": "Module 6"
   },
   {
     "id": 186,
     "type": "match",
-    "q": "186. Match the environments in the four-tier development environment structure to the description.",
-    "explanation": "Development = where coding takes place; Testing = automated CI testing (Jenkins/Travis); Staging = mirrors production; Production = live, error-free tested code.",
+    "q": "7. Match the environments in the four-tier development environment structure to the description.",
     "pairs": [
       {
-        "left": "production",
-        "right": "contains code that has been tested multiple times and is error free"
+        "left": "contains code that has been tested multiple times and is error free",
+        "right": "production"
       },
       {
-        "left": "testing",
-        "right": "includes automated tools such as Jenkins, CircleCI, or Travis CI, and is often integrated with a version control system"
+        "left": "includes automated tools such as Jenkins, CircleCI, or Travis CI, and is often integrated with a version control system",
+        "right": "testing"
       },
       {
-        "left": "development",
-        "right": "where coding takes place"
+        "left": "where coding takes place",
+        "right": "development"
       },
       {
-        "left": "staging",
-        "right": "structurally as close to the actual production environment as possible"
+        "left": "structurally as close to the actual production environment as possible",
+        "right": "staging"
       }
     ],
+    "explanation": "Development is where coding takes place; testing includes automated CI tools like Jenkins/CircleCI/Travis CI; staging is structurally as close to production as possible; production contains tested, error-free code.",
     "module": "Module 6"
   },
   {
     "id": 187,
     "type": "single",
-    "q": "187. Which attack involves the insertion of malicious code into SQL statements?",
-    "explanation": "SQL injection (SQLi) occurs when an attacker inserts malicious SQL statements into unvalidated input fields.",
+    "q": "8. Which attack involves the insertion of malicious code into SQL statements?",
     "options": [
       "SQL injection",
       "cross-site scripting",
@@ -3796,13 +3790,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "SQL injection (SQLi) is basic web application attack technique where the attacker places malicious SQL code into a field on a web page and the server-side code submits it to the database without sanitizing it first. An SQLi attack, if successful, can delete or change sensitive data or reveal it to the attacker.",
     "module": "Module 6"
   },
   {
     "id": 188,
     "type": "single",
-    "q": "188. In software development, what is the purpose of a jump box?",
-    "explanation": "A jump box (bastion host) acts as a single hardened, trusted intermediary machine through which administrators connect to sensitive systems.",
+    "q": "9. In software development, what is the purpose of a jump box?",
     "options": [
       "to act as a single trusted machine used to launch connections to sensitive systems",
       "to make all requests originating from within a network look like they come from the same source IP address",
@@ -3812,13 +3806,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "A jump box is a server that users must first access in order to launch a connection to a target system. Because the jump box is the trusted machine for accessing sensitive systems, it provides an additional layer of security.",
     "module": "Module 6"
   },
   {
     "id": 189,
     "type": "single",
-    "q": "189. Which characters are used to separate batched SQL statements?",
-    "explanation": "Semicolons (;) are used to terminate and separate multiple SQL statements in a batch.",
+    "q": "10. Which characters are used to separate batched SQL statements?",
     "options": [
       "semicolons ;",
       "colons :",
@@ -3828,13 +3822,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "A batch of SQL statements is a group of two or more SQL statements separated by semicolons.",
     "module": "Module 6"
   },
   {
     "id": 190,
     "type": "single",
-    "q": "190. What is a philosophy for software deployment used in the field of DevOps?",
-    "explanation": "CI/CD (Continuous Integration / Continuous Delivery or Deployment) is a core software delivery philosophy in DevOps.",
+    "q": "11. What is a philosophy for software deployment used in the field of DevOps?",
     "options": [
       "OWASP",
       "DevNet",
@@ -3844,13 +3838,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "CI/CD (continuous integration/continuous delivery) is a philosophy for software deployment that figures prominently in the field of DevOps.",
     "module": "Module 6"
   },
   {
     "id": 191,
     "type": "single",
-    "q": "191. Which statement is a characteristic of the broken access control threat to web applications?",
-    "explanation": "Broken access control allows unauthorized users to bypass authentication or authorization checks and access restricted resources/functions.",
+    "q": "12. Which statement is a characteristic of the broken access control threat to web applications?",
     "options": [
       "It allows attackers to access, and potentially change, serialized versions of data and objects.",
       "It allows an attacker to use the dynamic functions of a site to inject malicious content into the page.",
@@ -3860,13 +3854,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Broken access control can occur if a developer builds an application that enables users to circumvent existing authentication requirements. Developers must make sure to protect all resources and functions that need to be protected on the server side, ensuring that all access is authorized.",
     "module": "Module 6"
   },
   {
     "id": 192,
     "type": "single",
-    "q": "192. Which technology is used to containerize applications and allows them to run in a variety of environments?",
-    "explanation": "Docker packages applications and their dependencies into portable containers that run consistently across environments.",
+    "q": "13. Which technology is used to containerize applications and allows them to run in a variety of environments?",
     "options": [
       "Docker",
       "GitHub",
@@ -3876,38 +3870,38 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "Docker is a technology designed to make it easier to create, deploy, and run applications by using containers. Containers allow a developer to package an application with all of the parts the application needs to run in most any environment.",
     "module": "Module 6"
   },
   {
     "id": 193,
     "type": "match",
-    "q": "193. Match the OWASP resource with a description.",
-    "explanation": "Cheat Sheet Series = security mitigation guides; Dependency Check = checks dependencies for known CVEs; DefectDojo = streamlines security testing/vulnerability management; ModSecurity CRS = WAF rules.",
+    "q": "14. Match the OWASP resource with a description.",
     "pairs": [
       {
-        "left": "Cheat Sheet Series",
-        "right": "explains ways to mitigate command security issues in web applications"
+        "left": "explains ways to mitigate command security issues in web applications",
+        "right": "Cheat Sheet Series"
       },
       {
-        "left": "Dependency Check",
-        "right": "looks for known vulnerabilities in code"
+        "left": "looks for known vulnerabilities in code",
+        "right": "Dependency Check"
       },
       {
-        "left": "DefectDojo",
-        "right": "streamlines the code testing process"
+        "left": "streamlines the code testing process",
+        "right": "DefectDojo"
       },
       {
-        "left": "ModSecurity Core Rule Set",
-        "right": "generic attack detection rules used with web application firewalls"
+        "left": "generic attack detection rules used with web application firewalls",
+        "right": "ModSecurity Core Rule Set"
       }
     ],
+    "explanation": "Cheat Sheet Series explains ways to mitigate common security issues; Dependency Check looks for known vulnerabilities in code; DefectDojo streamlines code testing; ModSecurity Core Rule Set provides generic WAF attack detection rules.",
     "module": "Module 6"
   },
   {
     "id": 194,
     "type": "single",
-    "q": "194. What is used to isolate the different parts of a running container?",
-    "explanation": "Linux namespaces isolate processes, networking, mount points, and other resources within a running container.",
+    "q": "15. What is used to isolate the different parts of a running container?",
     "options": [
       "wrappers",
       "namespaces",
@@ -3917,13 +3911,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Containers use namespaces to define and isolate each part of an application within a container.",
     "module": "Module 6"
   },
   {
     "id": 195,
     "type": "single",
-    "q": "195. What is an unopinionated component in a software ecosystem?",
-    "explanation": "An unopinionated component does not enforce or favor specific companion tools or architectures, allowing developers flexibility.",
+    "q": "2. What is an unopinionated component in a software ecosystem?",
     "options": [
       "a component that does not show an increased preference for specific companion components or architectures unless those components or architectures are necessary",
       "a component that is classified as open source and does not require the implementation of specific vendor products",
@@ -3933,13 +3927,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "An unopinionated component is a component that does not show a higher increased preference for specific companion components or architectures unless those components or architectures are necessary.",
     "module": "Module 7"
   },
   {
     "id": 196,
     "type": "single",
-    "q": "196. In the use of container technologies, what is a function of platform abstraction when considering the deployment of a product in a cloud environment?",
-    "explanation": "Platform abstraction decouples the application from underlying infrastructure so a containerized app can run on any generically-specified host environment.",
+    "q": "3. In the use of container technologies, what is a function of platform abstraction when considering the deployment of a product in a cloud environment?",
     "options": [
       "Traditional complementary software components such as a database server and web server would be implemented as a single containerized application.",
       "Applications require re-engineering in order to implement scalability and consolidation.",
@@ -3949,13 +3943,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Platform abstraction is a benefit of cloud computing and uses container technologies to abstract apps and platforms away from one another, while operating on a generically-specified host environment.",
     "module": "Module 7"
   },
   {
     "id": 197,
     "type": "single",
-    "q": "197. A student is setting up the DEVASC-LAB VM and CSR1000v VM in VirtualBox that is installed on the local computer. Both VMs are imported to the VirtualBox successfully. The student starts both VMs and tries to verify communications to the CSR1000v VM by opening a web browser on the local computer and enters the URL https://192.168.56.101. After a few seconds, an error message displays that \"The connection has timed out\". How can the student verify the IP address assigned by DHCP to the CSR1000v virtual router?",
-    "explanation": "On Cisco IOS XE (CSR1000v), 'show ip interface brief' displays the actual IP addresses assigned to interfaces (including DHCP-assigned addresses).",
+    "q": "4. A student is setting up the DEVASC-LAB VM and CSR1000v VM in VirtualBox that is installed on the local computer. Both VMs are imported to the VirtualBox successfully. The student starts both VMs and tries to verify communications to the CSR1000v VM by opening a web browser on the local computer and enters the URL https://192.168.56.101. After a few seconds, an error message displays that \"The connection has timed out\". How can the student verify the IP address assigned by DHCP to the CSR1000v virtual router?",
     "options": [
       "Issue the ping 192.168.56.101 command on the local computer.",
       "Issue the show ip interface brief command in the CSR1000v VM.",
@@ -3965,13 +3959,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "The error message indicates that the destination host cannot be reached. There are a few possible causes, such as a misconfigured IP address on the destination host or a network connection issue. The show ip interface brief command can be used to verify the IP address configured on the CSR1000v virtual router. The show running-config command can be used to see how IP addresses are assigned to the interfaces; however, if an interface obtains the IP address from the DHCP server, the running-config will not show the actual IP address assigned. A ping command can be used to verify connectivity, but it cannot verify the IP address assigned within the CSR1000v VM if the ping fails.",
     "module": "Module 7"
   },
   {
     "id": 198,
     "type": "single",
-    "q": "198. What is the historical correlation between software developers and IT operations?",
-    "explanation": "Traditionally, developers wrote/created applications while IT operations verified, deployed, and maintained them in production for users.",
+    "q": "5. What is the historical correlation between software developers and IT operations?",
     "options": [
       "Developers had the job of creating applications. Operations had the job of verifying that these applications work for users.",
       "Operations had the job of brainstorming applications. Developers had the job of testing that these applications work for users and the business.",
@@ -3981,29 +3975,29 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "Historically, software developers had the job of creating applications, whereas IT operations had the job of ensuring that these applications work for users and the business.",
     "module": "Module 7"
   },
   {
     "id": 199,
     "type": "single",
-    "q": "199. How is an error budget calculated in the DevOps/SRE culture?",
-    "explanation": "Error Budget = 100% availability minus the Service Level Objective (SLO).",
+    "q": "6. How is an error budget calculated in the DevOps/SRE culture?",
     "options": [
       "An error budget is the difference between the SLO and the SLI.",
       "An error budget is the difference between the SLO and 100% availability.",
       "An error budget is the difference between the SLO and the SLA.",
-      "An error budget is the difference between the SLI and 100% availability."
+      "An error budget is the difference between the and 100% availability."
     ],
     "answer": [
       1
     ],
+    "explanation": "An error budget is the difference between the Service Level Objective (SLO) and the expectation of 100% availability.",
     "module": "Module 7"
   },
   {
     "id": 200,
     "type": "single",
-    "q": "200. In reviewing a formalized agreement between an organization and a customer, what is the purpose of an SLI?",
-    "explanation": "A Service Level Indicator (SLI) is a quantitative metric (such as latency or error rate) used to measure compliance with Service Level Objectives (SLOs).",
+    "q": "7. In reviewing a formalized agreement between an organization and a customer, what is the purpose of an SLI?",
     "options": [
       "An SLI is a specific set of steps for slowing releases as errors occur.",
       "An SLI is an easy to complete, external agreement that is set between the organization and the customer.",
@@ -4013,13 +4007,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "A Service Level Indicator or SLI is a real-world benchmark metric used to determine Service-Level Objectives (SLOs).",
     "module": "Module 7"
   },
   {
     "id": 201,
     "type": "single",
-    "q": "201. Which type of automation includes scripting that may be dangerous if the starting state is not completely known and controlled?",
-    "explanation": "Procedural automation executes step-by-step commands without checking current state, so re-running it on an already configured system can cause unintended errors.",
+    "q": "9. Which type of automation includes scripting that may be dangerous if the starting state is not completely known and controlled?",
     "options": [
       "stateful",
       "stateless",
@@ -4029,13 +4023,13 @@ const QUESTIONS = [
     "answer": [
       3
     ],
+    "explanation": "Procedural automation is a type of scripting that tends to be dangerous if a starting state is not completely known and controlled. If the script is run multiple times, the act of applying the same changes again to a correctly configured system may break it.",
     "module": "Module 7"
   },
   {
     "id": 202,
     "type": "single",
-    "q": "202. What is an imperative procedure?",
-    "explanation": "An imperative procedure defines an explicit, ordered sequence of commands to achieve a desired end state.",
+    "q": "10. What is an imperative procedure?",
     "options": [
       "An ordered sequence of commands that is used to reach a specific end state.",
       "A set of commands that require administrator privileges and can only be executed on a local system.",
@@ -4045,13 +4039,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "An imperative procedure is an ordered sequence of commands aimed at achieving a specific goal.",
     "module": "Module 7"
   },
   {
     "id": 203,
     "type": "single",
-    "q": "203. Which statement describes the declarative static model?",
-    "explanation": "A declarative model specifies the desired end state and automatically determines what changes are needed to bring current infrastructure into alignment.",
+    "q": "11. Which statement describes the declarative static model?",
     "options": [
       "A declarative model will examine present circumstances and bring real infrastructure into alignment in order to reach a desired state.",
       "A declarative model will execute code that is sequentially task-driven instead of focusing on deployment-specific details.",
@@ -4061,13 +4055,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The declarative model is used by middleware and incorporates deployment-specific details, examines present circumstances, and brings real infrastructure into alignment with the model in order to create a desired end product.",
     "module": "Module 7"
   },
   {
     "id": 204,
     "type": "single",
-    "q": "204. An engineer has just created a backup file of a Cisco VIRL network simulation. Which command should be used to compare the most recent .virl file with the previous backup file?",
-    "explanation": "The Linux diff command compares two .virl topology files line by line to detect configuration drift.",
+    "q": "14. An engineer has just created a backup file of a Cisco VIRL network simulation. Which command should be used to compare the most recent .virl file with the previous backup file?",
     "options": [
       "diff",
       "pyats",
@@ -4078,13 +4072,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "Cisco VIRL saves a topology in a file that can then be opened in an editor for review. The .virl file also provides a method for determining if configuration drift has occurred on the simulation by using the diff command to compare a newly-extracted .virl file with the original .virl file used to launch the simulation.",
     "module": "Module 7"
   },
   {
     "id": 205,
     "type": "single",
-    "q": "205. While working in the Ansible code structure, which type of file contains a sequence of tasks, executed in top-down order?",
-    "explanation": "Ansible playbooks are written in YAML (.yml) files containing an ordered sequence of tasks executed from top to bottom.",
+    "q": "15. While working in the Ansible code structure, which type of file contains a sequence of tasks, executed in top-down order?",
     "options": [
       ".virl",
       ".yml",
@@ -4094,13 +4088,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "In the Ansible code structure, work is separated into YAML (.yml) files that contain a sequence of tasks, executed in top-down order.",
     "module": "Module 7"
   },
   {
     "id": 206,
     "type": "single",
-    "q": "206. What is a standard command to create a Python virtual environment?",
-    "explanation": "python3 -m venv <path> is the standard Python 3 command to create a lightweight virtual environment.",
+    "q": "16. What is a standard command to create a Python virtual environment?",
     "options": [
       "sudo apt-get install python3-pip",
       "pip install [options] [package-index-options]...",
@@ -4110,13 +4104,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "The venv command is executed to create lightweight virtual environments.",
     "module": "Module 7"
   },
   {
     "id": 207,
     "type": "single",
-    "q": "207. Which underlying technology makes it possible for Cisco Umbrella to prevent a user from accessing a blocked site?",
-    "explanation": "Cisco Umbrella uses DNS resolution inspection and threat intelligence to block access to malicious domains, URLs, IPs, and files.",
+    "q": "1. Which underlying technology makes it possible for Cisco Umbrella to prevent a user from accessing a blocked site?",
     "options": [
       "DNS",
       "HTTP and HTTPS",
@@ -4126,13 +4120,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "Cisco Umbrella uses Domain Name Servers (DNS) to enforce security on the network. Umbrella blocks access to malicious domains, URLs, IPs, and files. The system looks at the nature of any DNS requests and takes an action based on its threat intelligence, which is a large-scale repository of historical data about threats. These requests can be deemed safe and allowed, malicious and blocked, or risky and sent to a proxy server for deeper inspection.",
     "module": "Module 8"
   },
   {
     "id": 208,
     "type": "single",
-    "q": "208. Which language is used by the NETCONF protocol to encode both the configuration data and protocol messages?",
-    "explanation": "NETCONF uses XML-based data encoding for both configuration data and RPC protocol messages.",
+    "q": "2. Which language is used by the NETCONF protocol to encode both the configuration data and protocol messages?",
     "options": [
       "XML",
       "YAML",
@@ -4142,13 +4136,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The NETCONF protocol uses an Extensible Markup Language (XML) based data encoding for both the configuration data and the protocol messages.",
     "module": "Module 8"
   },
   {
     "id": 209,
     "type": "multi",
-    "q": "209. What are the three main capabilities provided by Cisco AMP? (Choose three.)",
-    "explanation": "Cisco Advanced Malware Protection (AMP) provides three core capabilities: Prevention, Detection, and Responses & Automation.",
+    "q": "3. What are the three main capabilities provided by Cisco AMP? (Choose three.)",
     "options": [
       "annihilation",
       "detection",
@@ -4162,13 +4156,13 @@ const QUESTIONS = [
       2,
       5
     ],
+    "explanation": "There are three main categories of capabilities that AMP offers: Prevention - protects against identified threats in malware files by preventing breaches Detection - continuously monitors and records all file activity to detect malware Responses and automation - accelerates investigations and automatically remediates malware across PCs, Macs, Linux, servers, and mobile devices (Android and iOS).",
     "module": "Module 8"
   },
   {
     "id": 210,
     "type": "multi",
-    "q": "210. Which three functions are provided by Cisco Finesse REST APIs? (Choose three.)",
-    "explanation": "Finesse REST APIs can build a fully functioning agent desktop, integrate contact center capabilities into existing apps, and automate tasks via scripts.",
+    "q": "4. Which three functions are provided by Cisco Finesse REST APIS? (Choose three.)",
     "options": [
       "They can be used to integrate into existing applications to add contact center functionality.",
       "They can be used to get termination call detail (TCD) reports.",
@@ -4182,13 +4176,13 @@ const QUESTIONS = [
       3,
       5
     ],
+    "explanation": "The Finesse REST APIs can be used to build a fully functioning agent desktop, integrate into existing applications to add contact center functionality, and build a script to automate tasks.",
     "module": "Module 8"
   },
   {
     "id": 211,
     "type": "multi",
-    "q": "211. Which two benefits are provided by the Python-based WebEx Teams SDK? (Choose two.)",
-    "explanation": "The webexteamssdk Python library simplifies authentication, automatically handles pagination, provides built-in error reporting, and manages file attachments.",
+    "q": "5. Which two benefits are provided by the Python-based WebEx Teams SDK? (Choose two.)",
     "options": [
       "It integrates with the Webex Devices API.",
       "It provides error reporting.",
@@ -4200,13 +4194,14 @@ const QUESTIONS = [
       1,
       3
     ],
+    "explanation": "The SDK, available at GitHub as webexteamssdk, automatically handles pagination, simplifies authentication, provides built-in error reporting, and manages file attachments.",
     "module": "Module 8"
   },
   {
     "id": 212,
     "type": "single",
-    "q": "212. Refer to the exhibit. Which data format is used to describe the list of interfaces?",
-    "explanation": "The exhibit shows YANG data modeling syntax (list, key, leaf, type enumeration, config false).",
+    "q": "6. Refer to the exhibit. Which data format is used to describe the list of interfaces?",
+    "exhibit": "list interface {\n    key \"name\";\n    leaf name {\n        type string;\n    }\n    leaf speed {\n        type enumeration {\n            enum 10m;\n            enum 100m;\n            enum auto;\n        }\n    }\n    leaf observed-speed {\n        type uint32;\n        config false;\n    }\n}",
     "options": [
       "JSON",
       "YANG",
@@ -4216,13 +4211,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "YANG models use a tree structure. Within that structure, the models are similar in format to XML and are constructed in modules. These modules are hierarchical in nature and contain all the different data and types that make up a YANG device model.",
     "module": "Module 8"
   },
   {
     "id": 213,
     "type": "multi",
-    "q": "213. Which two statements describe the usage of Cisco Finesse JavaScript APIs? (Choose two.)",
-    "explanation": "Cisco Finesse JavaScript APIs are used within the Finesse desktop to embed existing web pages into custom gadgets and build custom gadgets for the agent state workflow.",
+    "q": "7. Which two statements describe the usage of Cisco Finesse JavaScript APIs? (Choose two.)",
     "options": [
       "They can be used to get the call history of an agent.",
       "They can be used to build custom gadgets to be placed into applications other than Finesse.",
@@ -4234,13 +4229,13 @@ const QUESTIONS = [
       2,
       3
     ],
+    "explanation": "The Finesse JavaScript APIs can be used to embed existing web pages into a custom gadget and build a custom gadget for the agent state workflow. The Finesse JavaScript APIs can only be used for gadgets in the out-of-the-box Finesse agent and supervisor desktop.",
     "module": "Module 8"
   },
   {
     "id": 214,
     "type": "single",
-    "q": "214. Why does the Meraki dashboard API return a 404 rather than a 403 code in response to a request with an invalid API key?",
-    "explanation": "Returning 404 Not Found instead of 403 Forbidden prevents leaking information about the existence of resources to unauthorized users.",
+    "q": "8. Why does the Meraki dashboard API return a 404 rather than a 403 code in response to a request with an invalid API key?",
     "options": [
       "The 404 return code determines whether unauthorized users will try again.",
       "The 403 return code would indicate that the client definitely has an invalid API key.",
@@ -4250,13 +4245,13 @@ const QUESTIONS = [
     "answer": [
       2
     ],
+    "explanation": "Fo the Meraki Dashboard API, every request must specify an API key via a request header. The API will return a 404 (rather than a 403) code in response to a request with a missing or incorrect API key. This behavior prevents leaking even the existence of resources to unauthorized users.",
     "module": "Module 8"
   },
   {
     "id": 215,
     "type": "single",
-    "q": "215. What does Cisco ISE do when it identifies a user or device accessing the network?",
-    "explanation": "Cisco ISE identifies connecting devices and users and automatically and securely segments/places them into the appropriate part of the network.",
+    "q": "9. What does Cisco ISE do when it identifies a user or device accessing the network?",
     "options": [
       "It logs the access attempt.",
       "It automatically and securely places the device and user into the right part of the network.",
@@ -4266,13 +4261,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Cisco ISE identifies every single device and user accessing the network whether the device connects to a wired or wireless network or is on a remote network. Once identified, the connecting device and user are then automatically and securely placed into the right part of the network. This segmentation offers efficiency gains as one network can be used for two separate organizations. It enables secure wired access while also giving asset visibility.",
     "module": "Module 8"
   },
   {
     "id": 216,
     "type": "single",
-    "q": "216. How are service profiles used by Cisco UCS Manager?",
-    "explanation": "Cisco UCS Manager uses service profiles to assign a unique identity (MACs, WWPNs, UUIDs, firmware/boot policies) to a physical blade/rack server.",
+    "q": "10. How are service profiles used by Cisco UCS Manager?",
     "options": [
       "Cisco USC Manager uses an assigned service profile to each instance to define network policy.",
       "Cisco UCS Manager uses service profiles to assign a unique identity to the server associated with each profile.",
@@ -4282,13 +4277,13 @@ const QUESTIONS = [
     "answer": [
       1
     ],
+    "explanation": "Cisco UCS Manager uses service profiles to assign an identity to a server. Each profile can have a unique address and identifier. Each UCS server can only have one service profile association at a time.",
     "module": "Module 8"
   },
   {
     "id": 217,
     "type": "single",
-    "q": "217. Which function does the AXL interface provide for users?",
-    "explanation": "The Administrative XML Web Service (AXL) is an XML/SOAP API used to provision, retrieve, update, and remove objects in Cisco Unified Communications Manager (CUCM).",
+    "q": "11. Which function does the AXL interface provide for users?",
     "options": [
       "provisions and manages objects in the Unified Communication Management Administration Console",
       "looks up the top ten OWASP vulnerabilities and identifies which endpoints are vulnerable",
@@ -4298,13 +4293,13 @@ const QUESTIONS = [
     "answer": [
       0
     ],
+    "explanation": "The Administrative XML Web Service (AXL) is an XML/SOAP based interface that provides a mechanism for inserting, retrieving, updating, and removing data from the Unified Communication configuration database.",
     "module": "Module 8"
   },
   {
     "id": 218,
     "type": "multi",
-    "q": "218. What are three primary YANG sources in Cisco NSO? (Choose three.)",
-    "explanation": "Cisco NSO relies on three primary YANG model sources: NSO data models, data models from devices (NEDs/NETCONF), and YANG service models.",
+    "q": "12. What are three primary YANG sources in Cisco NSO? (Choose three.)",
     "options": [
       "mapping model",
       "data models from devices",
@@ -4318,13 +4313,13 @@ const QUESTIONS = [
       2,
       5
     ],
+    "explanation": "In Cisco NSO, there are three primary YANG sources: NSO data model - defining the built-in functions of NSO. Data models from devices - such as native YANG modules from NETCONF devices, generated YANG modules from SNMP MIBs, or reverse engineered YANG modules from a CLI device. YANG service models - When developing service applications, a developer specifies the service model, such as a BGP peer, firewall setting, or MPLS VPN, in YANG.",
     "module": "Module 8"
   },
   {
     "id": 219,
     "type": "multi",
-    "q": "219. What are two tasks a network administrator can perform with Cisco UCS Director? (Choose two.)",
-    "explanation": "Cisco UCS Director automates converged infrastructure tasks such as deploying/adding capacity repeatably and creating, cloning, and deploying UCS service profiles and templates.",
+    "q": "13. What are two tasks a network administrator can perform with Cisco UCS Director? (Choose two.)",
     "options": [
       "Manage multiple Cisco UCS Manager appliances.",
       "Deploy and add capacity to converged infrastructures in a consistent and repeatable manner.",
@@ -4336,13 +4331,13 @@ const QUESTIONS = [
       1,
       3
     ],
+    "explanation": "Cisco UCS Director extends the unification of computing and networking layers through Cisco UCS to provide visibility and management of data center infrastructure components. A network administrator can use Cisco UCS Director to configure, administer, and monitor supported Cisco and non-Cisco components. The administrator can use UCS Director to perform the following tasks: Create, clone, and deploy service profiles and templates for all Cisco UCS servers and compute applications. Monitor organizational usage, trends, and capacity across a converged infrastructure on a continuous basis. Deploy and add capacity to converged infrastructures in a consistent, repeatable manner. Manage, monitor, and report on data center components, such as Cisco UCS domains or Cisco Nexus network devices. Extend virtual service catalogs to include services for your physical infrastructure. Manage secure multitenant environments to accommodate virtualized workloads that run with nonvirtualized workloads.",
     "module": "Module 8"
   },
   {
     "id": 220,
     "type": "multi",
-    "q": "220. What are two actions taken by Firepower for traffic control? (Choose two.)",
-    "explanation": "Cisco Firepower uses Security Intelligence feeds to filter IPs, domains, and URLs, and enforces URL filtering to control which websites users can access.",
+    "q": "14. What are two actions taken by Firepower for traffic control? (Choose two.)",
     "options": [
       "using security intelligence data to filter traffic, including IP addresses, address blocks, domain names, and URLs",
       "controlling which websites are available to the users on the network",
@@ -4354,13 +4349,13 @@ const QUESTIONS = [
       0,
       1
     ],
+    "explanation": "Firepower takes multiple actions for traffic control including these: Inspecting, logging, and acting on network traffic. Using security intelligence data to filter traffic. A network administrator can create lists of blocked and allowed IP addresses or address blocks, domain names, or URLs. Controlling which websites are available to users on the network. Blocking or filtering certain files based on lists containing data about the files. Rate limiting network traffic based on access control. Creating protective measures to redirect traffic to a \"sinkhole server\", where the firewall can fake a DNS query response for a known malicious domain.",
     "module": "Module 8"
   },
   {
     "id": 221,
     "type": "multi",
-    "q": "221. What are two types of YANG models? (Choose two.)",
-    "explanation": "The two primary categories of YANG models are Open models (IETF, OpenConfig, IEEE) and vendor-specific Native models (Cisco IOS XE/XR/NX-OS).",
+    "q": "15. What are two types of YANG models? (Choose two.)",
     "options": [
       "native model",
       "vendor model",
@@ -4372,1183 +4367,7 @@ const QUESTIONS = [
       0,
       4
     ],
-    "module": "Module 8"
-  },
-  {
-    "id": 222,
-    "type": "single",
-    "q": "222. What type of learner should take the DevNet Associate course?",
-    "options": [
-      "anyone that does not like working in teams and is a software developer",
-      "anyone interested in network automation and programmability",
-      "only new network engineers",
-      "only new software developers"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "The DevNet Associate course is designed for anyone interested in networking, software development, or the combination of the two.",
-    "module": "Module 2"
-  },
-  {
-    "id": 223,
-    "type": "single",
-    "q": "223. What is contained within a DevNet Sandbox?",
-    "options": [
-      "a collection of self-paced tutorials using REST APIs",
-      "instructor-led videos focusing on hands-on exercises",
-      "a collection of Cisco developer API documentation",
-      "a preconfigured environment already installed with Cisco platforms"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "The Cisco DevNet Sandbox is a preconfigured environment already installed with Cisco platforms. A development environment can also be set up on a local computer to continue practice and reinforce learning.",
-    "module": "Module 2"
-  },
-  {
-    "id": 224,
-    "type": "multi",
-    "q": "224. Which two DevNet resources are available online? (Choose two.)",
-    "options": [
-      "Python Exchange",
-      "API Tokens",
-      "DevNet Zone",
-      "Automation Exchange",
-      "Code Exchange"
-    ],
-    "answer": [
-      3,
-      4
-    ],
-    "explanation": "There are two DevNet resources that are available online 24 hours a day, 7 days a week: Code Exchange and Automation Exchange.",
-    "module": "Module 2"
-  },
-  {
-    "id": 225,
-    "type": "single",
-    "q": "225. Which DevNet resource would a developer use if the developer is using a Cisco API and needs help understanding the error message received?",
-    "options": [
-      "DevNet Learning Labs",
-      "Code Exchange",
-      "DevNet Sandbox",
-      "DevNet Support"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "DevNet support provides multiple ways to support developers using Cisco APIs. There are community forums, knowledge bases, Webex Teams, and case-based tickets for a fee.",
-    "module": "Module 2"
-  },
-  {
-    "id": 226,
-    "type": "single",
-    "q": "226. What is Cisco DevNet?",
-    "options": [
-      "a Cisco-proprietary virtual network",
-      "a way to create networks using software alone",
-      "a developer program",
-      "a vendor-neutral type of virtual networking"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "Cisco DevNet is a developer program that includes online resources, an interactive developer community, developer tools, discussion forums, learning labs, and a production-like development and testing sandbox environment.",
-    "module": "Module 2"
-  },
-  {
-    "id": 227,
-    "type": "single",
-    "q": "227. What is required in order to ensure that clients are able to talk to applications that are outside a local system?",
-    "options": [
-      "an application",
-      "an API",
-      "a script",
-      "a network"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "Without a network, clients are unable to talk to applications that are outside the local system.",
-    "module": "Module 2"
-  },
-  {
-    "id": 228,
-    "type": "single",
-    "q": "228. What is the purpose of the Cisco DevNet Learning Labs?",
-    "options": [
-      "They allow participants to add their own labs as long as the labs relate to any type of coding.",
-      "They allow participants to add their own Python labs.",
-      "They provide self-paced tutorials including coding.",
-      "They provide a space for game development, interaction, and learning based on coding."
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The Cisco DevNet Learning Labs provide tutorials over a wide range of topics including programming, engineering technologies, APIs, and model-driven programmability.",
-    "module": "Module 2"
-  },
-  {
-    "id": 229,
-    "type": "single",
-    "q": "229. What is a requirement when creating a Cisco DevNet account for accessing educational resources, such as Learning Labs and the DevNet Sandbox?",
-    "options": [
-      "The account holder must share personally created code before access is allowed.",
-      "The account must contain a purchased license.",
-      "The account must be registered using a Cisco email address.",
-      "The account must be created using an existing online identity or via a new Cisco account."
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "The Cisco DevNet site provides free access to additional educational resources, such as Learning Labs and the DevNet Sandbox after a user has created a DevNet account. A DevNet account can be created using an existing online identity or by creating a new Cisco account for DevNet membership.",
-    "module": "Module 2"
-  },
-  {
-    "id": 230,
-    "type": "single",
-    "q": "230. Which DevNet event is provided by Cisco partners and Cisco offices?",
-    "options": [
-      "DevNet Express",
-      "DevNet Learn In",
-      "DevNet Hackathon",
-      "DevNet Codearama"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "DevNet Express events are organized and offered by Cisco partners and Cisco local offices.",
-    "module": "Module 2"
-  },
-  {
-    "id": 231,
-    "type": "single",
-    "q": "231. Which website provides the entry point for Cisco DevNet?",
-    "options": [
-      "devnet.com",
-      "cisco.com",
-      "developer.cisco.com",
-      "talosintelligence.com"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The Cisco DevNet website of developer.cisco.com is the central resource for all the Cisco developer tools and documentation.",
-    "module": "Module 2"
-  },
-  {
-    "id": 232,
-    "type": "single",
-    "q": "232. Which software development methodology prescribes that developers follow a strict process order by completing one step in the SDLC process before proceeding to the next step.",
-    "options": [
-      "Waterfall",
-      "Agile",
-      "Lean",
-      "Scrum"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "The Waterfall model is the earliest SDLC approach. The phases follow a linear sequential flow, where each phase begins only when the previous phase is complete.",
-    "module": "Module 3"
-  },
-  {
-    "id": 233,
-    "type": "single",
-    "q": "233. Which SDLC development methodology employs many quick iterations known as sprints?",
-    "options": [
-      "Extreme Programming",
-      "Waterfall",
-      "Lean",
-      "Agile"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "In the agile software development model the SDLC process is conducted in many quick iterations called sprints.",
-    "module": "Module 3"
-  },
-  {
-    "id": 234,
-    "type": "multi",
-    "q": "234. Which two programming components are defined as blocks of code that perform tasks when executed? (Choose two.)",
-    "options": [
-      "functions",
-      "methods",
-      "parameters",
-      "objects",
-      "arguments"
-    ],
-    "answer": [
-      0,
-      1
-    ],
-    "explanation": "Methods and functions are both blocks of code that perform tasks when executed. Functions are stand alone code blocks whereas methods are code blocks associated with an object.",
-    "module": "Module 3"
-  },
-  {
-    "id": 235,
-    "type": "single",
-    "q": "235. A developer wants to find the location of the Python 3 executable file. Which command should the developer use?",
-    "options": [
-      "locate python3",
-      "where python3",
-      "which python3",
-      "find python3"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The Linux command which application is used to find a specific application (in specific directories as defined by the PATH environment variable).",
-    "module": "Module 3"
-  },
-  {
-    "id": 236,
-    "type": "single",
-    "q": "236. Which SDLC phase concludes with functional code that satisfies customer requirements and is ready to be tested?",
-    "options": [
-      "maintenance",
-      "testing",
-      "deployment",
-      "implementation"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "There are six phases in the SDLC process: Requirements & analysis, Design, Implementation (functional code ready to be tested), Testing, Deployment, and Maintenance.",
-    "module": "Module 3"
-  },
-  {
-    "id": 237,
-    "type": "multi",
-    "q": "237. What are the three states of a Git file? (Choose three.)",
-    "options": [
-      "secured",
-      "staged",
-      "committed",
-      "locked",
-      "modified",
-      "deleted"
-    ],
-    "answer": [
-      1,
-      2,
-      4
-    ],
-    "explanation": "There are three Git file states: Committed (saved in .git directory), Modified (changed but not committed), and Staged (ready to be committed).",
-    "module": "Module 3"
-  },
-  {
-    "id": 238,
-    "type": "single",
-    "q": "238. Which term is used to describe the first line of an XML document?",
-    "options": [
-      "preamble",
-      "opening",
-      "prologue",
-      "introduction"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The XML prologue, which is the first line in an XML document, has a special format represented by a bracketed <? and ?>.",
-    "module": "Module 3"
-  },
-  {
-    "id": 239,
-    "type": "single",
-    "q": "239. How does an application use a module in Python?",
-    "options": [
-      "by calling the module name",
-      "through the include statement",
-      "by using an assignment statement with a variable",
-      "through the import statement"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "A module, in Python, is a Python file with packaged functions. When functions contained in a module are needed in an application in Python, the application uses the import statement to include these functions in the application.",
-    "module": "Module 3"
-  },
-  {
-    "id": 240,
-    "type": "single",
-    "q": "240. What is the role of the controller component in the Model-View-Controller (MVC) flow?",
-    "options": [
-      "It accepts selected data and displays it to the user.",
-      "It provides visual representations and presentations of the data.",
-      "It takes user input and manipulates it to the proper format for the model.",
-      "It takes in user input and manipulates it to fit the format for the model or view."
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The Model-View-Controller (MVC) design pattern abstracts code and responsibility into three distinct components: model, view, and controller. The controller accepts the input, manipulates the data, and sends the manipulated data to the model.",
-    "module": "Module 3"
-  },
-  {
-    "id": 241,
-    "type": "single",
-    "q": "241. Which code review method involves the developer going through the code line-by-line with the reviewer, allowing the developer to make changes on the spot?",
-    "options": [
-      "email pass-around",
-      "formal",
-      "change-based",
-      "over-the-shoulder"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "In an over-the-shoulder code review the developer who wrote the code goes through the code changes line by line with a reviewer who provides feedback. In this type of review the code can be changed on the spot so that the reviewer can re-review it on the spot.",
-    "module": "Module 3"
-  },
-  {
-    "id": 242,
-    "type": "single",
-    "q": "242. What is REST?",
-    "options": [
-      "It is a protocol that allows administrators to manage nodes on an IP network.",
-      "It is a way to store and interchange data in a structured format.",
-      "It is a human readable data structure that is used by applications for storing, transforming, and reading data.",
-      "It is an architecture style for designing web service applications."
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "REST is not a protocol or service, but rather a style of software architecture for designing web service applications.",
-    "module": "Module 4"
-  },
-  {
-    "id": 243,
-    "type": "single",
-    "q": "243. Which HTTP response status code indicates that the request to update the database is completed?",
-    "options": [
-      "403",
-      "200",
-      "201",
-      "401",
-      "404",
-      "400"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "200 OK indicates that using GET, PUT/PATCH, or POST to exchange/update data with an API succeeded. 201 Created indicates creating a new resource.",
-    "module": "Module 4"
-  },
-  {
-    "id": 244,
-    "type": "single",
-    "q": "244. How many elements does a SOAP message contain?",
-    "options": [
-      "5",
-      "3",
-      "2",
-      "4"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "A SOAP message is an XML document that can contain four elements, namely, Envelope, Header, Body, and Fault.",
-    "module": "Module 4"
-  },
-  {
-    "id": 245,
-    "type": "single",
-    "q": "245. Refer to the exhibit. A network administrator is using a Python script to test a REST API request. The traceback message indicates there is an error in the URI. What is the error?",
-    "exhibit": "import requests\nuri = \"sandboxdnac.cisco.com/dna/intent/api/v1/network-device\"\nresp = requests.get(uri, verify=False)\n\nTraceback message:\n...requests.exceptions.MissingSchema: Invalid URL 'sandboxdnac.cisco.com/dna/intent/api/v1/network-device'",
-    "options": [
-      "The query component is missing.",
-      "The destination web host address is invalid.",
-      "The protocol is missing.",
-      "The path in the URI is invalid."
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The error message indicates 'MissingSchema'. A REST API request URI needs the URI to use the proper HTTP protocol, HTTP or HTTPS.",
-    "module": "Module 4"
-  },
-  {
-    "id": 246,
-    "type": "single",
-    "q": "246. Which type of encoding is used in basic authentication for REST APIs?",
-    "options": [
-      "Base64",
-      "UTF-16",
-      "Base32",
-      "UTF-8"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "REST APIs use Base64 encoding for the basic authentication. Base64 is a binary-to-text encoding scheme.",
-    "module": "Module 4"
-  },
-  {
-    "id": 247,
-    "type": "single",
-    "q": "247. What is a reason that a network engineer would use APIs?",
-    "options": [
-      "to automate configuration or data collection tasks",
-      "to provide a more robust security architecture",
-      "to facilitate features across network devices that operate at different layers",
-      "to provide upper management with information about network performance"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "APIs are commonly used to automate tasks, facilitate data integration, and automate configuration or data collection from network devices.",
-    "module": "Module 4"
-  },
-  {
-    "id": 248,
-    "type": "single",
-    "q": "248. What is a webhook for REST APIS?",
-    "options": [
-      "It is an HTTP redirect to forward the API request to another web service.",
-      "It is an HTTP PUT message to update information on a website.",
-      "It is an HTTP UPDATE message to notify the user that an API request is successfully completed.",
-      "It is an HTTP callback to a URL to notify the client application that an event has occurred."
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "A webhook is an HTTP callback, or an HTTP POST, to a specified URL that notifies the client application when a particular activity or event has occurred in one of the resources on the platform.",
-    "module": "Module 4"
-  },
-  {
-    "id": 249,
-    "type": "single",
-    "q": "249. As part of creating an API request using Python, the following commands are entered. What is the purpose of this step?",
-    "exhibit": "ipaddr = 10.1.50.1\ninterface = Ethernet1/1\nhostname = R1",
-    "options": [
-      "to import Python modules",
-      "to request JSON data",
-      "to create functions to test the code",
-      "to create variables"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "When a script is being coded or created, a variable can be used to store information. The variable name is to the left and the value is to the right.",
-    "module": "Module 4"
-  },
-  {
-    "id": 250,
-    "type": "single",
-    "q": "250. A web service uses a rate limit algorithm that puts all incoming REST API requests into a queue in the order in which they arrive. The algorithm allows incoming requests to arrive at any rate, but the server processes the requests from the queue at a fixed rate. Which rate limit algorithm is used by the web service?",
-    "options": [
-      "token bucket",
-      "fixed window counter",
-      "sliding window counter",
-      "leaky bucket"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "The leaky bucket algorithm puts all incoming requests into a request queue in the order in which they were received. The incoming requests can come in at any rate, but the server will process the requests from the queue at a fixed rate.",
-    "module": "Module 4"
-  },
-  {
-    "id": 251,
-    "type": "single",
-    "q": "251. What is an application requirement in order to receive a notification from a webhook provider?",
-    "options": [
-      "The application must provide a syslog service.",
-      "The application must accept HTTP UPDATE messages from the webhook provider.",
-      "The application must register a unique domain name from a certificate authority.",
-      "The application must always be running to receive HTTP POST requests."
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "In order to receive a notification from a webhook provider, the client application must always be running to receive HTTP POST requests, register a URI on the provider, and handle incoming notifications.",
-    "module": "Module 4"
-  },
-  {
-    "id": 252,
-    "type": "single",
-    "q": "252. Which RESTful operation corresponds to the HTTP GET method?",
-    "options": [
-      "update",
-      "patch",
-      "read",
-      "post"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "RESTful operations correspond to HTTP methods as follows: POST > Create, GET > Read, PUT/PATCH > Update, DELETE > Delete.",
-    "module": "Module 4"
-  },
-  {
-    "id": 253,
-    "type": "single",
-    "q": "253. Which statement describes the ping and tracert commands?",
-    "options": [
-      "Tracert shows each hop, while ping shows a destination reply only.",
-      "Tracert uses IP addresses; ping does not.",
-      "Both ping and tracert can show results in a graphical display.",
-      "Ping shows whether the transmission is successful; tracert does not."
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "The ping utility tests end-to-end connectivity between hosts, whereas traceroute (tracert in Windows) traces the route a message takes and displays each hop along the way.",
-    "module": "Module 5"
-  },
-  {
-    "id": 254,
-    "type": "single",
-    "q": "254. Which IPv6 address is most compressed for the full FE80:0:0:0:2AA:FF:FE9A:4CA3 address?",
-    "options": [
-      "FE80:::0:2AA:FF:FE9A:4CA3",
-      "FE8::2AA:FF:FE9A:4CA3",
-      "FE80::0:2AA:FF:FE9A:4CA3",
-      "FE80::2AA:FF:FE9A:4CA3"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "When compressing an IPv6 address, :: can be used once to replace a contiguous group of 0 hextets (0:0:0), giving FE80::2AA:FF:FE9A:4CA3.",
-    "module": "Module 5"
-  },
-  {
-    "id": 255,
-    "type": "single",
-    "q": "255. What type of IPv6 address is FE80::1?",
-    "options": [
-      "global unicast",
-      "loopback",
-      "link-local",
-      "multicast"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "Link-local IPv6 addresses start with FE80::/10 (FE80:: to FEBF::) and allow communication between devices on the same local link.",
-    "module": "Module 5"
-  },
-  {
-    "id": 256,
-    "type": "single",
-    "q": "256. A small-sized company has 30 workstations and 2 servers. The company has been assigned a group of IPv4 addresses 209.165.200.224/29 from its ISP. The two servers must be assigned public IP addresses so they are reachable from the outside world. What technology should the company implement in order to allow all workstations to access services over the Internet simultaneously?",
-    "options": [
-      "static NAT",
-      "dynamic NAT",
-      "DHCP",
-      "port address translation"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "A /29 subnet provides 6 usable host addresses. After assigning 2 to the servers, only 4 remain for 30 workstations, so Port Address Translation (PAT / NAT overload) is needed.",
-    "module": "Module 5"
-  },
-  {
-    "id": 257,
-    "type": "single",
-    "q": "257. Which impact does adding a Layer 2 switch have on a network?",
-    "options": [
-      "an increase in the number of dropped frames",
-      "an increase in the size of the broadcast domain",
-      "an increase in the size of the collision domain",
-      "an increase in the number of network collisions"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "Adding a Layer 2 switch increases the number of collision domains and increases the size of the broadcast domain (while reducing collisions per segment).",
-    "module": "Module 5"
-  },
-  {
-    "id": 258,
-    "type": "single",
-    "q": "258. What is the function of the MIB element as part of a network management system?",
-    "options": [
-      "to send and retrieve network management information",
-      "to change configurations on SNMP agents",
-      "to store data about a device",
-      "to collect data from SNMP agents"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "The Management Information Base (MIB) resides on a networking device and stores operational data about the device.",
-    "module": "Module 5"
-  },
-  {
-    "id": 259,
-    "type": "multi",
-    "q": "259. Which two devices allow hosts on different VLANs to communicate with each other? (Choose two.)",
-    "options": [
-      "Layer 3 switch",
-      "hub",
-      "Layer 2 switch",
-      "repeater",
-      "router"
-    ],
-    "answer": [
-      0,
-      4
-    ],
-    "explanation": "Communication between different VLANs requires routing at Layer 3 via a router or a Layer 3 switch.",
-    "module": "Module 5"
-  },
-  {
-    "id": 260,
-    "type": "single",
-    "q": "260. What is obtained when ANDing the address 192.168.65.3/18 with its subnet mask?",
-    "options": [
-      "192.168.32.0",
-      "192.168.64.0",
-      "192.168.0.0",
-      "192.168.16.0"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "192.168.65.3 ANDed with /18 (255.255.192.0) yields 192.168.64.0.",
-    "module": "Module 5"
-  },
-  {
-    "id": 261,
-    "type": "single",
-    "q": "261. In serverless computing, which term refers to the ability for resources surrounding an app to change and adjust capacity as needed?",
-    "options": [
-      "extensible",
-      "scalable",
-      "elastic",
-      "flexible"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "In a serverless computing deployment model, resources and their capacity change automatically as needs change, which is referred to as being elastic.",
-    "module": "Module 6"
-  },
-  {
-    "id": 262,
-    "type": "single",
-    "q": "262. Which Linux-based platform is used to create, run, and manage containers in a virtual environment?",
-    "options": [
-      "Docker",
-      "Hyper-V",
-      "KVM",
-      "Bash"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "Docker is a widely used container engine used to create, run, and manage containers.",
-    "module": "Module 6"
-  },
-  {
-    "id": 263,
-    "type": "single",
-    "q": "263. What is Bash?",
-    "options": [
-      "a Linux script engine that allows commands to be entered on the command line",
-      "a code injection technique used to attack data-driven applications",
-      "a web application framework written in Python",
-      "a philosophy for software deployment that figures prominently in the field of DevOps"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "Bash is a Linux shell and script engine that allows commands to be run from the command line.",
-    "module": "Module 6"
-  },
-  {
-    "id": 264,
-    "type": "single",
-    "q": "264. Which load balancing technique will check the load status of multiple hosting servers and send the next incoming request to the server with the lowest load?",
-    "options": [
-      "least connections",
-      "IP hash",
-      "canary",
-      "blue-green"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "In the least connections method, the load balancer checks active connections/load across hosting servers and routes the next request to the server with the lowest load.",
-    "module": "Module 6"
-  },
-  {
-    "id": 265,
-    "type": "single",
-    "q": "265. Which web application attack involves an attacker accessing, and potentially changing, serialized versions of data and objects?",
-    "options": [
-      "broken authentication",
-      "insecure deserialization",
-      "security misconfiguration",
-      "cross-site scripting"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "Insecure deserialization occurs when an attacker accesses or modifies serialized data/objects prior to deserialization.",
-    "module": "Module 6"
-  },
-  {
-    "id": 266,
-    "type": "single",
-    "q": "266. Which social engineering technique is carried out by someone attempting to gain access to a building by wearing a delivery service uniform?",
-    "options": [
-      "phishing",
-      "impersonation",
-      "vishing",
-      "smishing"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "Impersonation is an in-person social engineering technique where an attacker poses as a trusted individual or role (such as delivery personnel) to gain unauthorized access.",
-    "module": "Module 6"
-  },
-  {
-    "id": 267,
-    "type": "single",
-    "q": "267. A company has remote employees who need to connect to the company network in order to participate in meetings and to share the data and progress of application development. Which data transportation security technique can be implemented to allow remote employees to securely connect to the company private network?",
-    "options": [
-      "SSL",
-      "SSH",
-      "VPN",
-      "TLS"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "A Virtual Private Network (VPN) securely connects remote workers over public networks to the internal private network.",
-    "module": "Module 6"
-  },
-  {
-    "id": 268,
-    "type": "multi",
-    "q": "268. Which two attacks target web servers through exploiting possible vulnerabilities of input functions used by an application? (Choose two.)",
-    "options": [
-      "port scanning",
-      "SQL injection",
-      "trust exploitation",
-      "cross-site scripting",
-      "port redirection"
-    ],
-    "answer": [
-      1,
-      3
-    ],
-    "explanation": "SQL injection and cross-site scripting (XSS) exploit unvalidated or improperly handled application inputs.",
-    "module": "Module 6"
-  },
-  {
-    "id": 269,
-    "type": "single",
-    "q": "269. Which statement describes the term containers in virtualization technology?",
-    "options": [
-      "a group of VMs with identical OS and applications",
-      "a subsection of a virtualization environment that contains one or more VMs",
-      "isolated areas of a virtualization environment, where each area is administered by a customer",
-      "a virtual area with multiple independent applications sharing the host OS and hardware"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "Containers provide isolated environments where applications run independently while sharing the host OS kernel and underlying hardware.",
-    "module": "Module 6"
-  },
-  {
-    "id": 270,
-    "type": "single",
-    "q": "270. A threat actor has used malicious commands to trick the database into returning unauthorized records and other data. Which web front-end vulnerability is the threat actor exploiting?",
-    "options": [
-      "security misconfiguration",
-      "broken authentication",
-      "SQL injections",
-      "cross-site scripting"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "SQL injection (SQLi) targets the SQL database via malicious input commands to retrieve or manipulate unauthorized data.",
-    "module": "Module 6"
-  },
-  {
-    "id": 271,
-    "type": "multi",
-    "q": "271. What are three characteristics of a virtual machine? (Choose three.)",
-    "options": [
-      "It includes a guest OS.",
-      "It leverages the kernel of the host OS for quick starts.",
-      "It is a virtualized physical server.",
-      "It shares the underlying resources of the host OS.",
-      "It is an isolated environment for applications.",
-      "It requires a hypervisor."
-    ],
-    "answer": [
-      0,
-      2,
-      5
-    ],
-    "explanation": "A virtual machine is a virtualized server that includes its own guest OS and requires a hypervisor to abstract and allocate hardware resources.",
-    "module": "Module 6"
-  },
-  {
-    "id": 272,
-    "type": "single",
-    "q": "272. What is a characteristic of the development environment in the four-tier deployment environment structure?",
-    "options": [
-      "It is where coding takes place.",
-      "It is structurally similar to the final production environment.",
-      "It is where users will interact with the code.",
-      "It contains code that has been tested and is error free."
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "In the four-tier deployment structure (Development, Testing, Staging, Production), the development environment is where coding takes place.",
-    "module": "Module 6"
-  },
-  {
-    "id": 273,
-    "type": "single",
-    "q": "273. What is CI/CD?",
-    "options": [
-      "It is a malicious code injection technique which is used to attack data-driven applications.",
-      "It is a web application development framework that is written in Python.",
-      "It is a script engine that allows users to execute commands from the command line.",
-      "It is a philosophy for software deployment that is often used in the field of DevOps."
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "CI/CD (Continuous Integration / Continuous Delivery) is a DevOps software development and deployment practice/philosophy.",
-    "module": "Module 6"
-  },
-  {
-    "id": 274,
-    "type": "single",
-    "q": "274. What is the average cost per hour of an enterprise outage for the largest enterprises?",
-    "options": [
-      "$700,000.00 per hour",
-      "$500,000.00 per hour",
-      "$300,000.00 per hour",
-      "$100,000.00 per hour"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "According to the 2014 Gartner report cited in the quiz, the average cost per hour for large enterprise outages is $300,000.00 per hour.",
-    "module": "Module 7"
-  },
-  {
-    "id": 275,
-    "type": "single",
-    "q": "275. What is idempotency in IT automation?",
-    "options": [
-      "the quality of software",
-      "the reusing of shell commands",
-      "the security level of software",
-      "the scripting of shell commands"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "Idempotency refers to the quality of software/operations where repeating the same operation produces the same resulting state without unintended side effects.",
-    "module": "Module 7"
-  },
-  {
-    "id": 276,
-    "type": "single",
-    "q": "276. A student is creating an Ansible playbook to practice management automation of a Cisco router. Which command should the student add to the playbook to find the interface names, assigned IP addresses, and status of interfaces on the router?",
-    "options": [
-      "show running-config",
-      "show ip interface brief",
-      "show ip route",
-      "ip address"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "show ip interface brief displays interface names, assigned IP addresses (including DHCP-assigned ones), and line/protocol status.",
-    "module": "Module 7"
-  },
-  {
-    "id": 277,
-    "type": "single",
-    "q": "277. When following the best practices and core principles of DevOps, how is failure considered?",
-    "options": [
-      "Failure is normal.",
-      "Failure is simply \"repair work\".",
-      "Failure should only occur in Ops.",
-      "Failure should not influence software design methodology."
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "A core DevOps/SRE principle is that failure is normal and should be anticipated in system and software design.",
-    "module": "Module 7"
-  },
-  {
-    "id": 278,
-    "type": "single",
-    "q": "278. What is a canary deployment?",
-    "options": [
-      "the switchover of selected users to a new release deployment",
-      "a production test using a chaos tool to inject random failures with a limited blast-radius",
-      "a server-by-server switchover to a new release deployment",
-      "the use of two identical servers with load balancers to redirect traffic for an entire server as needed"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "A canary deployment rolls out a new release to a small subset/fraction of users first to limit risk and gather feedback.",
-    "module": "Module 7"
-  },
-  {
-    "id": 279,
-    "type": "multi",
-    "q": "279. What are two challenges of cloud computing technologies? (Choose two.)",
-    "options": [
-      "utilizing generic host environments",
-      "maintaining access control",
-      "maintaining configurational consistency of platforms",
-      "managing costs",
-      "requesting additional resources"
-    ],
-    "answer": [
-      1,
-      3
-    ],
-    "explanation": "Cloud challenges include managing access control/permissions and tracking/managing unexpected or variable cloud costs.",
-    "module": "Module 7"
-  },
-  {
-    "id": 280,
-    "type": "single",
-    "q": "280. Which technology can run on bare metal or on large virtual machines to simulate Cisco networks and utilities?",
-    "options": [
-      "Git",
-      "VIRL",
-      "Puppet",
-      "Ansible"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "Cisco VIRL (Virtual Internet Routing Lab) can run on bare metal or large VMs across hypervisors to simulate Cisco networks.",
-    "module": "Module 7"
-  },
-  {
-    "id": 281,
-    "type": "single",
-    "q": "281. An analyst is using Ansible to perform remote management tasks on network devices. Which file type is in the Ansible file structure that describes the devices under management?",
-    "options": [
-      "role folders and files",
-      "variable file",
-      "inventory file",
-      "playbook file"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "Ansible uses an inventory file (also called the hosts file) to define the target devices under management.",
-    "module": "Module 7"
-  },
-  {
-    "id": 282,
-    "type": "single",
-    "q": "282. What is an error budget in the DevOps/SRE culture?",
-    "options": [
-      "It is the planned percentage of a monetary contract that is given back to a customer when an SLO is not met.",
-      "It is a best-practice metric for availability, equivalent to only six minutes of unplanned offline time per year.",
-      "It is an internal-only metric for calculating the actual availability of a service.",
-      "It is a method for measuring allowable errors as a gate on release speed."
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "An error budget defines allowable unreliability/errors over time and acts as a release-velocity gate.",
-    "module": "Module 7"
-  },
-  {
-    "id": 283,
-    "type": "single",
-    "q": "283. Which programming language is used by Chef to execute the recipes?",
-    "options": [
-      "Bash",
-      "Python",
-      "Ruby",
-      "Javascript"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "Chef recipes are written using Ruby syntax.",
-    "module": "Module 7"
-  },
-  {
-    "id": 284,
-    "type": "single",
-    "q": "284. What is a characteristic of the Yet Another Next Generation (YANG) data model?",
-    "options": [
-      "It uses a MIBs structure.",
-      "It uses a tree structure.",
-      "It uses the JSON data format.",
-      "It uses a list structure."
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "YANG models use a hierarchical tree structure organized into modules.",
-    "module": "Module 8"
-  },
-  {
-    "id": 285,
-    "type": "multi",
-    "q": "285. Which two application-specific media types can be used for RESTCONF to identify a YANG construct? (Choose two.)",
-    "options": [
-      "application/yang+json+xml",
-      "application/yang-data+xml",
-      "application/yang-data+json",
-      "application/yang+xml",
-      "application/yang+json"
-    ],
-    "answer": [
-      1,
-      2
-    ],
-    "explanation": "RFC 8040 defines application/yang-data+xml and application/yang-data+json as RESTCONF media types for YANG data.",
-    "module": "Module 8"
-  },
-  {
-    "id": 286,
-    "type": "single",
-    "q": "286. What is the name of the Cisco SD-WAN dashboard?",
-    "options": [
-      "vEdge",
-      "vManage",
-      "vBond",
-      "vSmart"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "vManage is the centralized management dashboard for Cisco SD-WAN.",
-    "module": "Module 8"
-  },
-  {
-    "id": 287,
-    "type": "single",
-    "q": "287. What is Cisco Finesse?",
-    "options": [
-      "an easy-to-use collaboration solution that keeps individuals and teams connected anytime and anywhere",
-      "a network management and analytics platform for Cisco Digital Network Architecture",
-      "a browser-based contact center agent and supervisor desktop",
-      "an application to manage phone users, phones, directory numbers, and to connect and manage calls to the desired destinations"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "Cisco Finesse provides a browser-based contact center agent and supervisor desktop with APIs.",
-    "module": "Module 8"
-  },
-  {
-    "id": 288,
-    "type": "single",
-    "q": "288. Which Software as a Service (SaaS) management platform offers API keys for remote or service access?",
-    "options": [
-      "YANG Explorer",
-      "Management Information Tree",
-      "Cisco Intersight",
-      "APIC"
-    ],
-    "answer": [
-      2
-    ],
-    "explanation": "Cisco Intersight is a SaaS infrastructure management platform that supports API keys for remote/service access.",
-    "module": "Module 8"
-  },
-  {
-    "id": 289,
-    "type": "single",
-    "q": "289. Which Cisco SDK is primarily a call widget that is embedded in an iframe within another web page for Cisco UCS application?",
-    "options": [
-      "Jabber Guest SDK for Web",
-      "Jabber Guest SDK for iOS",
-      "Jabber Guest SDK for Android",
-      "Jabber Web SDK"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "The Cisco Jabber Guest SDK for Web provides a call widget that can be embedded in an iframe on a web page.",
-    "module": "Module 8"
-  },
-  {
-    "id": 290,
-    "type": "single",
-    "q": "290. A developer is using a REST API to develop an application to communicate with a Webex Teams server. What is the default maximum number of items that can be returned by the Webex Teams API prior to using pagination?",
-    "options": [
-      "100",
-      "150",
-      "25",
-      "50"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "The Webex Teams (Webex) API returns up to 100 items per page by default before pagination.",
-    "module": "Module 8"
-  },
-  {
-    "id": 291,
-    "type": "single",
-    "q": "291. Refer to the exhibit. A network administrator is developing an application that communicates with Cisco AMP using an AMP API. A response from an AMP service shows the API rate limits information. What is the unit of value indicated under the item x-ratelimit-limit?",
-    "exhibit": "x-ratelimit-limit: 3000\nx-ratelimit-reset: 3588\nx-ratelimit-remaining: 2980",
-    "options": [
-      "responses",
-      "requests",
-      "bytes",
-      "seconds"
-    ],
-    "answer": [
-      1
-    ],
-    "explanation": "X-Rate-Limit-Limit indicates the total number of allowed requests in the current rate-limit period.",
-    "module": "Module 8"
-  },
-  {
-    "id": 292,
-    "type": "single",
-    "q": "292. What is the default TCP port assigned for NETCONF over SSH?",
-    "options": [
-      "22",
-      "1080",
-      "443",
-      "830"
-    ],
-    "answer": [
-      3
-    ],
-    "explanation": "NETCONF over SSH uses TCP port 830 by default.",
-    "module": "Module 8"
-  },
-  {
-    "id": 293,
-    "type": "single",
-    "q": "293. Where can a corporate developer access the API Explorer with the Firepower Threat Defense API?",
-    "options": [
-      "the URL address of the device itself",
-      "the domain name of the company",
-      "the local computer of the developer",
-      "on the DevNet web site"
-    ],
-    "answer": [
-      0
-    ],
-    "explanation": "The Firepower Threat Defense (FTD) API Explorer is hosted directly on the device/management URL (e.g., https://<device-ip>/api/api-explorer).",
+    "explanation": "There are two types of YANG models: Open models - Developed by vendors and standards bodies, such as IETF, ITU, OpenConfig. They are designed to be independent of the underlying platform and normalize the per-vendor configuration of network devices. Native models - Developed by vendors, such as Cisco. They relate and are designed to integrate to features or configuration only relevant to that platform.",
     "module": "Module 8"
   }
 ];
@@ -6757,7 +5576,7 @@ const PRACTICE_QUESTIONS = [
       "The changes/commits located within the source branch are modified to mirror the changes/commits stored within the target branch."
     ],
     "answer": [
-      1
+      2
     ],
     "explanation": "",
     "module": "Practice Final"
@@ -9021,6 +7840,22 @@ const MODULE_EXAM_QUESTIONS = [
     ],
     "explanation": "EasyPy is a runtime engine that can take one or more pyATS scripts and compile them into a job and run them together as a batch.",
     "module": "Module 7"
+  },
+  {
+    "id": 526,
+    "type": "single",
+    "q": "16. When a unified .diff file is being reviewed, which symbol is used to indicate that a line has been added?",
+    "options": [
+      "@@",
+      "/dev/null",
+      "+",
+      "-"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "The symbols used in a unified diff file are as follows: +: Indicates that the line has been added -: Indicates that the line has been removed /dev/null: Shows that a file has been added or removed @@: Indicates that the next block of information is starting",
+    "module": "Module 3"
   }
 ];
 QUESTIONS.push(...MODULE_EXAM_QUESTIONS);
@@ -9059,22 +7894,63 @@ let searchTerm = "";
 let studyMode = false;
 
 const STORAGE_KEY = "devnet_v1_final_reviewer_img_state";
+const REMOVED_QUESTION_IDS = new Set(Array.from({ length: 72 }, (_, index) => 222 + index));
+const UPDATED_QUESTION_IDS = new Set([111, 113, 118, 120, 121, 123, 128, 129, 140, 147, 148, 149, 150, 170, 171, 173, 177, 178, 184, 186, 193, 199, 212]);
+const RESET_QUESTION_STATE_IDS = new Set([...REMOVED_QUESTION_IDS, ...UPDATED_QUESTION_IDS]);
+// Persisted orders stored positions in this historical question-ID sequence.
+const LEGACY_QUESTION_IDS = [
+  ...Array.from({ length: 480 }, (_, index) => index + 1),
+  486, 492, 494, 521, 525, 527, 529, 561, 577, 584, 588, 589
+];
+const DEDUPED_LEGACY_QUESTION_IDS = LEGACY_QUESTION_IDS.filter(id => id !== 107 && id !== 360);
+const PREVIOUS_QUESTION_COUNT = LEGACY_QUESTION_IDS.length;
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"answers":{},"checked":{},"flagged":{}}');
 
 function isValidOrder(candidate) {
   return Array.isArray(candidate)
-    && candidate.length <= QUESTIONS.length
+    && candidate.length <= PREVIOUS_QUESTION_COUNT
     && new Set(candidate).size === candidate.length
-    && candidate.every(index => Number.isInteger(index) && index >= 0 && index < QUESTIONS.length);
+    && candidate.every(index => Number.isInteger(index) && index >= 0 && index < PREVIOUS_QUESTION_COUNT);
+}
+
+function migrateSavedOrder(candidate) {
+  const isCurrentOrder = candidate.length === QUESTIONS.length
+    && candidate.every(index => index < QUESTIONS.length);
+  if (isCurrentOrder) return candidate.slice();
+
+  const legacyQuestionIds = candidate.length === DEDUPED_LEGACY_QUESTION_IDS.length
+    ? DEDUPED_LEGACY_QUESTION_IDS
+    : LEGACY_QUESTION_IDS;
+  const questionIndexById = new Map(QUESTIONS.map((question, index) => [question.id, index]));
+  const migrated = candidate
+    .map(index => questionIndexById.get(legacyQuestionIds[index]))
+    .filter(index => Number.isInteger(index));
+  const savedIndices = new Set(migrated);
+  return [...migrated, ...QUESTIONS.map((_, index) => index).filter(index => !savedIndices.has(index))];
 }
 
 if (isValidOrder(state.order)) {
-  const savedIndices = new Set(state.order);
-  order = [...state.order, ...QUESTIONS.map((_, index) => index).filter(index => !savedIndices.has(index))];
+  order = migrateSavedOrder(state.order);
   state.order = order.slice();
   saveState();
 }
 state.retryIds = Array.isArray(state.retryIds) ? state.retryIds : [];
+state.choicePerm = state.choicePerm || {};
+let removedQuestionState = false;
+RESET_QUESTION_STATE_IDS.forEach(id => {
+  const key = String(id);
+  if (state.answers[key] !== undefined || state.checked[key] !== undefined || state.flagged[key] !== undefined || state.choicePerm[key] !== undefined) {
+    removedQuestionState = true;
+  }
+  delete state.answers[key];
+  delete state.checked[key];
+  delete state.flagged[key];
+  delete state.choicePerm[key];
+});
+const savedRetryIds = state.retryIds;
+state.retryIds = savedRetryIds.filter(id => !RESET_QUESTION_STATE_IDS.has(id));
+if (state.retryIds.length !== savedRetryIds.length) removedQuestionState = true;
+if (removedQuestionState) saveState();
 
 function saveState() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -9174,8 +8050,6 @@ function toggleStudyMode() {
   document.getElementById("btn-study").classList.toggle("active", studyMode);
   render();
 }
-
-state.choicePerm = state.choicePerm || {};
 
 function seededShuffleArray(arr, seedStr) {
   const out = arr.slice();
