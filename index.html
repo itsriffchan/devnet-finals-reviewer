@@ -297,9 +297,9 @@
 <body>
 
 <header>
-  <h1>DevNet Associate (Version 1.0) — Complete Exam Reviewer (Final + Modules 1–8)</h1>
+  <h1>DevNet Associate (Version 1.0) — Complete Exam Reviewer (Final + Practice Final + Modules 1–8)</h1>
   <div class="stats">
-    <span>Questions: <strong id="stat-total">293</strong></span>
+    <span>Questions: <strong id="stat-total">392</strong></span>
     <span>Answered: <strong id="stat-answered">0</strong></span>
     <span>Score: <strong id="stat-score">0%</strong></span>
     <span>Flagged: <strong id="stat-flagged">0</strong></span>
@@ -308,8 +308,9 @@
 
 <div class="controls-bar">
   <div class="filter-group">
-    <button class="active" data-filter="all" onclick="setFilter('all')">All (293)</button>
-    <button data-filter="exhibits" onclick="setFilter('exhibits')">With Exhibits (32)</button>
+    <button class="active" id="filter-all" data-filter="all" onclick="setFilter('all')">All</button>
+    <button id="filter-practice" data-filter="practice" onclick="setFilter('practice')">Practice Final (99)</button>
+    <button id="filter-exhibits" data-filter="exhibits" onclick="setFilter('exhibits')">With Exhibits</button>
     <button data-filter="unanswered" onclick="setFilter('unanswered')">Unanswered</button>
     <button data-filter="incorrect" onclick="setFilter('incorrect')">Incorrect</button>
     <button data-filter="flagged" onclick="setFilter('flagged')">Flagged</button>
@@ -318,6 +319,7 @@
   <div class="action-group">
     <button onclick="toggleStudyMode()" id="btn-study">Study Mode: OFF</button>
     <button onclick="shuffleQuestions()">Shuffle</button>
+    <button onclick="retryIncorrect()">Retry Incorrect</button>
     <button onclick="reshuffleAllChoices(); render();">Shuffle Choices</button>
     <button class="danger" onclick="resetProgress()">Reset All</button>
   </div>
@@ -5468,6 +5470,1834 @@ const QUESTIONS = [
   }
 ];
 
+const PRACTICE_QUESTIONS = [
+  {
+    "id": 294,
+    "type": "single",
+    "q": "1. A network engineer is working on a bash script in order to automate some mundane tasks needed by the department. Why would the engineer add a she-bang (#!) to the top of the script as shown:",
+    "exhibit": "#!/bin/bash",
+    "options": [
+      "The script file has specific commands that are preceded by the exclamation mark (!) and should not be executed.",
+      "The script file has specific commands that are preceded by the pound sign (#) and should not be executed.",
+      "The commands within the script fie are to have the output stored in the /bin/bash directory.",
+      "The script file has commands that need to be run in the bash shell."
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "A she-bang is the pound sign (#) followed by an exclamation mark (!) and designates the path to the command interpreter. In this case, the interpreter is bash and bash will be used to interpret the script that follows.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 295,
+    "type": "single",
+    "q": "2. An international manufacturing company is implementing an industrial internet of things plant infrastructure. The design requires that computing resources are located as close to the user as possible. Which cloud model is suitable for this situation?",
+    "options": [
+      "public",
+      "edge",
+      "private",
+      "hybrid"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "Edge clouds are located as close to the user as possible. Having computing power at the network edge is a benefit for internet of things devices such as cameras, industrial automation equipment, and autonomous vehicles.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 296,
+    "type": "multi",
+    "q": "3. What are three tools used by developers for scanning code to check for well-known security issues? (Choose three.)",
+    "options": [
+      "Viptela",
+      "Brakeman",
+      "VisualCodeGrepper",
+      "Docker",
+      "Bandit",
+      "VIRL"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Because most code developers are not security experts, it is not uncommon to have security vulnerabilities inadvertently written into applications. To help mitigate this threat, there are code scanning tools that a developer can use to look for any well-know security issues embedded into the code. Examples of such tools are Bandit, Brakeman, and VisualCodeGrepper.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 297,
+    "type": "single",
+    "q": "4. A network engineer is configuring a Jenkins job and finishing with the following script in order to trigger the build: After saving the job, what should the engineer do next?",
+    "exhibit": "node {\n    stage('Preparation') {\n        catchError(buildResult: 'SUCCESS') {\n            sh 'docker stop samplerunning'\n            sh 'docker rm samplerunning'\n        }\n    }\n    stage('Build') {\n        build 'BuildAppJob'\n    }\n    stage('Results') {\n        build 'TestAppJob'\n    }\n}",
+    "options": [
+      "Test the script in Docker.",
+      "Run the job.",
+      "Open the Recent Changes option to verify the results of the job.",
+      "Manually run the samplerunning container."
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "Once a script is created, use the Build Now Jenkins menu option to run the job. If the script is done correctly, then the Stage View should show three green boxes. If errors are found, check the script for errors.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 298,
+    "type": "multi",
+    "q": "5. What are three ways to mitigate SQL injection threats? (Choose three.)",
+    "options": [
+      "stored procedures configured with the \"db_owner\" rights set as default",
+      "stateless packet-filtering firewalls",
+      "dynamic queries",
+      "database firewalls",
+      "whitelist input validation",
+      "parameterized database queries"
+    ],
+    "answer": [
+      3,
+      4,
+      5
+    ],
+    "explanation": "SQL injection is a basic web application attack technique which, if successful, can delete or change sensitive data or reveal it to the attacker. There are several methods to mitigate the threat of SQL injection such as the use of parameterized database queries, database firewalls, and whitelist input validation.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 299,
+    "type": "single",
+    "q": "6. What is the purpose of adding salt to the password hashing process?",
+    "options": [
+      "to decrease password complexity",
+      "to increase the length of a password",
+      "to make hashed passwords deterministic",
+      "to create a unique hash for every password"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "Because of the deterministic nature of the hash function, hashed passwords are not unique. The same password always produces the same hash even if the password is created by different users. The salting process adds random data to the input of the hash function to guarantee a unique, nondeterministic output.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 300,
+    "type": "match",
+    "q": "7. Match the CI/CD software development philosophy with a description.",
+    "pairs": [
+      {
+        "left": "continuous delivery",
+        "right": "The application development process is performed in short sprints so that enough code is always in a deployable state."
+      },
+      {
+        "left": "continuous integration",
+        "right": "The changes from all developers are continually merged with the main branch of the existing application."
+      },
+      {
+        "left": "continuous deployment",
+        "right": "Once changes are tested and integrated with the main branch they are tested again and then deployed to production."
+      }
+    ],
+    "explanation": "Continuous delivery keeps enough code in a deployable state through short sprints; continuous integration continually merges changes from all developers with the main branch; continuous deployment automatically tests and deploys integrated changes to production.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 301,
+    "type": "single",
+    "q": "8. What is an operational characteristic of the local version control system?",
+    "options": [
+      "It locks a file once it is checked out by a user to prevent modification by others.",
+      "It pushes a working copy of a file to a main repository after individuals have made changes.",
+      "It allows multiple individuals to edit a working copy of a file at the same time.",
+      "It stores a delta of two versions of a file as opposed to the file itself."
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "There are three types of version control systems: • Local version control system • Centralized version control system • Distributed version control system The local version control system stores the delta between the two versions of the file, as opposed to the file itself. When the user wants to revert to the previous version of the file, the delta is reversed to get to the requested version.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 302,
+    "type": "single",
+    "q": "9. An organization is using the Waterfall methodology for a software development project. In what order are the SDLC phases completed when using this method?",
+    "options": [
+      "requirements and analysis, design, testing, implementation, deployment, maintenance",
+      "requirements and analysis, design, implementation, testing, deployment, maintenance",
+      "requirements and analysis, design, implementation, deployment, testing, maintenance",
+      "requirements and analysis, design, deployment, testing, implementation, maintenance"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "The Software Development Life Cycle (SDLC) is the process of developing software from concept to final product. The process consists of six phases, with each phase using the results of the previous phase as input. The phases are ordered as follows: (1) requirements & analysis, (2) design, (3) implementation, (4) testing, (5) deployment, and (6) maintenance.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 303,
+    "type": "single",
+    "q": "10. In which phase of the SDLC process does the product development team gather feedback from the potential customer on the desired features for the new software?",
+    "options": [
+      "design",
+      "deployment",
+      "implementation",
+      "requirements and analysis"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "The first phase of the SDLC is the requirements and analysis phase. In this phase the product owner and qualified team members, using feedback from potential customers, gather the requirements for the software to be built.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 304,
+    "type": "single",
+    "q": "11. Which Git command is used to get an initial copy on an existing Git repository for the first time?",
+    "options": [
+      "git add",
+      "git copy",
+      "git clone",
+      "git repo"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "The command that you would use for the first copy of an existing Git repository is git clone .",
+    "module": "Practice Final"
+  },
+  {
+    "id": 305,
+    "type": "single",
+    "q": "12. Refer to the exhibit. Which message format is being used?",
+    "exhibit": "{\n  \"edit-config\": {\n    \"default-operation\": \"merge\",\n    \"test-operation\": \"set\",\n    \"some-integers\": [2,3,5,7,9],\n    \"a-boolean\": true,\n    \"more-numbers\": [2.25E+2,-1.0735]\n  }\n}",
+    "options": [
+      "JSON",
+      "HTML",
+      "YAML",
+      "XML"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "JSON objects are unordered sets of name/value pairs that begin and end with curly braces { }.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 306,
+    "type": "single",
+    "q": "13. A student is learning Python using the interactive interpreter mode. The student issues these commands: Which type of Python structure is created?",
+    "exhibit": ">>> class Url():\n...          def __init__(self, host, prot):\n...                self.host = host\n...                self.prot = prot\n...                self.url = self.prot + \"://\" + self.hos\n...\n>>>",
+    "options": [
+      "a method",
+      "a class",
+      "a function",
+      "a module"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "In Python, classes are a means of bundling data storage and functionality in a single structure. Each class declaration defines a new object type. A class is defined with the class Class_Name() command.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 307,
+    "type": "match",
+    "q": "14. Match the Git stage with a description.",
+    "pairs": [
+      {
+        "left": "working directory",
+        "right": "contains the file copies that can be modified and are only visible to the user of the client"
+      },
+      {
+        "left": "repository",
+        "right": "holds metadata such as files, commits, and logs"
+      },
+      {
+        "left": "staging area",
+        "right": "an index file located in the .git directory"
+      }
+    ],
+    "explanation": "The working directory holds modifiable local file copies; the staging area is an index file in the .git directory; the repository holds metadata such as files, commits, and logs.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 308,
+    "type": "single",
+    "q": "15. How does YAML maintain data-structure hierarchy?",
+    "options": [
+      "braces",
+      "brackets",
+      "parenthesis",
+      "indentation"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "In YAML the data-structure hierarchy is maintained by outline indentation.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 309,
+    "type": "single",
+    "q": "16. Which SDLC phase concludes with a high quality, bug-free, working piece of software that is ready for production?",
+    "options": [
+      "design",
+      "deployment",
+      "implementation",
+      "testing"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "There are six phases in the SDLC process. • Requirements & analysis : The product owner and qualified team members gather the requirements for the software to be built. • Design: Software architects and developers design the software based on the provided software requirement specification document. • Implementation : Developers take the design documentation and develop the code according to that design. • Testing : Test engineers take the code and install it into the testing environment so that they can follow the test plan. • Deployment : The software is installed into the production environment. • Maintenance : The development team provides support for customers and works on software improvements.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 310,
+    "type": "match",
+    "q": "17. Match the SDLC phase with its description. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "implementation",
+        "right": "Design documentation is used to develop the code."
+      },
+      {
+        "left": "deployment",
+        "right": "Software is installed into the production environment."
+      },
+      {
+        "left": "maintenance",
+        "right": "The development team provides support for customers and works on software improvements."
+      }
+    ],
+    "distractors": [
+      "Code is installed into the testing environment."
+    ],
+    "explanation": "Implementation develops code from design documentation; deployment installs software into production; maintenance provides customer support and improvements. Installing code into the testing environment belongs to the testing phase.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 311,
+    "type": "single",
+    "q": "18. Which terminal command can be used to print the Python version number installed on a system?",
+    "options": [
+      "python -h",
+      "python -i",
+      "python -V",
+      "which python"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "The command python -V can be used from a command or terminal window to view the Python version installed on the system.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 312,
+    "type": "multi",
+    "q": "19. What are three platforms that the Firepower Management Center can run on in the overall architecture of a large enterprise? (Choose three.)",
+    "options": [
+      "on every router",
+      "on a wide range of Cisco devices",
+      "in the Secure Operations Center (SOC)",
+      "on VMWare VSphere",
+      "in an availability zone",
+      "on Amazon Web Services (AWS)"
+    ],
+    "answer": [
+      1,
+      3,
+      5
+    ],
+    "explanation": "Firepower Management Center can run on VMware vSphere or Amazon Web Services (AWS). It can also run on a range of physical devices including the Cisco FMC series.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 313,
+    "type": "multi",
+    "q": "20. Which two types of APIs are supported by Cisco Finesse? (Choose two.)",
+    "options": [
+      "AXL",
+      "REST",
+      "JavaScript",
+      "SOAP",
+      "Python SDK"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "Cisco Finesse has REST APIs and JavaScript APIs that can be used to build fully customized agent desktops, integrate contact center functionality into applications, and integrate applications into the Finesse agent and supervisor desktop.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 314,
+    "type": "single",
+    "q": "21. An engineer is learning how to enable RESTful API access for the Cisco Meraki Dashboard. What is the first step that must be taken in order to use API calls with the Meraki enterprise cloud-managed networking infrastructure service?",
+    "options": [
+      "The Meraki Dashboard API must first be enabled under Organizations > Settings within the GUI.",
+      "Each cloud-managed organization must specify API access and allow the Meraki Dashboard administrator to employ site-specific APIs.",
+      "The engineer must first generate an API key by going to the My Profile page within the GUI.",
+      "A GET request must be created and include header parameters including authentication credentials and the Meraki API URL."
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "In order to provide API access for an organization, API access must first be enabled within the GUI, under Organization > Settings . After the API is enabled, an API key must be generated within the My Profile page.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 315,
+    "type": "single",
+    "q": "22. What does the Intersight REST API enable an application developer to access?",
+    "options": [
+      "JavaScript Object Notation",
+      "Management Information Model",
+      "IETF Interface",
+      "Universal Resource Locator"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "The Intersight REST API enables a user to access the Management Information Model. The Intersight API accepts and returns messages that are encapsulated through JavaScript Object Notation (JSON) documents and uses HTTP over TLS as the transport protocol.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 316,
+    "type": "single",
+    "q": "23. A student in the DevNet class is learning SDKS and APIS. What is the difference between an API and an SDK?",
+    "options": [
+      "An API is essentially a documented set of URIs, whereas an SDK is a package integrated with code examples and libraries.",
+      "An API contains the components that have been created for a specific purpose, whereas an SDK is commonly an interface for a service.",
+      "An API is a tool box that contains multiple SDKs, whereas each SDK allows the creation of software for a specific hardware platform.",
+      "An API is a software development tool for developing applications, whereas an SDK is a set of protocols for building application software."
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "Most SDKs are packages that require installation and are integrated with libraries, documents, and code examples. APIs are essentially a documented set of URIs that act as an interface for a service.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 317,
+    "type": "single",
+    "q": "24. Which modeling language is most commonly used for data modeling?",
+    "options": [
+      "Python",
+      "YAML",
+      "YANG",
+      "SQL"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "YANG, an acronym for Yet Another Next Generation, is a data modeling language used to model configuration and state data manipulated by the Network Configuration Protocol (NETCONF), NETCONF remote procedure calls, and NETCONF notifications.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 318,
+    "type": "match",
+    "q": "25. Match the description to the corresponding layer of the OSI model. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "includes protocols that provide specific functionality to a variety of end user applications",
+        "right": "application layer"
+      },
+      {
+        "left": "provides the interface between applications and the underlying network",
+        "right": "application layer"
+      },
+      {
+        "left": "compresses the data in a way that can be decompressed by the destination device",
+        "right": "presentation layer"
+      },
+      {
+        "left": "ensures that data from the source device can be interpreted by the appropriate application on the destination device",
+        "right": "presentation layer"
+      },
+      {
+        "left": "restarts dialog between source and destination applications when the dialog is disrupted",
+        "right": "session layer"
+      },
+      {
+        "left": "handles the exchange of information to initiate dialog between source and destination applications",
+        "right": "session layer"
+      }
+    ],
+    "explanation": "Application: includes protocols for end-user applications and provides the interface between applications and the underlying network. Presentation: compresses data and ensures data can be interpreted by the destination application. Session: initiates dialogs and restarts disrupted dialogs between source and destination applications. (The unused distractor 'describes the process of addressing and routing messages through an internetwork' belongs to the network layer.)",
+    "module": "Practice Final"
+  },
+  {
+    "id": 319,
+    "type": "single",
+    "q": "26. Which field in an 802.1Q Ethernet frame is used by switches to identify VLAN membership of the frame?",
+    "options": [
+      "Tag",
+      "Data",
+      "FCS",
+      "Preamble"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "The 12-bit VLAN identifier is part of the 4-byte Tag field of an 802.1Q Ethernet frame.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 320,
+    "type": "multi",
+    "q": "27. Which two statements are correct if a configured NTP master on a network cannot reach any clock with a lower stratum number? (Choose two.)",
+    "options": [
+      "The NTP master will lower its stratum number.",
+      "The NTP master will be the clock with 1 as its stratum number.",
+      "Other systems will be willing to synchronize to that master using NTP.",
+      "The NTP master will claim to be synchronized at the configured stratum number.",
+      "An NTP server with a higher stratum number will become the master."
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "explanation": "If the network NTP master cannot reach any clock with a lower stratum number, the system will claim to be synchronized at the configured stratum number, and other systems will be willing to synchronize to it using NTP.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 321,
+    "type": "multi",
+    "q": "28. What are three parts of an IPv6 global unicast address? (Choose three.)",
+    "options": [
+      "a global routing prefix that is used to identify the network portion of the address that has been provided by an ISP",
+      "a global routing prefix that is used to identify the portion of the network address provided by a local administrator",
+      "an interface ID that is used to identify the local network for a particular host",
+      "an interface ID that is used to identify the local host on the network",
+      "a subnet ID that is used to identify networks inside of the local enterprise site"
+    ],
+    "answer": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "There are three elements that make up an IPv6 global unicast address. A global routing prefix which is provided by an ISP, a subnet ID which is determined by the organization, and an interface ID which uniquely identifies the interface interface of a host.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 322,
+    "type": "match",
+    "q": "29. Match the IPv6 address to the IPv6 address type. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "FE80:0:56BA:FFEE:A0B4:47FF:FE36:532B",
+        "right": "Link-Local"
+      },
+      {
+        "left": "FE80::1",
+        "right": "Link-Local"
+      },
+      {
+        "left": "FF02::1:FF3A:25C9",
+        "right": "Multicast"
+      },
+      {
+        "left": "FF02::2",
+        "right": "Multicast"
+      },
+      {
+        "left": "2001:DB8:10::12",
+        "right": "Global Unicast"
+      },
+      {
+        "left": "2001:DB8:A1:0B:C78::1",
+        "right": "Global Unicast"
+      }
+    ],
+    "explanation": "FE80::/10 addresses are Link-Local, FF00::/8 addresses are Multicast, and 2001:DB8::/32 addresses are Global Unicast (::1/128 is the loopback address and is unused).",
+    "module": "Practice Final"
+  },
+  {
+    "id": 323,
+    "type": "single",
+    "q": "30. What attribute of a NIC would place it at the data link layer of the OSI model?",
+    "options": [
+      "IP address",
+      "RJ-45 port",
+      "attached Ethernet cable",
+      "MAC address",
+      "TCP/IP protocol stack"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "The data link layer describes media access and physical addressing. The encoding of a MAC address on a NIC places it at that layer. Ports and cables are placed at the physical layer of the OSI model. IP addresses are placed at the network layer. The TCP/IP protocol stack describes a different model.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 324,
+    "type": "match",
+    "q": "31. Match the firewall function to the type of threat protection it provides to the network. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "packet filtering",
+        "right": "prevents access based on IP or MAC address"
+      },
+      {
+        "left": "URL filtering",
+        "right": "prevents access to websites"
+      },
+      {
+        "left": "stateful packet inspection",
+        "right": "prevents unsolicited incoming sessions"
+      },
+      {
+        "left": "application filtering",
+        "right": "prevents access by port number"
+      }
+    ],
+    "explanation": "Firewall products use different techniques: Packet filtering prevents or allows access based on IP or MAC addresses; Application filtering prevents or allows access by specific application types based on port numbers; URL filtering prevents or allows access to websites based on specific URLs or keywords; Stateful packet inspection (SPI) blocks unsolicited incoming packets unless they are legitimate responses to requests from internal hosts. (network address translator is unused.)",
+    "module": "Practice Final"
+  },
+  {
+    "id": 325,
+    "type": "multi",
+    "q": "32. Which protocol automates assignment of IP addresses on a network, and which port number does it use? (Choose two.)",
+    "options": [
+      "DHCP",
+      "DNS",
+      "SMB",
+      "53",
+      "67",
+      "80"
+    ],
+    "answer": [
+      0,
+      4
+    ],
+    "explanation": "DNS uses port 53 and translates URLs to IP addresses. SMB provides shared access to files and printers and uses port 445. Port 80 is used by HTTP. HTTP is a protocol used to communicate between a web browser and a server.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 326,
+    "type": "multi",
+    "q": "33. What are the two types of DevNet Sandboxes? (Choose two.)",
+    "options": [
+      "assigned",
+      "always-on",
+      "reserved",
+      "intermal-use only",
+      "exclusive"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "The two types of DevNet Sandboxes include always-on and reserved. An \"always-on\" sandbox is available to anyone and typically provides read-only access. A reserved Cisco DevNet Sandbox has shared resources with a quota setting and uses a VPN connection so that traffic to and from the sandbox and development environment is protected.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 327,
+    "type": "single",
+    "q": "34. Which fee-based Cisco DevNet developer support option provides a response time of 1 business day?",
+    "options": [
+      "knowledge base",
+      "chat with DevNet",
+      "case-based ticket",
+      "community forum"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "Case-based tickets provide 1-on-1 support for certain Cisco APIs. The response time is commonly 1 business day and the cost varies based on the amount of case-based tickets purchased.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 328,
+    "type": "multi",
+    "q": "35. When working with both a live production environment and testing code in a shared developer sandbox, what are two important rules to follow? (Choose two.)",
+    "options": [
+      "Never request assistance or share information in community or public environments.",
+      "Never use publicly posted tokens or credentials in a production environment.",
+      "Never provide any identifying information in community or public environments.",
+      "Never use a customized token in the sandbox, but instead use personal tokens that currently exist.",
+      "Never use any personal tokens in the sandbox, but instead use a customized token for development."
+    ],
+    "answer": [
+      1,
+      4
+    ],
+    "explanation": "When working in a leaming environment or community-based environment, remember never to use any personal tokens or credentials in the sandbox. Also, do not use tokens or credentials provided in a course or online community in a production environment. It is important to be protective of tokens, passwords, and other identifying information in development environments.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 329,
+    "type": "single",
+    "q": "36. Which DevNet resource would a student use to learn how to make REST API requests?",
+    "options": [
+      "DevNet Learning Labs",
+      "DevNet Sandbox",
+      "Code Exchange",
+      "DevNet Support"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "DevNet provides a catalog of free, self-paced online tutorials called Learning Labs.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 330,
+    "type": "multi",
+    "q": "37. Which two forums are available on the Cisco Developer Community? (Choose two.)",
+    "options": [
+      "Developer Automation",
+      "Developer Networking",
+      "Developer Coding",
+      "Developer Support",
+      "Developer Security"
+    ],
+    "answer": [
+      1,
+      4
+    ],
+    "explanation": "There are a total of ten developer forums on the Cisco Developer Community: Developer Networking Developer Collaboration Developer Security Developer Data Center Developer Intemet of Things Developer Cloud Developer Services Developer Mobility Developer Analytics and Automation Software Developer DevNet Site",
+    "module": "Practice Final"
+  },
+  {
+    "id": 331,
+    "type": "multi",
+    "q": "38. What are two benefits of using automation for IT infrastructure? (Choose two.)",
+    "options": [
+      "increased implementation of specific opinionated companion components",
+      "increased speed in the deployment of technologies and products",
+      "reduced user requisition requests for on-demand infrastructure",
+      "reduced risk while working at scale",
+      "reduced need for IT personnel and operations staff"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explanation": "There are commonly three benefits of infrastructure automation: Speed Repeatability The ability to work at scale, with reduced risk",
+    "module": "Practice Final"
+  },
+  {
+    "id": 332,
+    "type": "single",
+    "q": "39. Which component is required by both Puppet and Chef to be run on hosts?",
+    "options": [
+      "agents that query a server to determine their desired state, then converge upon it",
+      "cron jobs that access a server to randomize access times to prevent server overload",
+      "IPtables that enable masquerade tunneling",
+      "certificates for authentication and encryption"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "Puppet and Chef both require the use of an agent, which is used to reterieve information and make desired changes.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 333,
+    "type": "multi",
+    "q": "40. What are two processes that can be used to execute remote scripts securely? (Choose two.)",
+    "options": [
+      "pipe scripts to a remote machine using cat | telnet and execute them in sequence with other commands, capturing and returning results to a local terminal",
+      "access the built-in rexec command within Bash, target the IP address of the remote machine, and execute the Bash command",
+      "store scripts locally, transmit them to a target machine with scp, log into the remote machine via ssh, and execute the scripts",
+      "store scripts on a webserver, log into the remote machine, and retrieve the scripts using wget via HTTP",
+      "store scripts in a Git repository, install git on the remote machine, clone the repo, check out a branch, and execute the scripts"
+    ],
+    "answer": [
+      2,
+      4
+    ],
+    "explanation": "There are many ways to configure remote systems using scripts. However, scripts should be delivered to a remote system through the use of secured protocols or services or both.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 334,
+    "type": "single",
+    "q": "41. What is an example of an SLI?",
+    "options": [
+      "All services provided include data integrity and security and comply with local regulations about where and how data is stored.",
+      "95% of requests will be served within 75 milliseconds.",
+      "All applications being provided will offer a good-enough experience to the user base.",
+      "100% availability will be maintained for any services provided."
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "A Service Level Indicator or SLI is a real-world benchmark metric used to determine Service-Level Objectives (SLOs).",
+    "module": "Practice Final"
+  },
+  {
+    "id": 335,
+    "type": "single",
+    "q": "42. Which component of a software-defined infrastructure provides available cloud resources within hours or minutes of needing them?",
+    "options": [
+      "repeatability",
+      "observability",
+      "self-service",
+      "platform abstraction"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "Self-service or \"platforms on demand\" speeds up all phases of development by using cloud resources that can be available within hours or minutes of needing them.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 336,
+    "type": "single",
+    "q": "43. A user is working on Ansible on the local NMS to manage remote network devices. The user issues the ansible webservers -m ping command to test the communication. What is the parameter ping in the command?",
+    "options": [
+      "a function",
+      "a class",
+      "a module",
+      "a method"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "In the ansible webservers -m ping command, the parameter ping is an Ansible module invoked by the switch -m",
+    "module": "Practice Final"
+  },
+  {
+    "id": 337,
+    "type": "single",
+    "q": "44. A network operator is testing a network management application that uses REST API to communicate with network devices. The operator received an HTTP response code 403 in a test step. What does this response code indicate?",
+    "options": [
+      "Client has not authenticated to access the site or API call.",
+      "The page at HTTP URL location does not exist or is hidden.",
+      "Request failed due to a client-side issue.",
+      "Access is not granted based on supplied credentials."
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "Most common HTTP status codes include: 200 – OK (using GET or POST to exchange data with an API successfully) 201 – Created (creating resources by using a REST API call successfully) 400 – Bad Request (The request from the client is failed due to client-side issue.) 401 – Unauthorized (The client is not authenticated to access site or API call.) 403 – Forbidden (The access request is not granted based on the supplied credentials.) 404 – Not Found (The page requested at HTTP URL location does not exist or is hidden.)",
+    "module": "Practice Final"
+  },
+  {
+    "id": 338,
+    "type": "multi",
+    "q": "45. Which three characteristics are associated with the SOAP architecture? (Choose three.)",
+    "options": [
+      "stateless",
+      "neutral",
+      "extensible",
+      "layered system",
+      "independent",
+      "uniform interface"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "SOAP architecture has three characteristics: Independent - different applications can communicate with one another Extensible - extensions can be added to SOAP because it is an application of XML Neutral - SOAP can use a variety of protocols including HTTP, SMTP, TCP, UDP, or JMS",
+    "module": "Practice Final"
+  },
+  {
+    "id": 339,
+    "type": "single",
+    "q": "46. A client is using an API key to authenticate and access resources on a website through a REST API. The string in the API request is GET http://example.com:8080/v1/books?API_KEY=<key>. Which component in the API request is used to provide this string?",
+    "options": [
+      "cookie",
+      "query string",
+      "header",
+      "body data"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "A REST API request can provide an API key in a few different ways including query string, header, body data, and cookie. In this case, the API key is provided through the query string that is preceded with a symbol ? .",
+    "module": "Practice Final"
+  },
+  {
+    "id": 340,
+    "type": "single",
+    "q": "47. Refer to the exhibit. A student is learning network automation with Python and REST API. The student constructs a small Python script to get information from a local network device. The device is a sandbox located inside the college lab and it is using a self-signed SSL certificate. Which parameter is needed in the Python code (in place of the question mark) to skip the SSL verification?",
+    "exhibit": "import requests\nuri = \"https://mysandbox.myschool.edu/network-interfaces\"\nresp = requests.get(uri, ?)",
+    "options": [
+      "verify = True",
+      "verify = False",
+      "verify = NO",
+      "verify = YES"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "When the protocol used within the URI is HTTPS, the connection will perform an SSL handshake between the client and the server for secure authentication. This handshake needs to be successful before the REST API request is even sent to the API server. However, because the SSL is self-signed, it would not pass the SSL verification with a CA. In the case of learning and practicing on a local resource, the SSL verification can be turned off by the \"verify = False\" parameter.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 341,
+    "type": "multi",
+    "q": "48. What are two features of REST APIs? (Choose two.)",
+    "options": [
+      "They communicate over HTTP.",
+      "They follow the Representational State Transfer principles.",
+      "Requests always contain data.",
+      "Responses are always in JSON format.",
+      "They maintain session states in communications."
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "REST APIs are the short name for Representational State Transfer Webservice APIs. They follow the REST architectural style and communicate over HTTP. REST API requests and responses can use many different data formats; it is not mandatory to use JSON. It is also not mandatory for requests or responses to contain data. Data is provided when applicable. Communication using REST APIs is stateless.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 342,
+    "type": "multi",
+    "q": "49. What are two advantages of using an APl rate limit? (Choose two.)",
+    "options": [
+      "It protects against a DoS attack.",
+      "It reduces the amount of overhead within the API request.",
+      "It allows requests to be processed in a prioritized manner.",
+      "It supports token passing so tha each client gets a turn.",
+      "It provides better quality of service and response time."
+    ],
+    "answer": [
+      0,
+      4
+    ],
+    "explanation": "An API rate limit allows a web service to control the number of requests made in a defined amount of time and is a best practice to use for public and unrestricted APIS. Benefits of using rate limits include the following: Avoids a server overload from too many requests at once Provides better service and response time to all users Protects against a denial of service (DoS) attack",
+    "module": "Practice Final"
+  },
+  {
+    "id": 343,
+    "type": "multi",
+    "q": "50. Which three authentication mechanisms are used in REST APIs? (Choose three.)",
+    "options": [
+      "basic authentication",
+      "OAuth",
+      "open authentication",
+      "API Key",
+      "bearer authentication",
+      "SSO"
+    ],
+    "answer": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "For security reasons, most REST APIs require authentication to prevent random users from being able to create, update, or delete information incorrectly or maliciously. Basic Authentication, Bearer Authentication, and API Key are authentication mechanisms used by REST APIs. OAuth is an authorization mechanism",
+    "module": "Practice Final"
+  },
+  {
+    "id": 344,
+    "type": "multi",
+    "q": "51. What are two advantages of using an API rate limit? (Choose two.)",
+    "options": [
+      "It reduces the amount of overhead within the API request.",
+      "It protects against a DoS attack.",
+      "It allows requests to be processed in a prioritized manner.",
+      "It provides better quality of service and response time.",
+      "It supports token passing so that each client gets a turn."
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explanation": "An API rate limit allows a web service to control the number of requests made in a defined amount of time and is a best practice to use for public and unrestricted APIs. Benefits of using rate limits include the following: Avoids a server overload from too many requests at once Provides better service and response time to all users Protects against a denial of service (DoS) attack",
+    "module": "Practice Final"
+  },
+  {
+    "id": 345,
+    "type": "multi",
+    "q": "52. What are three characteristics of containers on a host server? (Choose three.)",
+    "options": [
+      "They all share the same OS.",
+      "They are isolated from each other.",
+      "They leverage the kernel of the host OS for a quick start.",
+      "They include a guest OS.",
+      "They virtualize a physical server.",
+      "They are resource intensive and require several minutes to start."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "A container is an isolated environment where containerized applications run. It contains the application and all dependencies needed for the application to run. The containers on a physical server all share the same OS, are isolated from each other, and leverage the kernel of the host operating system to allow for quick starts.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 346,
+    "type": "multi",
+    "q": "53. Which two statements accurately describe an advantage or a disadvantage when deploying NAT for IPv4 in a network? (Choose two.)",
+    "options": [
+      "NAT adds authentication capability to IPv4.",
+      "NAT introduces problems for some applications that require end-to-end connectivity.",
+      "NAT will impact negatively on switch performance.",
+      "NAT provides a solution to slow down the IPv4 address depletion.",
+      "NAT improves packet handling.",
+      "NAT causes routing tables to include more information."
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explanation": "Network Address Translation (NAT) is a technology that is implemented within IPv4 networks. One application of NAT is to use private IP addresses inside a network and use NAT to share a few public IP addresses for many internal hosts. In this way it provides a solution to slow down the IPv4 address depletion. However, since NAT hides the actual IP addresses that are used by end devices, it may cause problems for some applications that require end-to-end connectivity.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 347,
+    "type": "single",
+    "q": "54. What is one function of a Layer 2 switch?",
+    "options": [
+      "forwards data based on logical addressing",
+      "duplicates the electrical signal of each frame to every port",
+      "learns the port assigned to a host by examining the destination MAC address",
+      "determines which interface is used to forward a frame based on the destination MAC address"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "A switch builds a MAC address table of MAC addresses and associated port numbers by examining the source MAC address found in inbound frames. To forward a frame onward, the switch examines the destination MAC address, looks in the MAC address for a port number associated with that destination MAC address, and sends it to the specific port. If the destination MAC address is not in the table, the switch forwards the frame out all ports except the inbound port that originated the frame.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 348,
+    "type": "single",
+    "q": "55. What is the purpose of the subnet mask in conjunction with an IP address?",
+    "options": [
+      "to uniquely identify a host on a network",
+      "to identify whether the address is public or private",
+      "to determine the subnet to which the host belongs",
+      "to mask the IP address to outsiders"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "With the IPv4 address, a subnet mask is also necessary. A subnet mask is a special type of IPv4 address that coupled with the IP address determines the subnet of which the device is a member.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 349,
+    "type": "single",
+    "q": "56. Which type of threat defense is provided by Cisco Umbrella?",
+    "options": [
+      "blocking requests to malicious Internet destinations",
+      "monitoring and analyzing network traffic for potential network intrusion attacks",
+      "identifying and blocking zero-day threats that manage to infiltrate the network",
+      "blocking hidden malware from both suspicious and legitimate websites"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "Cisco Umbrella serves as a first line of defense for an organization by blocking requests to malicious internet destinations.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 350,
+    "type": "multi",
+    "q": "57. What are two features of the formal code review? (Choose two.)",
+    "options": [
+      "For a quicker turnaround, it involves only one reviewer",
+      "It involves the developer going through code with the reviewer line-by-line.",
+      "It promotes discussion among all of the reviewers.",
+      "It allows the developer to make changes on the spot.",
+      "It involves a review of the entire code base in a series of meetings."
+    ],
+    "answer": [
+      2,
+      4
+    ],
+    "explanation": "In a formal code review, developers have a series of meetings to review the whole codebase and go over the code line by line, discussing each one in detail. The formal code review process promotes discussion among all of the reviewers.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 351,
+    "type": "single",
+    "q": "58. What is immutable infrastructure in DevOps?",
+    "options": [
+      "infrastructure that is deployed with all component versions locked except for the ability to perform manual configuration changes",
+      "infrastructure that is only deployed and maintained in containers",
+      "infrastructure that is entirely maintained and deployed in code and never subjected to manual changes",
+      "virtualized infrastructure that is deployed as golden images"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "Immutable infrastructure is infrastructure that can never be changed manually. In DevOps, this type of infrastructure is entirely maintained through the use of code.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 352,
+    "type": "single",
+    "q": "59. What is a benefit of using a bare metal deployment solution?",
+    "options": [
+      "increased processor and memory resource flexibility",
+      "direct access to hardware resources for increased efficiency",
+      "enhanced security",
+      "addition of an extra layer of abstraction"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "In a bare metal deployment model, software is installed directly on the host hardware. Because of this, the software has direct access to the host hardware resources, and thus has fewer layers of abstraction and is more efficient.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 353,
+    "type": "multi",
+    "q": "60. What are two characteristics of containers that are running on the same host server? (Choose two.)",
+    "options": [
+      "They all share the same host operating system.",
+      "They are isolated from each other.",
+      "They each include a guest operating system.",
+      "They each virtualize a different physical server.",
+      "They are resource intensive and require several minutes to start."
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "A container is an isolated environment where containerized applications run. It contains the application and all dependencies needed for the application to run. The containers on a physical server all share the same OS, are isolated from each other, and leverage the kernel of the host operating system to allow for quick starts.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 354,
+    "type": "single",
+    "q": "61. What type of attack is being attempted if code similar to this is entered in the login field on a web site?",
+    "exhibit": "SELECT REPLACE (User_Name, ‘administrator’, ‘hacker’) Userlist FROM Credentials;",
+    "options": [
+      "DoS",
+      "zero day",
+      "brute force",
+      "SQL injection"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "This item is based on information contained in the presentation. A DoS (denial of service) attack prevents users from accessing network resources. A brute force attack attempts to guess the password of an account. A zero day attack is the first occurrence of a previously unknown virus or other malware.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 355,
+    "type": "multi",
+    "q": "62. A user is testing an application by sending requests to gather information from a network device through a REST API. The user reviews the API responses and notices an HTTP header string of “Cache-Control: max-age=3600, public”. Which two statements describe the HTTP directive? (Choose two.)",
+    "options": [
+      "The response can be saved in cache and the cached content is open to public access.",
+      "The client web browser can save the response in the cache and it will expire in an hour.",
+      "Only responses to requests with the HTTP protocol can be cached.",
+      "The response may be stored by any cache, even if the response is normally noncacheable.",
+      "The response can be saved in cache and the information must be refreshed after 60 minutes"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explanation": "The HTTP header string is a cache control directive that indicates that (1) the response content can be saved by any cache and (2) the cached content will expire in 3600 seconds unless it gets refreshed before it expires.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 356,
+    "type": "single",
+    "q": "63. What is Bash?",
+    "options": [
+      "a web application framework written in Python",
+      "a code injection technique used to attack data-driven applications",
+      "a Linux script engine that allows commands to be entered on the command line",
+      "a philosophy for software deployment that figures prominently in the field of DevOps"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "Bash is the name of the default script engine that lets you do things from the command line. It is the default shell for most Linux distributions.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 357,
+    "type": "match",
+    "q": "64. Match the principles in the uniform interface constraint of the REST to the description. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "identification of resources",
+        "right": "A resource must be identified in the request as the individual object."
+      },
+      {
+        "left": "self-descriptive messages",
+        "right": "Each message must contain all the information for the recipient to process."
+      },
+      {
+        "left": "hypermedia as the engine of application state",
+        "right": "The server must include additional actions and resources available for the client to access supplemental information about the resource."
+      },
+      {
+        "left": "manipulation of resources through representations",
+        "right": "The client receives a representation of the resource from the server that must contain enough data for the client to handle the resource."
+      }
+    ],
+    "explanation": "The four uniform interface constraints in REST are identification of resources, self-descriptive messages, hypermedia as the engine of application state (HATEOAS), and manipulation of resources through representations. ('independence of client and server' and 'notification of cache capability' are not used.)",
+    "module": "Practice Final"
+  },
+  {
+    "id": 358,
+    "type": "single",
+    "q": "65. What is a philosophy associated with the test-driven development process?",
+    "options": [
+      "Application code is developed at a slower pace to allow for repetitive testing.",
+      "Application code should be written before validating system design and tested for functionality as needed.",
+      "More than enough code is written to support the application.",
+      "Failures are expected to occur in order to limit the application code to only what is needed to pass the test."
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "With the Test-Driven Development process, testing code is written before application code. The application code is then created with the single purpose of being able to barely pass the testing code.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 359,
+    "type": "single",
+    "q": "66. What process would need to be taken to extract information from XML and convert it into a form that Python could access conveniently?",
+    "options": [
+      "decoding",
+      "parsing",
+      "encoding",
+      "serializing"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "Parsing is the process of analyzing a message, separating it into component parts, and understanding the purpose of it in context.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 360,
+    "type": "single",
+    "q": "67. What is the outcome of performing a Git merge between two branches?",
+    "options": [
+      "The changes/commits located within both the source branch and target branch are modified to cause the branches to converge.",
+      "The changes/commits of files within the target branch are analyzed against the changes/commits located within the source branch using a generic comparison tool.",
+      "The changes/commits located within the target branch are modified to mirror the changes/commits stored within the source branch.",
+      "The changes/commits located within the source branch are modified to mirror the changes/commits stored within the target branch."
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "",
+    "module": "Practice Final"
+  },
+  {
+    "id": 361,
+    "type": "single",
+    "q": "68. In which situation would a router be used?",
+    "options": [
+      "when performing a formal code review",
+      "when testing an app on a cloud-based server",
+      "when developing an app on a private server located on the same network as the development team",
+      "when authenticating to a REST API service on the local host"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "Cloud-based devices are on a remote network and a router is needed to send traffic from the developer (or the source network) toward a destination network (the network on which the server resides).",
+    "module": "Practice Final"
+  },
+  {
+    "id": 362,
+    "type": "single",
+    "q": "69. A network app developer has configured an app to use a particular DNS server in order to test the application against a test database. The developer suspects a DNS issue. Which command could be used to verify a particular domain name?",
+    "options": [
+      "sudo puppet agent -t",
+      "nslookup",
+      "ifconfig",
+      "ssh -p 53"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "The nslookup command is used to obtain an IP address for a specific domain name by querying a DNS server. The desired domain name follows the command and optionally the IP address of a particular DNS server.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 363,
+    "type": "single",
+    "q": "70. A user makes some REST API calls to a server and the responses from the server include third-party executable code. The user notices that the responses do not work. Which network device may prevent the third-party code from execution?",
+    "options": [
+      "proxy server",
+      "reverse proxy server",
+      "Layer 3 switch",
+      "firewall"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "Firewalls and other policy-management tools may make third-party code execution (such as JavaScript or links to such code) impossible to use.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 364,
+    "type": "multi",
+    "q": "71. What are two reasons a VLAN would be used on a Layer 2 switch? (Choose two.)",
+    "options": [
+      "to create separate broadcast domains on a switch",
+      "to filter network traffic based on protocol port numbers",
+      "to allow a router to broadcast traffic between two networks",
+      "to allow multiple networks to be created at Layer 2",
+      "to allow traffic to be sent between two networks"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "A virtual local-area network (VLAN) is a separate Layer 2 network that has its own broadcast domain. A Layer 3 device such as a router or multilayer switch is required to communicate between VLANs.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 365,
+    "type": "single",
+    "q": "72. A user is testing an application by sending requests to gather information from a network device through a REST API. The user expects a very large amount of data to be returned. The user requests that the network device sends the data back with the compression algorithm of gzip. What response header string would indicate that the return data is compressed as requested?",
+    "options": [
+      "Accept-Encoding: compress",
+      "Accept-Encoding: gzip",
+      "Content-Encoding: compress; gzip",
+      "Content-Encoding: gzip"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "If a large amount of return data is expected, the client can request that the return data be compressed with a specific compression algorithm. To request a data compression, the request must add the Accept-Encoding field to the API request header. For example, a header string of “Accept-Encoding: gzip” tells the server to compress the return data using the gzip algorithm. If the server fulfills the compression, it will send the response back with the compressed data and add the Content-Encoding field to the response header. The value of the Content-Encoding is the type of compression that was used.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 366,
+    "type": "match",
+    "q": "73. Match the protocol to the description. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "resolves a host name to an IP address",
+        "right": "DNS"
+      },
+      {
+        "left": "facilitates network and device monitoring",
+        "right": "SNMP"
+      },
+      {
+        "left": "extends the lifetime of IPv4 addresses",
+        "right": "NAT"
+      },
+      {
+        "left": "provides IP address configuration information",
+        "right": "DHCP"
+      },
+      {
+        "left": "provides accurate clock-related information",
+        "right": "NTP"
+      }
+    ],
+    "distractors": [
+      "ARP"
+    ],
+    "explanation": "DNS resolves hostnames to IP addresses, SNMP facilitates network and device monitoring, NAT extends IPv4 address lifetime, DHCP provides IP address configuration, and NTP provides accurate clock synchronization. (ARP is not used.)",
+    "module": "Practice Final"
+  },
+  {
+    "id": 367,
+    "type": "match",
+    "q": "74. Refer to the exhibit. Match the Python coding components to the location. (Not all options are used.)",
+    "exhibit": "import requests\n\naccess_token = 'valid_token'\nurl = 'https://webexapis.com/v1/rooms'\nheaders = {\n    'A': 'Bearer {}'.format(access_token),\n    'B': 'C'\n}\nparams = {'D': 'E'}\nres = requests.get(F, G, params=params)\nprint(res.json())",
+    "pairs": [
+      {
+        "left": "A",
+        "right": "Authorization"
+      },
+      {
+        "left": "B",
+        "right": "Content-Type"
+      },
+      {
+        "left": "C",
+        "right": "application/json"
+      },
+      {
+        "left": "D",
+        "right": "max"
+      },
+      {
+        "left": "E",
+        "right": "100"
+      },
+      {
+        "left": "F",
+        "right": "url"
+      },
+      {
+        "left": "G",
+        "right": "headers=headers"
+      }
+    ],
+    "distractors": [
+      "import json"
+    ],
+    "explanation": "The Webex REST API GET /v1/rooms request uses headers 'Authorization': 'Bearer ...' and 'Content-Type': 'application/json', query parameter {'max': '100'}, and requests.get(url, headers=headers, params=params).",
+    "module": "Practice Final"
+  },
+  {
+    "id": 368,
+    "type": "match",
+    "q": "75. Refer to the exhibit. Match the items needed in the Python script. (Not all options are used.)",
+    "exhibit": "import requests\n\"Item A\"\napi_url = \"http://localhost:58000/api/v1/ticket\"\nheaders = {\n    \"content-type\": \"application/json\"\n}\nBody = {\n    \"Item B\"\n}\nresp = requests.post(api_url, json.dumps(body), headers=headers, verify=False)\nprint(\"Ticket request status: \", \"Item C\")\nresponse1 = \"Item D\"\nserviceTicket = response1[\"response\"][\"Item E\"]\nprint(\"The service ticket number is: \", serviceTicket)",
+    "pairs": [
+      {
+        "left": "Item A",
+        "right": "import json"
+      },
+      {
+        "left": "Item B",
+        "right": "\"username\": \"cisco\", \"password\": \"cisco123!\""
+      },
+      {
+        "left": "Item C",
+        "right": "resp.status_code"
+      },
+      {
+        "left": "Item D",
+        "right": "resp.json()"
+      },
+      {
+        "left": "Item E",
+        "right": "serviceTicket"
+      }
+    ],
+    "distractors": [
+      "import xml",
+      "import ncclient"
+    ],
+    "explanation": "Item A imports json for json.dumps(); Item B provides the username/password credentials in the JSON body; Item C prints resp.status_code; Item D parses the JSON response via resp.json(); Item E extracts the serviceTicket key.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 369,
+    "type": "single",
+    "q": "76. A user is developing an application to remotely manage a network device through the API. The features of the API should support the client-server model, JSON or XML data format, and stateless operation. What is an API architecture style that the developer could use?",
+    "options": [
+      "webhook",
+      "RPC",
+      "SOAP",
+      "REST"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "RPC, SOAP, and REST are the three most popular types of API architectural styles. They all support the client-server model. RPC and REST can use XML or JSON. SOAP uses XML. REST requires that the communication between the client and the server remains stateless.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 370,
+    "type": "multi",
+    "q": "77. Which two statements describe the characteristics of the model-driven programmability implemented on Cisco IOS XE? (Choose two.)",
+    "options": [
+      "The configuration command ip http secure-server is required to enable RESTCONF over port 443.",
+      "Both NETCONF and RESTCONF support running and candidate data stores.",
+      "RESTCONF is enabled by the configuration command restconf enable .",
+      "NETCONF connections should be authenticated using AAA credentials.",
+      "NETCONF connections require that a VPN link be established first."
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "Cisco IOS XE is the next-generation programmable platform. Both NETCONF and RESTCONF are supported. Their connections should be authenticated using AAA credentials. RESTCONF runs over HTTPS which is enabled by the command ip http secure-server . The CLI command to enable RESTCONF is simply restconf . NETCONF uses SSH as a transport. NETCONF supports both running and candidate data stores, whereas RESTCONF supports only a running datastore.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 371,
+    "type": "single",
+    "q": "78. A student is learning network automation using the DevNet site. Which DevNet resource allows users to search and share their programming skills and experiences?",
+    "options": [
+      "Code Exchange",
+      "Sandbox",
+      "Learning Labs",
+      "Automation Exchange"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "DevNet provides ways for community members to share with each other. These are called Exchanges. In the Code Exchange site, users can submit a repository that they have found useful for any technology area. Users can search for any keyword in the repository and get a list of results.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 372,
+    "type": "single",
+    "q": "79. A network administrator is evaluating Cisco UCS Manager products to deploy centralized management for the data center. The data center has about 500 physical servers. Which product should the administrator choose?",
+    "options": [
+      "UCS Central (UCSC)",
+      "Unified Communications Manager (CUCM)",
+      "UCS Manager (UCSM)",
+      "Integrated Management Controller (CIMC)"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "The Cisco UCS Manager products provide scalability by integrating many components of a data center. The different management products directly relate to the number of servers being managed: • Cisco Integrated Management Controller (CIMC) can manage a single physical server. • Cisco UCS Manager (UCSM) can manage up to 160 physical servers. • Cisco UCS Central (UCSC) can manage up to 10,000 physical servers.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 373,
+    "type": "single",
+    "q": "80. Which REST API supported by Cisco Unified Communications Manager is designed to enable end users to update and configure personal settings.?",
+    "options": [
+      "UDS API",
+      "UC Manager Serviceability API",
+      "Telephony API",
+      "AXL API"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "User Data Services (UDS) is a REST-based API that provides a mechanism for inserting, retrieving, updating, and removing data from the Unified Communication configuration database. The UDS API is designed to enable end users to update and configure personal settings.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 374,
+    "type": "single",
+    "q": "81. What is the outcome of performing a Git merge between two branches?",
+    "options": [
+      "The changes/commits located within both the source branch and target branch are modified to cause the branches to converge.",
+      "The changes/commits located within the source branch are modified to mirror the changes/commits stored within the target branch.",
+      "The changes/commits located within the target branch are modified to mirror the changes/commits stored within the source branch.",
+      "The changes/commits of files within the target branch are analyzed against the changes/commits located within the source branch using a generic comparison tool."
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "When a Git merge is performed, the source branch is untouched and only the target branch is modified.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 375,
+    "type": "multi",
+    "q": "82. What are two benefits of using a distributed version control system compared to other version control systems? (Choose two.)",
+    "options": [
+      "Every user has the ability to work on any file at any time.",
+      "An offline user is not required to make a copy of an important file before editing it further.",
+      "A simple database is used to store the delta between the versions of a single file.",
+      "A corrupt repository can be restored from any client system.",
+      "A single user can lock a file to prevent other users from modifying it until the single user is done editing it."
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "The distributed version control system is a peer-to-peer model that clones the full repository to client systems and allows every individual to work on any file, even at the same time.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 376,
+    "type": "match",
+    "q": "83. Match the Meraki APIs for integration to the description. (Not all options are used.)",
+    "pairs": [
+      {
+        "left": "Dashboard API",
+        "right": "a RESTful service for device provisioning, management, and monitoring"
+      },
+      {
+        "left": "Location Streaming API",
+        "right": "an HTTP POST method providing Wi-Fi and Bluetooth client location information"
+      },
+      {
+        "left": "Webhook API",
+        "right": "a real-time notification system for network alerts, covering events and network health"
+      },
+      {
+        "left": "External Captive Portal (EXCAP) API",
+        "right": "an API that enables an organization to build out custom engagement models at Wi-Fi access points"
+      },
+      {
+        "left": "MV Sense API",
+        "right": "a combination of REST APIs and realtime MQTT stream supporting oversight of a physical space"
+      }
+    ],
+    "distractors": [
+      "Intent API"
+    ],
+    "explanation": "The Meraki enterprise cloud-managed networking infrastructure service has five different APIs for integration: Dashboard API (RESTful provisioning, management, and monitoring), Webhook API (real-time notifications for alerts/events/health), Location Streaming API (HTTP POST for Wi-Fi and Bluetooth client location), External Captive Portal (EXCAP) API (custom Wi-Fi AP engagement models), and MV Sense API (REST APIs + real-time MQTT stream for physical space oversight).",
+    "module": "Practice Final"
+  },
+  {
+    "id": 377,
+    "type": "single",
+    "q": "84. What two components form the Python-based network device test and validation solution of pyATS?",
+    "options": [
+      "Python and VIRL",
+      "Python and Genie",
+      "Python and Puppet",
+      "Python and Ansible"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "PyATS uses Python for low-level code, but relies on Genie, a higher-level library system, in order to interact with network devices and perform testing.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 378,
+    "type": "match",
+    "q": "85. Match the Cisco NSO component to the description.",
+    "pairs": [
+      {
+        "left": "Service Manager",
+        "right": "maintains device dependencies and provideds a service self start for triggering diagnostic tests"
+      },
+      {
+        "left": "Device Manager",
+        "right": "deploys configuration changes to multiple devices through the use of distributed transactions"
+      },
+      {
+        "left": "Configuration Database",
+        "right": "provides an internal API for locating network element configurations and automatic support for upgrade and downgrade of configuration data"
+      }
+    ],
+    "explanation": "In Cisco NSO, Service Manager maintains device dependencies and service self-start diagnostics; Device Manager deploys multi-device configuration changes via distributed transactions; Configuration Database (CDB) provides an internal API for configuration data and upgrade/downgrade support.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 379,
+    "type": "multi",
+    "q": "86. What are two symptoms that DNS is an issue when developing and testing network scripts? (Choose two.)",
+    "options": [
+      "no connection between the app and a remote server",
+      "host IP address showing 169.x.x.x",
+      "403 error code",
+      "authentication failure",
+      "1XX status code"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "Name resolution issues often manifest as lost network connectivity and authentication failures between a network app and a remote server. Common problems include defining the correct DNS server, a missing or incorrect DNS entry, an incorrect hostname, or a configuration issue on the DNS server being used.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 380,
+    "type": "single",
+    "q": "87. Refer to the exhibit. A company uses three servers to support a new network app. The network administrator is looking to include a load balancer as part of the network design to improve the performance of the application response. Where should the load balancer be installed?",
+    "exhibit": "[Host] --- (Cloud) --- [Switch] --- [Servers for remote app (3)] --- [App storage]",
+    "options": [
+      "attached to the same switch as the servers",
+      "between the host and the cloud",
+      "between the servers and storage",
+      "within the cloud"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "Because server load balancing distributes server requests across multiple servers, the load balancer should be attached to the same switch that the servers are on.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 381,
+    "type": "multi",
+    "q": "88. What are two functions of MAC addresses in a LAN? (Choose two.)",
+    "options": [
+      "to indicate the best path between separate networks",
+      "to determine which host has priority to transfer data",
+      "to associate with a specific network IP address",
+      "to uniquely identify a node on a network",
+      "to allow the transfer of frames from source to destination"
+    ],
+    "answer": [
+      3,
+      4
+    ],
+    "explanation": "All Ethernet network devices have a unique Media Access Control (MAC) address that is burned into the network interface card (NIC). The MAC address is used to direct data from a particular device to a specific network destination.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 382,
+    "type": "single",
+    "q": "89. What is a benefit to an organization of implementing edge computing?",
+    "options": [
+      "minimizes high levels of data transfer across the network",
+      "provides low latency and increased bandwidth for remote IoT devices",
+      "consolidates compute resources into a single cloud",
+      "allows all compute resources to be centralized in the data center"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation": "The term edge computing refers to the practice of placing computing resources as close to the actual sources of data as possible. Deploying computer resources at the edge, can help to avoid high levels of data transfer across the network for performance or security purposes.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 383,
+    "type": "multi",
+    "q": "90. Refer to the exhibit. A student is learning network automation by using an API. The student constructs a Python file to communicate with a Webex Teams server. Which two statements describe characteristics of the script? (Choose two.)",
+    "exhibit": "from webexteamssdk import WebexTeamsAPI, ApiError\n\naccess_token = 'get-your-token'\napi = WebexTeamsAPI(access_token=access_token)\n\ntry:\n    me = api.people.me()\n    print(me.emails)\nexcept ApiError as e:\n    print(e)",
+    "options": [
+      "It is used to obtain an access token from the server.",
+      "It loads two modules from a Cisco SDK.",
+      "It is used to retrieve the email addresses associated with the student.",
+      "The term people in the script is a class object.",
+      "The access token is set with a WEBEX_TEAMS_ACCESS_TOKEN environment variable."
+    ],
+    "answer": [
+      2,
+      3
+    ],
+    "explanation": "The script uses two classes, WebexTeamsAPI and ApiError, from the Cisco Webex Teams Python SDK webexteamssdk. It calls the people class from the WebexTeamsAPI to get the email information associated with the person identified by the access token. For executing the script, the access token can be set either with a WEBEX_TEAMS_ACCESS_TOKEN environment variable, or pass it as an argument into the function call, which is the case in this script.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 384,
+    "type": "single",
+    "q": "91. Which situation illustrates the use of a webhook application",
+    "options": [
+      "A user sends a REST API call to a webhook server to poll a predefined data set.",
+      "Triggered by the operation of a user, a mobile application sends a REST API request to get information from a webhook server.",
+      "A network automation application queries a router to get CPU and memory usage over a period of time.",
+      "A developer subscribes to a webhook server for an application so that the application will receive a notification when an event occurs."
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "A webhook is an HTTP callback, or an HTTP POST, to a specified URL that notifies a registered application when an activity or event has occurred in one of the resources on the platform. Webhooks enable applications to get real-time data. With webhooks, applications are more efficient because they no longer need to have a polling mechanism.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 385,
+    "type": "single",
+    "q": "92. Refer to the exhibit. A user is working on Ansible on the local NMS to manage remote network devices. Which file is the user creating?",
+    "exhibit": "# Enter the devices for Ansible playbooks\nMain-RT ansible_user=classuser ansible_password=class123! ansible_host=172.20.20.250",
+    "options": [
+      "service",
+      "playbook",
+      "variable",
+      "hosts"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation": "Ansible uses an inventory file called hosts that contains device information used by Ansible playbooks. The hosts file begins with an alias for the remote. After the alias, the hosts file specifies three variables that will be used by the Ansible playbook to access the device. These are the SSH credentials Ansible needs to securely access the remote host.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 386,
+    "type": "single",
+    "q": "93. Refer to the exhibit. A student is learning Python in the interpret mode. The student enters Python statements and after a while, an error message returns. What is a possible cause for the error?",
+    "exhibit": ">>> import requests\n>>> url = \"https://sandboxdnac123.cisco.com/dna/intent/api/v1/network-device\"\n>>> resp = requests.get(url, verify=False)\n<output omitted>\nrequests.exceptions.ConnectionError:\nHTTPSConnectionPool(host='sandboxdnac123.cisco.com', port=443): Max retries exceeded with url: /dna/intent/api/v1/network-device (Caused by NewConnectionError('<urllib3.connection.VerifiedHTTPSConnection object at 0x7fc0681bf280>: Failed to establish a new connection: [Errno 110] Connection timed out'))",
+    "options": [
+      "The student did not provide the authentication credentials.",
+      "The host domain name cannot be resolved.",
+      "The parameter of “verify = False” should be replaced with “verify = True”.",
+      "The resource on the host is not available."
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "The error message indicates that the connection to the host cannot be established. The causes could be an internet connection issue, or the domain name of the host cannot be resolved by DNS servers because it is wrong.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 387,
+    "type": "multi",
+    "q": "94. The development team in the IT department has decided to implement CI/CD. What are three characteristics of this strategy? (Choose three.)",
+    "options": [
+      "Strategies are used to limit the impact of a possible bad build to users.",
+      "CI/CD places a higher priority on satisfying the customer needs than does the development plan.",
+      "The integration and development process goes in one direction and can never go backwards.",
+      "It is modeled after the software development life cycle and is a more traditional implementation method.",
+      "The development process attempts to eliminate the problem of application merge conflicts.",
+      "Automation is part of the creation, verification, and deployment of software."
+    ],
+    "answer": [
+      0,
+      4,
+      5
+    ],
+    "explanation": "Continuous Integration/Continuous Deployment (CI/CD) is a philosophy for software development that includes automation as part of the process. Continuous integration attempts to eliminate the problem of conflicts that occur when new or updated code is applied to the main application. Even though there is a potential of a bad build being deployed to the users, companies can limit that impact by using a deployment strategy such as a rolling upgrade, canary pipeline, or blue-green deployment.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 388,
+    "type": "multi",
+    "q": "95. What are two benefits of model-driven programmability in infrastructure automation? (Choose two.)",
+    "options": [
+      "uses human-readable configuration language",
+      "leverages open-source technology",
+      "leverages code that is coupled with transport, protocol, and encoding",
+      "relies on the use of device-specific scripts",
+      "uses device-specific CLIs"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "In summary, model-driven programmability does the following: • Provides configuration language that is human-readable • Is model-based, structured, and computer-friendly • Includes support for multiple model types, including native, OpenConfig, and IETF • Uses a specification that is decoupled from transport, protocol end encoding • Uses model-driven APIs for abstraction and simplification • Leverages open-source and enjoys wide support",
+    "module": "Practice Final"
+  },
+  {
+    "id": 389,
+    "type": "single",
+    "q": "96. How does Cisco VIRL benefit the testing and development of code and automation?",
+    "options": [
+      "Cisco VIRL can duplicate the performance of SDN software components in optimal production conditions.",
+      "Cisco VIRL can duplicate the same code that runs inside actual Cisco products.",
+      "Cisco VIRL can duplicate the performance of elite hardware components in optimal production conditions.",
+      "Cisco VIRL can duplicate network simulations using a .virl file, which is a JSON file."
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "Cisco VIRL is used to build network simulations and it can duplicate the same code that runs inside actual Cisco products. The native configuration format is called a.virl file, which is a human-readable YAML file.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 390,
+    "type": "single",
+    "q": "97. Refer to the exhibit. Which portion of the RESTful request specifies the API that is being requested.",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation": "",
+    "module": "Practice Final"
+  },
+  {
+    "id": 391,
+    "type": "single",
+    "q": "98. A user sends a request to add a loopback interface on a Cisco router through the REST API. Which response status code will the user expect to receive that indicates the request is fulfilled?",
+    "options": [
+      "200",
+      "201",
+      "202",
+      "203"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation": "With REST APIs, the response code 201 is with the status message of “Created”. It indicates that the request was fulfilled, and the requested resource was created.",
+    "module": "Practice Final"
+  },
+  {
+    "id": 392,
+    "type": "multi",
+    "q": "99. Which two components of XML code are contained within the XML prologue? (Choose two.)",
+    "options": [
+      "the character encoding",
+      "the XML namespaces",
+      "the tag name xml",
+      "the URNs",
+      "the instance objects"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "The XML prologue is placed as the first line in an XML file and contains the tag name xml and attributes that provide the version and the character encoding.",
+    "module": "Practice Final"
+  }
+];
+QUESTIONS.push(...PRACTICE_QUESTIONS);
+
 let order = QUESTIONS.map((_, i) => i);
 let currentPos = 0;
 let filterMode = "all";
@@ -5476,6 +7306,21 @@ let studyMode = false;
 
 const STORAGE_KEY = "devnet_v1_final_reviewer_img_state";
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"answers":{},"checked":{},"flagged":{}}');
+
+function isValidOrder(candidate) {
+  return Array.isArray(candidate)
+    && candidate.length <= QUESTIONS.length
+    && new Set(candidate).size === candidate.length
+    && candidate.every(index => Number.isInteger(index) && index >= 0 && index < QUESTIONS.length);
+}
+
+if (isValidOrder(state.order)) {
+  const savedIndices = new Set(state.order);
+  order = [...state.order, ...QUESTIONS.map((_, index) => index).filter(index => !savedIndices.has(index))];
+  state.order = order.slice();
+  saveState();
+}
+state.retryIds = Array.isArray(state.retryIds) ? state.retryIds : [];
 
 function saveState() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -5489,13 +7334,15 @@ function zoomImage(src) {
 function getFilteredIndices() {
   return order.filter(idx => {
     const q = QUESTIONS[idx];
-    const isChecked = !!state.checked[q.id];
+    const isChecked = state.checked[q.id] !== undefined;
     const isCorrect = state.checked[q.id] === true;
     const isFlagged = !!state.flagged[q.id];
     const hasExhibit = !!EMBEDDED_IMAGES[String(q.id)] || !!q.exhibit;
+    if (filterMode === "practice" && q.module !== "Practice Final") return false;
     if (filterMode === "exhibits" && !hasExhibit) return false;
     if (filterMode === "unanswered" && isChecked) return false;
     if (filterMode === "incorrect" && (!isChecked || isCorrect)) return false;
+    if (filterMode === "retry" && (!state.retryIds.includes(q.id) || isChecked)) return false;
     if (filterMode === "flagged" && !isFlagged) return false;
     if (searchTerm) {
       const hay = ((q.module || "") + " " + q.q + " " + (q.exhibit || "") + " " + (q.options || []).join(" ") + " " + q.explanation).toLowerCase();
@@ -5599,14 +7446,34 @@ function shuffleQuestions() {
     const j = Math.floor(Math.random() * (i + 1));
     [order[i], order[j]] = [order[j], order[i]];
   }
+  state.order = order.slice();
   reshuffleAllChoices();
   currentPos = 0;
   render();
 }
 
+function retryIncorrect() {
+  const incorrectIds = Object.keys(state.checked)
+    .filter(qId => state.checked[qId] === false)
+    .map(Number);
+  const pendingIds = state.retryIds.filter(qId => state.checked[qId] === undefined);
+  const retryIds = [...new Set([...pendingIds, ...incorrectIds])];
+  if (retryIds.length === 0) return;
+
+  incorrectIds.forEach(qId => {
+    delete state.checked[qId];
+    delete state.answers[qId];
+  });
+  state.retryIds = retryIds;
+  filterMode = "retry";
+  currentPos = 0;
+  saveState();
+  render();
+}
+
 function resetProgress() {
   if (!confirm("Reset all answers, flags, and scores?")) return;
-  state = { answers: {}, checked: {}, flagged: {} };
+  state = { answers: {}, checked: {}, flagged: {}, choicePerm: {}, order: order.slice(), retryIds: [] };
   saveState();
   currentPos = 0;
   render();
@@ -5672,6 +7539,9 @@ function updateStats() {
   const correctCount = answeredIds.filter(id => state.checked[id] === true).length;
   const flaggedCount = Object.values(state.flagged).filter(Boolean).length;
   document.getElementById("stat-total").textContent = QUESTIONS.length;
+  document.getElementById("filter-all").textContent = `All (${QUESTIONS.length})`;
+  document.getElementById("filter-practice").textContent = `Practice Final (${QUESTIONS.filter(q => q.module === "Practice Final").length})`;
+  document.getElementById("filter-exhibits").textContent = `With Exhibits (${QUESTIONS.filter(q => !!EMBEDDED_IMAGES[String(q.id)] || !!q.exhibit).length})`;
   document.getElementById("stat-answered").textContent = answeredIds.length;
   document.getElementById("stat-score").textContent = answeredIds.length
     ? Math.round((correctCount / answeredIds.length) * 100) + "%"
@@ -5711,7 +7581,10 @@ function render() {
   const card = document.getElementById("question-card");
 
   if (filtered.length === 0) {
-    card.innerHTML = `<p style="color:var(--muted);text-align:center;padding:2rem;">No questions match the current filter/search.</p>`;
+    const message = filterMode === "retry"
+      ? "No incorrect questions left to retry."
+      : "No questions match the current filter/search.";
+    card.innerHTML = `<p style="color:var(--muted);text-align:center;padding:2rem;">${message}</p>`;
     return;
   }
 
