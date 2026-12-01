@@ -8075,6 +8075,7 @@ let order = QUESTIONS.map((_, i) => i);
 let currentPos = 0;
 let filterMode = "all";
 let activeBankModules = [];
+let pinnedFilteredQuestionId = null;
 let completionScopeModules = null;
 let completionModalQuestionIds = [];
 let completionModalScopeKey = "";
@@ -8262,6 +8263,7 @@ function retryCompletionScope() {
   });
   state.retryIds = retryIds;
   completionShownScopes.delete(completionModalScopeKey);
+  pinnedFilteredQuestionId = null;
   filterMode = "retry";
   searchTerm = "";
   document.getElementById("search-box").value = "";
@@ -8296,9 +8298,9 @@ function getFilteredIndices() {
     const isFlagged = !!state.flagged[q.id];
     if (filterMode.startsWith("bank:") && q.module !== filterMode.slice(5)) return false;
     if (filterMode === "custom" && !activeBankModules.includes(q.module)) return false;
-    if (filterMode === "unanswered" && isChecked) return false;
+    if (filterMode === "unanswered" && isChecked && q.id !== pinnedFilteredQuestionId) return false;
     if (filterMode === "incorrect" && (!isChecked || isCorrect)) return false;
-    if (filterMode === "retry" && (!state.retryIds.includes(q.id) || isChecked)) return false;
+    if (filterMode === "retry" && (!state.retryIds.includes(q.id) || (isChecked && q.id !== pinnedFilteredQuestionId))) return false;
     if (filterMode === "flagged" && !isFlagged) return false;
     if (searchTerm) {
       const hay = ((q.module || "") + " " + q.q + " " + (q.exhibit || "") + " " + (q.options || []).join(" ") + " " + q.explanation).toLowerCase();
@@ -8310,6 +8312,7 @@ function getFilteredIndices() {
 
 function setFilter(mode) {
   filterMode = mode;
+  pinnedFilteredQuestionId = null;
   if (mode === "all") completionScopeModules = null;
   else if (mode.startsWith("bank:")) completionScopeModules = [mode.slice(5)];
   else if (mode === "custom") completionScopeModules = activeBankModules.slice();
@@ -8342,6 +8345,7 @@ function applyBankSelection() {
 }
 
 function applySearch() {
+  pinnedFilteredQuestionId = null;
   searchTerm = document.getElementById("search-box").value.trim().toLowerCase();
   currentPos = 0;
   render();
@@ -8425,6 +8429,7 @@ function shuffleQuestions() {
   }
   state.order = order.slice();
   reshuffleAllChoices();
+  pinnedFilteredQuestionId = null;
   currentPos = 0;
   render();
 }
@@ -8439,6 +8444,7 @@ function retryIncorrect() {
 
   completionScopeModules = null;
   completionShownScopes.clear();
+  pinnedFilteredQuestionId = null;
   incorrectIds.forEach(qId => {
     delete state.checked[qId];
     delete state.answers[qId];
@@ -8454,6 +8460,7 @@ function resetProgress() {
   if (!confirm("Reset all answers, flags, and scores?")) return;
   state = { answers: {}, checked: {}, flagged: {}, choicePerm: {}, order: order.slice(), retryIds: [] };
   completionShownScopes.clear();
+  pinnedFilteredQuestionId = null;
   saveState();
   currentPos = 0;
   render();
@@ -8510,6 +8517,7 @@ function checkAnswer(qId) {
     const ok = userArr.length === ansArr.length && userArr.every((v, i) => v === ansArr[i]);
     state.checked[qId] = ok;
   }
+  pinnedFilteredQuestionId = filterMode === "unanswered" || filterMode === "retry" ? qId : null;
   saveState();
   render();
   checkSetCompletion();
@@ -8568,7 +8576,16 @@ function renderSidebar(filtered) {
     if (state.checked[q.id] === true) btn.classList.add("answered-correct");
     else if (state.checked[q.id] === false) btn.classList.add("answered-wrong");
     if (state.flagged[q.id]) btn.classList.add("flagged");
-    btn.onclick = () => { currentPos = fPos; render(); };
+    btn.onclick = () => {
+      if (pinnedFilteredQuestionId && q.id !== pinnedFilteredQuestionId) {
+        pinnedFilteredQuestionId = null;
+        const nextPosition = getFilteredIndices().findIndex(idx => QUESTIONS[idx].id === q.id);
+        currentPos = Math.max(0, nextPosition);
+      } else {
+        currentPos = fPos;
+      }
+      render();
+    };
     grid.appendChild(btn);
   });
 }
@@ -8695,7 +8712,7 @@ function render() {
     <div class="nav-footer">
       <div class="nav-prev-next" style="display:flex;gap:0.5rem;">
         <button onclick="prevQ()" ${currentPos === 0 ? "disabled" : ""}>← Previous</button>
-        <button onclick="nextQ()" ${currentPos >= filtered.length - 1 ? "disabled" : ""}>Next →</button>
+        <button onclick="nextQ()" ${currentPos >= filtered.length - 1 && pinnedFilteredQuestionId !== q.id ? "disabled" : ""}>Next →</button>
       </div>
       ${completionReady
         ? `<button type="button" class="nav-middle" onclick="viewSetResults()">View Results</button>`
@@ -8710,11 +8727,25 @@ function render() {
 }
 
 function prevQ() {
-  if (currentPos > 0) { currentPos--; render(); }
+  if (currentPos > 0) {
+    const filtered = getFilteredIndices();
+    const currentQuestion = QUESTIONS[filtered[currentPos]];
+    if (currentQuestion && currentQuestion.id === pinnedFilteredQuestionId) pinnedFilteredQuestionId = null;
+    currentPos--;
+    render();
+  }
 }
 
 function nextQ() {
   const filtered = getFilteredIndices();
+  const currentQuestion = QUESTIONS[filtered[currentPos]];
+  if (currentQuestion && currentQuestion.id === pinnedFilteredQuestionId) {
+    pinnedFilteredQuestionId = null;
+    const remaining = getFilteredIndices();
+    currentPos = remaining.length === 0 ? 0 : Math.min(currentPos, remaining.length - 1);
+    render();
+    return;
+  }
   if (currentPos < filtered.length - 1) { currentPos++; render(); }
 }
 
