@@ -95,7 +95,7 @@
   .bank-choice input { margin: 0; accent-color: var(--accent); }
   .bank-choice span { overflow-wrap: anywhere; }
   .bank-selection-status { margin-top: 0.4rem; color: var(--muted); font-size: 0.75rem; }
-  .bank-question-list button, .bank-pdf-list a, .bank-pdf-list button {
+  .bank-question-list button {
     display: block;
     width: 100%;
     text-align: left;
@@ -103,16 +103,6 @@
     white-space: normal;
     overflow-wrap: anywhere;
   }
-  .bank-pdf-list { display: grid; gap: 0.35rem; }
-  .bank-pdf-list a {
-    padding: 0.4rem 0.65rem;
-    color: var(--text);
-    text-decoration: none;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 6px;
-  }
-  .bank-pdf-list a:hover { border-color: var(--accent); color: var(--accent); }
   button, select, input[type="text"] {
     background: var(--surface);
     color: var(--text);
@@ -354,7 +344,7 @@
 <header>
   <h1>DevNet Associate (Version 1.0) — Complete Exam Reviewer (Final + Practice Final + Modules 1–8)</h1>
   <div class="stats">
-    <span>Questions: <strong id="stat-total">392</strong></span>
+    <span>Questions: <strong id="stat-total">421</strong></span>
     <span>Answered: <strong id="stat-answered">0</strong></span>
     <span>Score: <strong id="stat-score">0%</strong></span>
     <span>Flagged: <strong id="stat-flagged">0</strong></span>
@@ -371,10 +361,6 @@
           <h3>Interactive banks</h3>
           <div class="bank-question-list" id="bank-question-list"></div>
         </section>
-        <section class="bank-section">
-          <h3>Module quizzes (PDF)</h3>
-          <div class="bank-pdf-list" id="bank-pdf-list"></div>
-        </section>
       </div>
     </details>
     <details class="bank-nav" id="custom-quiz-nav">
@@ -385,12 +371,6 @@
           <div class="bank-selection-list" id="bank-selection-list"></div>
           <button class="primary" id="apply-bank-selection" type="button" onclick="applyBankSelection()" disabled>Start selected banks</button>
           <p class="bank-selection-status" id="bank-selection-status" aria-live="polite">Choose one or more interactive banks.</p>
-        </section>
-        <section class="bank-section">
-          <h3>Module quizzes (PDF; opens separately)</h3>
-          <div class="bank-selection-list" id="quiz-pdf-selection-list"></div>
-          <button id="open-selected-quizzes" type="button" onclick="openSelectedModuleQuizzes()" disabled>Open selected PDFs</button>
-          <p class="bank-selection-status" id="quiz-pdf-selection-status" aria-live="polite">Choose one or more module quiz PDFs.</p>
         </section>
       </div>
     </details>
@@ -7860,16 +7840,16 @@ const MODULE_EXAM_QUESTIONS = [
 ];
 QUESTIONS.push(...MODULE_EXAM_QUESTIONS);
 
-const MODULE_QUIZZES = [
-  { module: "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)", label: "DevNet Associate 1.2.3 Quiz - Linux Review (Answers).pdf", path: "src/module_quiz/DevNet Associate 1.2.3 Quiz - Linux Review (Answers).pdf" },
-  { module: "DevNet Associate 1.3.4 Quiz - Python Review (Answers)", label: "DevNet Associate 1.3.4 Quiz - Python Review (Answers).pdf", path: "src/module_quiz/DevNet Associate 1.3.4 Quiz - Python Review (Answers).pdf" },
-  { module: "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)", label: "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers).pdf", path: "src/module_quiz/2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers).pdf" },
-  { module: "3.7.2 Module 3_ Software Development and Design Quiz (Answers)", label: "3.7.2 Module 3_ Software Development and Design Quiz (Answers).pdf", path: "src/module_quiz/3.7.2 Module 3_ Software Development and Design Quiz (Answers).pdf" },
-  { module: "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)", label: "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers).pdf", path: "src/module_quiz/4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers).pdf" },
-  { module: "5.7.2 Module 5_ Network Fundamentals Quiz (Answers)", label: "5.7.2 Module 5_ Network Fundamentals Quiz (Answers).pdf", path: "src/module_quiz/5.7.2 Module 5_ Network Fundamentals Quiz (Answers).pdf" },
-  { module: "6.6.2 Module 6_ Application Deployment and Security Quiz", label: "6.6.2 Module 6_ Application Deployment and Security Quiz.pdf", path: "src/module_quiz/6.6.2 Module 6_ Application Deployment and Security Quiz.pdf" },
-  { module: "7.8.2 Module 7_ Introduction to Automating, Developing, and Deploying Applications with Cisco Quiz (Answers)", label: "7.8.2 Module 7_ Introduction to Automating, Developing, and Deploying Applications with Cisco Quiz (Answers).pdf", path: "src/module_quiz/7.8.2 Module 7_ Introduction to Automating, Developing, and Deploying Applications with Cisco Quiz (Answers).pdf" },
-  { module: "8.8.4 Module 8_ Cisco Platforms and Development Quiz (Answers)", label: "8.8.4 Module 8_ Cisco Platforms and Development Quiz (Answers).pdf", path: "src/module_quiz/8.8.4 Module 8_ Cisco Platforms and Development Quiz (Answers).pdf" }
+const MODULE_QUIZ_BANKS = [
+  { module: "DevNet Associate 1.2.3 Quiz - Linux Review (Answers)", label: "DevNet Associate 1.2.3 Quiz - Linux Review (Answers).pdf" },
+  { module: "DevNet Associate 1.3.4 Quiz - Python Review (Answers)", label: "DevNet Associate 1.3.4 Quiz - Python Review (Answers).pdf" },
+  { module: "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers)", label: "2.3.2 Module 2_ The DevNet Developer Environment Quiz (Answers).pdf" },
+  { module: "3.7.2 Module 3_ Software Development and Design Quiz (Answers)", label: "3.7.2 Module 3_ Software Development and Design Quiz (Answers).pdf" },
+  { module: "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers)", label: "4.9.3 Module 4_ Understanding and Using APIs Quiz (Answers).pdf" },
+  { module: "5.7.2 Module 5_ Network Fundamentals Quiz (Answers)", label: "5.7.2 Module 5_ Network Fundamentals Quiz (Answers).pdf" },
+  { module: "6.6.2 Module 6_ Application Deployment and Security Quiz", label: "6.6.2 Module 6_ Application Deployment and Security Quiz.pdf" },
+  { module: "7.8.2 Module 7_ Introduction to Automating, Developing, and Deploying Applications with Cisco Quiz (Answers)", label: "7.8.2 Module 7_ Introduction to Automating, Developing, and Deploying Applications with Cisco Quiz (Answers).pdf" },
+  { module: "8.8.4 Module 8_ Cisco Platforms and Development Quiz (Answers)", label: "8.8.4 Module 8_ Cisco Platforms and Development Quiz (Answers).pdf" }
 ];
 
 const QUESTION_BANKS = [
@@ -7883,7 +7863,7 @@ const QUESTION_BANKS = [
   { module: "Module 8", label: "DevNet Associate (Version 1.0) - Module 8 Exam Answers.pdf" },
   { module: "Course Final", label: "DevNet Associate (Version 1.0) - Course Final Exam Answers.pdf" },
   { module: "Practice Final", label: "DevNet Associate (Version 1.0) - Practice Final Exam Answers.pdf" },
-  ...MODULE_QUIZZES.map(quiz => ({ module: quiz.module, label: quiz.label }))
+  ...MODULE_QUIZ_BANKS.map(quiz => ({ module: quiz.module, label: quiz.label }))
 ];
 
 let order = QUESTIONS.map((_, i) => i);
@@ -8003,39 +7983,12 @@ function updateBankSelectionStatus() {
     : "Choose one or more interactive banks.";
 }
 
-function updateQuizPdfSelectionStatus(message) {
-  const selectedCount = document.querySelectorAll('#quiz-pdf-selection-list input:checked').length;
-  document.getElementById("open-selected-quizzes").disabled = selectedCount === 0;
-  document.getElementById("quiz-pdf-selection-status").textContent = message
-    || (selectedCount
-      ? `${selectedCount} PDF quiz${selectedCount === 1 ? "" : "zes"} selected.`
-      : "Choose one or more module quiz PDFs.");
-}
-
 function applyBankSelection() {
   const selectedModules = [...document.querySelectorAll('#bank-selection-list input:checked')]
     .map(input => input.value);
   if (selectedModules.length === 0) return;
   activeBankModules = selectedModules;
   setFilter("custom");
-}
-
-function openSelectedModuleQuizzes() {
-  const selectedPaths = [...document.querySelectorAll('#quiz-pdf-selection-list input:checked')]
-    .map(input => input.value);
-  if (selectedPaths.length === 0) return;
-  let blockedCount = 0;
-  selectedPaths.forEach(path => {
-    const tab = window.open(encodeURI(path), "_blank");
-    if (tab) tab.opener = null;
-    else blockedCount++;
-  });
-  const openedCount = selectedPaths.length - blockedCount;
-  const message = blockedCount
-    ? `Opened ${openedCount}; ${blockedCount} blocked. Allow pop-ups and retry.`
-    : `Opened ${openedCount} PDF quiz${openedCount === 1 ? "" : "zes"}.`;
-  updateQuizPdfSelectionStatus(message);
-  document.getElementById("custom-quiz-nav").open = false;
 }
 
 function applySearch() {
@@ -8224,8 +8177,6 @@ function updateStats() {
 function renderBankNavigation() {
   const list = document.getElementById("bank-question-list");
   const selectionList = document.getElementById("bank-selection-list");
-  const pdfList = document.getElementById("bank-pdf-list");
-  const pdfSelectionList = document.getElementById("quiz-pdf-selection-list");
   QUESTION_BANKS.forEach(bank => {
     const count = QUESTIONS.filter(q => q.module === bank.module).length;
     if (count === 0) return;
@@ -8248,28 +8199,7 @@ function renderBankNavigation() {
     label.appendChild(name);
     selectionList.appendChild(label);
   });
-  MODULE_QUIZZES.forEach(quiz => {
-    const link = document.createElement("a");
-    link.href = encodeURI(quiz.path);
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent = quiz.label;
-    pdfList.appendChild(link);
-
-    const label = document.createElement("label");
-    label.className = "bank-choice";
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-    checkbox.value = quiz.path;
-    checkbox.onchange = () => updateQuizPdfSelectionStatus();
-    const name = document.createElement("span");
-    name.textContent = quiz.label;
-    label.appendChild(checkbox);
-    label.appendChild(name);
-    pdfSelectionList.appendChild(label);
-  });
   updateBankSelectionStatus();
-  updateQuizPdfSelectionStatus();
 }
 
 function renderSidebar(filtered) {
