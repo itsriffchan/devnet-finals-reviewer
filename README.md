@@ -83,6 +83,6 @@ After editing the bank, refresh the offline copy embedded in the HTML:
 ```sh
 node scripts/build-assessments.cjs
 node scripts/build-assessments.cjs --check
-node --test tests/assessments.test.cjs
+node --test tests/assessments.test.cjs tests/matching.test.cjs
 ```
 

@@ -66,6 +66,10 @@ the displayed choices without changing those indexes.
 
 For `match` questions, provide `pairs` instead of `options` and `answer`.
 Each pair's `right` value is the correct match for its `left` prompt.
+Rows with identical `left` prompts are interchangeable slots in a category.
+Their answers may be entered in any order within that category, but each
+answer must be used once. For example, two `application layer` rows accept
+either ordering of the two application-layer descriptions.
 
 | Field | Type | Requirements |
 | --- | --- | --- |
